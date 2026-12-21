@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2022/circ2022-0010.pdf",
     "path": "2022/2022-0010/main.pdf",
     "status": "ok",
-    "bytes": 264999
+    "bytes": 264999,
+    "ocr_markdown": "2022/2022-0010/main.paddleocr.md",
+    "ocr_json": "2022/2022-0010/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,14 +21,18 @@
       "url": "https://www.philhealth.gov.ph/circulars/2022/010/AnnexA_HealthAssessmentFormforRapidAntigenTesting.pdf",
       "path": "2022/2022-0010/annex/AnnexA_HealthAssessmentFormforRapidAntigenTesting.pdf",
       "status": "ok",
-      "bytes": 403599
+      "bytes": 403599,
+      "ocr_markdown": "2022/2022-0010/annex/AnnexA_HealthAssessmentFormforRapidAntigenTesting.paddleocr.md",
+      "ocr_json": "2022/2022-0010/annex/AnnexA_HealthAssessmentFormforRapidAntigenTesting.paddleocr.json"
     },
     {
       "label": "Annex B - Sample Medical Certificate",
       "url": "https://www.philhealth.gov.ph/circulars/2022/010/AnnexB_SampleMedicalCertificate.pdf",
       "path": "2022/2022-0010/annex/AnnexB_SampleMedicalCertificate.pdf",
       "status": "ok",
-      "bytes": 441758
+      "bytes": 441758,
+      "ocr_markdown": "2022/2022-0010/annex/AnnexB_SampleMedicalCertificate.paddleocr.md",
+      "ocr_json": "2022/2022-0010/annex/AnnexB_SampleMedicalCertificate.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -35,7 +41,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2022/TS_circ2022-0010.pdf",
       "path": "2022/2022-0010/tamang_sagot/TS_circ2022-0010.pdf",
       "status": "ok",
-      "bytes": 260056
+      "bytes": 260056,
+      "ocr_markdown": "2022/2022-0010/tamang_sagot/TS_circ2022-0010.paddleocr.md",
+      "ocr_json": "2022/2022-0010/tamang_sagot/TS_circ2022-0010.paddleocr.json"
     }
   ]
 }

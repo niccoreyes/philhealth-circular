@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2000/circ12_2000.pdf",
     "path": "2000/2000-012/main.pdf",
     "status": "ok",
-    "bytes": 77631
+    "bytes": 77631,
+    "ocr_markdown": "2000/2000-012/main.paddleocr.md",
+    "ocr_json": "2000/2000-012/main.paddleocr.json"
   },
   "annexes": [],
   "tamang_sagot": []

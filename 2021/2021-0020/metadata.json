@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2021/circ2021-0020.pdf",
     "path": "2021/2021-0020/main.pdf",
     "status": "ok",
-    "bytes": 1313637
+    "bytes": 1313637,
+    "ocr_markdown": "2021/2021-0020/main.paddleocr.md",
+    "ocr_json": "2021/2021-0020/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,14 +21,18 @@
       "url": "https://www.philhealth.gov.ph/circulars/2021/020/AnnexA_DiseaseSeverityClassificationOfPatients.pdf",
       "path": "2021/2021-0020/annex/AnnexA_DiseaseSeverityClassificationOfPatients.pdf",
       "status": "ok",
-      "bytes": 114643
+      "bytes": 114643,
+      "ocr_markdown": "2021/2021-0020/annex/AnnexA_DiseaseSeverityClassificationOfPatients.paddleocr.md",
+      "ocr_json": "2021/2021-0020/annex/AnnexA_DiseaseSeverityClassificationOfPatients.paddleocr.json"
     },
     {
       "label": "Annex B - Case Definitions of Department of Health Case Definition of Suspect, Probable and Confirmed COVID-19 Cases",
       "url": "https://www.philhealth.gov.ph/circulars/2021/020/AnnexB_CaseDefinitions.pdf",
       "path": "2021/2021-0020/annex/AnnexB_CaseDefinitions.pdf",
       "status": "ok",
-      "bytes": 121840
+      "bytes": 121840,
+      "ocr_markdown": "2021/2021-0020/annex/AnnexB_CaseDefinitions.paddleocr.md",
+      "ocr_json": "2021/2021-0020/annex/AnnexB_CaseDefinitions.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -35,7 +41,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2021/TS_PC2021-0020.pdf",
       "path": "2021/2021-0020/tamang_sagot/TS_PC2021-0020.pdf",
       "status": "ok",
-      "bytes": 271499
+      "bytes": 271499,
+      "ocr_markdown": "2021/2021-0020/tamang_sagot/TS_PC2021-0020.paddleocr.md",
+      "ocr_json": "2021/2021-0020/tamang_sagot/TS_PC2021-0020.paddleocr.json"
     }
   ]
 }

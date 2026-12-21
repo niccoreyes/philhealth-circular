@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2023/PC2023-0024.pdf",
     "path": "2023/2023-0024/main.pdf",
     "status": "ok",
-    "bytes": 922314
+    "bytes": 922314,
+    "ocr_markdown": "2023/2023-0024/main.paddleocr.md",
+    "ocr_json": "2023/2023-0024/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,7 +21,9 @@
       "url": "https://www.philhealth.gov.ph/downloads/accreditation/AnnexA_DocumentaryRequirements_HCProf_PC2023-0024.pdf",
       "path": "2023/2023-0024/annex/AnnexA_DocumentaryRequirements_HCProf_PC2023-0024.pdf",
       "status": "ok",
-      "bytes": 558492
+      "bytes": 558492,
+      "ocr_markdown": "2023/2023-0024/annex/AnnexA_DocumentaryRequirements_HCProf_PC2023-0024.paddleocr.md",
+      "ocr_json": "2023/2023-0024/annex/AnnexA_DocumentaryRequirements_HCProf_PC2023-0024.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -28,7 +32,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2023/TS_PC2023-0024.pdf",
       "path": "2023/2023-0024/tamang_sagot/TS_PC2023-0024.pdf",
       "status": "ok",
-      "bytes": 467856
+      "bytes": 467856,
+      "ocr_markdown": "2023/2023-0024/tamang_sagot/TS_PC2023-0024.paddleocr.md",
+      "ocr_json": "2023/2023-0024/tamang_sagot/TS_PC2023-0024.paddleocr.json"
     }
   ]
 }

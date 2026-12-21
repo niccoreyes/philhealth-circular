@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2021/circ2021-0014.pdf",
     "path": "2021/2021-0014/main.pdf",
     "status": "ok",
-    "bytes": 3203764
+    "bytes": 3203764,
+    "ocr_markdown": "2021/2021-0014/main.paddleocr.md",
+    "ocr_json": "2021/2021-0014/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,84 +21,108 @@
       "url": "https://www.philhealth.gov.ph/circulars/2021/014/AnnexA_SATforCHIBP.pdf",
       "path": "2021/2021-0014/annex/AnnexA_SATforCHIBP.pdf",
       "status": "ok",
-      "bytes": 533367
+      "bytes": 533367,
+      "ocr_markdown": "2021/2021-0014/annex/AnnexA_SATforCHIBP.paddleocr.md",
+      "ocr_json": "2021/2021-0014/annex/AnnexA_SATforCHIBP.paddleocr.json"
     },
     {
       "label": "Annex B - Performance Commitment",
       "url": "https://www.philhealth.gov.ph/circulars/2021/014/AnnexB_PerformanceCommitment.pdf",
       "path": "2021/2021-0014/annex/AnnexB_PerformanceCommitment.pdf",
       "status": "ok",
-      "bytes": 470379
+      "bytes": 470379,
+      "ocr_markdown": "2021/2021-0014/annex/AnnexB_PerformanceCommitment.paddleocr.md",
+      "ocr_json": "2021/2021-0014/annex/AnnexB_PerformanceCommitment.paddleocr.json"
     },
     {
       "label": "Annex C - Certification of Service Delivery Suport - Referral",
       "url": "https://www.philhealth.gov.ph/circulars/2021/014/AnnexC_CertificationOfServiceDeliverySupport_Referral.pdf",
       "path": "2021/2021-0014/annex/AnnexC_CertificationOfServiceDeliverySupport_Referral.pdf",
       "status": "ok",
-      "bytes": 241513
+      "bytes": 241513,
+      "ocr_markdown": "2021/2021-0014/annex/AnnexC_CertificationOfServiceDeliverySupport_Referral.paddleocr.md",
+      "ocr_json": "2021/2021-0014/annex/AnnexC_CertificationOfServiceDeliverySupport_Referral.paddleocr.json"
     },
     {
       "label": "Annex D - Certification of Service Delivery Suport - Telemed",
       "url": "https://www.philhealth.gov.ph/circulars/2021/014/AnnexD_CertificationOfServiceDeliverySupport_Telemed.pdf",
       "path": "2021/2021-0014/annex/AnnexD_CertificationOfServiceDeliverySupport_Telemed.pdf",
       "status": "ok",
-      "bytes": 242350
+      "bytes": 242350,
+      "ocr_markdown": "2021/2021-0014/annex/AnnexD_CertificationOfServiceDeliverySupport_Telemed.paddleocr.md",
+      "ocr_json": "2021/2021-0014/annex/AnnexD_CertificationOfServiceDeliverySupport_Telemed.paddleocr.json"
     },
     {
       "label": "Annex E - Authorization Letter for Use of eClaims System",
       "url": "https://www.philhealth.gov.ph/circulars/2021/014/AnnexE_AuthorizationLetterForUseOfeClaimsSystem.pdf",
       "path": "2021/2021-0014/annex/AnnexE_AuthorizationLetterForUseOfeClaimsSystem.pdf",
       "status": "ok",
-      "bytes": 246852
+      "bytes": 246852,
+      "ocr_markdown": "2021/2021-0014/annex/AnnexE_AuthorizationLetterForUseOfeClaimsSystem.paddleocr.md",
+      "ocr_json": "2021/2021-0014/annex/AnnexE_AuthorizationLetterForUseOfeClaimsSystem.paddleocr.json"
     },
     {
       "label": "Annex F - COVID-19 Home Isolation Benefit Package Services",
       "url": "https://www.philhealth.gov.ph/circulars/2021/014/AnnexF_COVID-19HomeIsolationBenefitPackageServices.pdf",
       "path": "2021/2021-0014/annex/AnnexF_COVID-19HomeIsolationBenefitPackageServices.pdf",
       "status": "ok",
-      "bytes": 86536
+      "bytes": 86536,
+      "ocr_markdown": "2021/2021-0014/annex/AnnexF_COVID-19HomeIsolationBenefitPackageServices.paddleocr.md",
+      "ocr_json": "2021/2021-0014/annex/AnnexF_COVID-19HomeIsolationBenefitPackageServices.paddleocr.json"
     },
     {
       "label": "Annex G - Package Rate and Rules on Co-pay",
       "url": "https://www.philhealth.gov.ph/circulars/2021/014/AnnexG_Package-Rate-and-Rules-on-Co-pay.pdf",
       "path": "2021/2021-0014/annex/AnnexG_Package-Rate-and-Rules-on-Co-pay.pdf",
       "status": "ok",
-      "bytes": 242836
+      "bytes": 242836,
+      "ocr_markdown": "2021/2021-0014/annex/AnnexG_Package-Rate-and-Rules-on-Co-pay.paddleocr.md",
+      "ocr_json": "2021/2021-0014/annex/AnnexG_Package-Rate-and-Rules-on-Co-pay.paddleocr.json"
     },
     {
       "label": "Annex H - Assessment Checklist for COVID-19 Home Isolation Benefit Package",
       "url": "https://www.philhealth.gov.ph/circulars/2021/014/AnnexH_AssessmentChecklistForCOVID-19HomeIsolationBenefitPackage.pdf",
       "path": "2021/2021-0014/annex/AnnexH_AssessmentChecklistForCOVID-19HomeIsolationBenefitPackage.pdf",
       "status": "ok",
-      "bytes": 287876
+      "bytes": 287876,
+      "ocr_markdown": "2021/2021-0014/annex/AnnexH_AssessmentChecklistForCOVID-19HomeIsolationBenefitPackage.paddleocr.md",
+      "ocr_json": "2021/2021-0014/annex/AnnexH_AssessmentChecklistForCOVID-19HomeIsolationBenefitPackage.paddleocr.json"
     },
     {
       "label": "Annex I - Claims Requirement",
       "url": "https://www.philhealth.gov.ph/circulars/2021/014/AnnexI_ClaimsRequirement.pdf",
       "path": "2021/2021-0014/annex/AnnexI_ClaimsRequirement.pdf",
       "status": "ok",
-      "bytes": 56768
+      "bytes": 56768,
+      "ocr_markdown": "2021/2021-0014/annex/AnnexI_ClaimsRequirement.paddleocr.md",
+      "ocr_json": "2021/2021-0014/annex/AnnexI_ClaimsRequirement.paddleocr.json"
     },
     {
       "label": "Annex J - Certification of COVID-19 Home Isolation Kit Issuance",
       "url": "https://www.philhealth.gov.ph/circulars/2021/014/AnnexJ_CertificationOfCOVID-19HomeIsolationKitIssuance.pdf",
       "path": "2021/2021-0014/annex/AnnexJ_CertificationOfCOVID-19HomeIsolationKitIssuance.pdf",
       "status": "ok",
-      "bytes": 253364
+      "bytes": 253364,
+      "ocr_markdown": "2021/2021-0014/annex/AnnexJ_CertificationOfCOVID-19HomeIsolationKitIssuance.paddleocr.md",
+      "ocr_json": "2021/2021-0014/annex/AnnexJ_CertificationOfCOVID-19HomeIsolationKitIssuance.paddleocr.json"
     },
     {
       "label": "Annex K - Authorization and Consent to Participate in Telemedicine Consultation",
       "url": "https://www.philhealth.gov.ph/circulars/2021/014/AnnexK_AuthorizationAndConsentToParticipateInTelemedicineConsultation.pdf",
       "path": "2021/2021-0014/annex/AnnexK_AuthorizationAndConsentToParticipateInTelemedicineConsultation.pdf",
       "status": "ok",
-      "bytes": 77523
+      "bytes": 77523,
+      "ocr_markdown": "2021/2021-0014/annex/AnnexK_AuthorizationAndConsentToParticipateInTelemedicineConsultation.paddleocr.md",
+      "ocr_json": "2021/2021-0014/annex/AnnexK_AuthorizationAndConsentToParticipateInTelemedicineConsultation.paddleocr.json"
     },
     {
       "label": "Annex L - Monitoring Sheet",
       "url": "https://www.philhealth.gov.ph/circulars/2021/014/AnnexL_MonitoringSheet.pdf",
       "path": "2021/2021-0014/annex/AnnexL_MonitoringSheet.pdf",
       "status": "ok",
-      "bytes": 475391
+      "bytes": 475391,
+      "ocr_markdown": "2021/2021-0014/annex/AnnexL_MonitoringSheet.paddleocr.md",
+      "ocr_json": "2021/2021-0014/annex/AnnexL_MonitoringSheet.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -105,7 +131,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2021/TS_circ2021-0014.pdf",
       "path": "2021/2021-0014/tamang_sagot/TS_circ2021-0014.pdf",
       "status": "ok",
-      "bytes": 492382
+      "bytes": 492382,
+      "ocr_markdown": "2021/2021-0014/tamang_sagot/TS_circ2021-0014.paddleocr.md",
+      "ocr_json": "2021/2021-0014/tamang_sagot/TS_circ2021-0014.paddleocr.json"
     }
   ]
 }

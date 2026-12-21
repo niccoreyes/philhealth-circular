@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2024/PC2024-0013.pdf",
     "path": "2024/2024-0013/main.pdf",
     "status": "ok",
-    "bytes": 1745592
+    "bytes": 1745592,
+    "ocr_markdown": "2024/2024-0013/main.paddleocr.md",
+    "ocr_json": "2024/2024-0013/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,77 +21,99 @@
       "url": "https://www.philhealth.gov.ph/circulars/2024/0013/Annex-A-PCSF.pdf",
       "path": "2024/2024-0013/annex/Annex-A-PCSF.pdf",
       "status": "ok",
-      "bytes": 776705
+      "bytes": 776705,
+      "ocr_markdown": "2024/2024-0013/annex/Annex-A-PCSF.paddleocr.md",
+      "ocr_json": "2024/2024-0013/annex/Annex-A-PCSF.paddleocr.json"
     },
     {
       "label": "Annex B - Konsulta Benefit Table",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0013/Annex_B_Konsulta_Benefit_Table.pdf",
       "path": "2024/2024-0013/annex/Annex_B_Konsulta_Benefit_Table.pdf",
       "status": "ok",
-      "bytes": 105940
+      "bytes": 105940,
+      "ocr_markdown": "2024/2024-0013/annex/Annex_B_Konsulta_Benefit_Table.paddleocr.md",
+      "ocr_json": "2024/2024-0013/annex/Annex_B_Konsulta_Benefit_Table.paddleocr.json"
     },
     {
       "label": "Annex C - Checklist of PhilHealth Konsulta Drugs as of March 2024",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0013/Annex_C_Checklist_of_PhilHealth_Konsulta_Drugs_as_of_March_2024.pdf",
       "path": "2024/2024-0013/annex/Annex_C_Checklist_of_PhilHealth_Konsulta_Drugs_as_of_March_2024.pdf",
       "status": "ok",
-      "bytes": 112663
+      "bytes": 112663,
+      "ocr_markdown": "2024/2024-0013/annex/Annex_C_Checklist_of_PhilHealth_Konsulta_Drugs_as_of_March_2024.paddleocr.md",
+      "ocr_json": "2024/2024-0013/annex/Annex_C_Checklist_of_PhilHealth_Konsulta_Drugs_as_of_March_2024.paddleocr.json"
     },
     {
       "label": "Annex D - Lifestages",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0013/Annex_D_Lifestages.pdf",
       "path": "2024/2024-0013/annex/Annex_D_Lifestages.pdf",
       "status": "ok",
-      "bytes": 495531
+      "bytes": 495531,
+      "ocr_markdown": "2024/2024-0013/annex/Annex_D_Lifestages.paddleocr.md",
+      "ocr_json": "2024/2024-0013/annex/Annex_D_Lifestages.paddleocr.json"
     },
     {
       "label": "Annex E - Benefit Availment",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0013/Annex_E_Benefit_Availment.pdf",
       "path": "2024/2024-0013/annex/Annex_E_Benefit_Availment.pdf",
       "status": "ok",
-      "bytes": 146115
+      "bytes": 146115,
+      "ocr_markdown": "2024/2024-0013/annex/Annex_E_Benefit_Availment.paddleocr.md",
+      "ocr_json": "2024/2024-0013/annex/Annex_E_Benefit_Availment.paddleocr.json"
     },
     {
       "label": "Annex F - Photo Consent",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0013/Annex_F_Photo_Consent.pdf",
       "path": "2024/2024-0013/annex/Annex_F_Photo_Consent.pdf",
       "status": "ok",
-      "bytes": 139446
+      "bytes": 139446,
+      "ocr_markdown": "2024/2024-0013/annex/Annex_F_Photo_Consent.paddleocr.md",
+      "ocr_json": "2024/2024-0013/annex/Annex_F_Photo_Consent.paddleocr.json"
     },
     {
       "label": "Annex G - FPE Form",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0013/Annex_G_FPE_Form.pdf",
       "path": "2024/2024-0013/annex/Annex_G_FPE_Form.pdf",
       "status": "ok",
-      "bytes": 512377
+      "bytes": 512377,
+      "ocr_markdown": "2024/2024-0013/annex/Annex_G_FPE_Form.paddleocr.md",
+      "ocr_json": "2024/2024-0013/annex/Annex_G_FPE_Form.paddleocr.json"
     },
     {
       "label": "Annex H - eKAS and ePresS",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0013/Annex_H_eKAS_ePresS.pdf",
       "path": "2024/2024-0013/annex/Annex_H_eKAS_ePresS.pdf",
       "status": "ok",
-      "bytes": 326628
+      "bytes": 326628,
+      "ocr_markdown": "2024/2024-0013/annex/Annex_H_eKAS_ePresS.paddleocr.md",
+      "ocr_json": "2024/2024-0013/annex/Annex_H_eKAS_ePresS.paddleocr.json"
     },
     {
       "label": "Annex I - Approved Benefit Payment",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0013/Annex_I_Approved_Benefit_Payment.pdf",
       "path": "2024/2024-0013/annex/Annex_I_Approved_Benefit_Payment.pdf",
       "status": "ok",
-      "bytes": 258196
+      "bytes": 258196,
+      "ocr_markdown": "2024/2024-0013/annex/Annex_I_Approved_Benefit_Payment.paddleocr.md",
+      "ocr_json": "2024/2024-0013/annex/Annex_I_Approved_Benefit_Payment.paddleocr.json"
     },
     {
       "label": "Annex J - Request for SAP Generation",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0013/Annex_J_Request_for_SAP_Generation.pdf",
       "path": "2024/2024-0013/annex/Annex_J_Request_for_SAP_Generation.pdf",
       "status": "ok",
-      "bytes": 1016814
+      "bytes": 1016814,
+      "ocr_markdown": "2024/2024-0013/annex/Annex_J_Request_for_SAP_Generation.paddleocr.md",
+      "ocr_json": "2024/2024-0013/annex/Annex_J_Request_for_SAP_Generation.paddleocr.json"
     },
     {
       "label": "Annex K - Submission of Reports",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0013/Annex_K_Submission_of_Reports.pdf",
       "path": "2024/2024-0013/annex/Annex_K_Submission_of_Reports.pdf",
       "status": "ok",
-      "bytes": 457939
+      "bytes": 457939,
+      "ocr_markdown": "2024/2024-0013/annex/Annex_K_Submission_of_Reports.paddleocr.md",
+      "ocr_json": "2024/2024-0013/annex/Annex_K_Submission_of_Reports.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -98,7 +122,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2024/TS_PC2024-0013_v1.pdf",
       "path": "2024/2024-0013/tamang_sagot/TS_PC2024-0013_v1.pdf",
       "status": "ok",
-      "bytes": 353559
+      "bytes": 353559,
+      "ocr_markdown": "2024/2024-0013/tamang_sagot/TS_PC2024-0013_v1.paddleocr.md",
+      "ocr_json": "2024/2024-0013/tamang_sagot/TS_PC2024-0013_v1.paddleocr.json"
     }
   ]
 }

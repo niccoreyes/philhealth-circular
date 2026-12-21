@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2014/circ27_2014.pdf",
     "path": "2014/2014-027/main.pdf",
     "status": "ok",
-    "bytes": 225449
+    "bytes": 225449,
+    "ocr_markdown": "2014/2014-027/main.paddleocr.md",
+    "ocr_json": "2014/2014-027/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,14 +21,18 @@
       "url": "https://www.philhealth.gov.ph/circulars/2014/annexes/circ27_2014/Annex1_ACR4WaiverForm.pdf",
       "path": "2014/2014-027/annex/Annex1_ACR4WaiverForm.pdf",
       "status": "ok",
-      "bytes": 133885
+      "bytes": 133885,
+      "ocr_markdown": "2014/2014-027/annex/Annex1_ACR4WaiverForm.paddleocr.md",
+      "ocr_json": "2014/2014-027/annex/Annex1_ACR4WaiverForm.paddleocr.json"
     },
     {
       "label": "• Annex 2: Guidelines on the Proper Accomplishment of Waiver Form for Directly Filed Claims",
       "url": "https://www.philhealth.gov.ph/circulars/2014/annexes/circ27_2014/Annex2_ACR4GuidelinesWaiverForm.pdf",
       "path": "2014/2014-027/annex/Annex2_ACR4GuidelinesWaiverForm.pdf",
       "status": "ok",
-      "bytes": 132181
+      "bytes": 132181,
+      "ocr_markdown": "2014/2014-027/annex/Annex2_ACR4GuidelinesWaiverForm.paddleocr.md",
+      "ocr_json": "2014/2014-027/annex/Annex2_ACR4GuidelinesWaiverForm.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -35,7 +41,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2014/TS_circ27_2014.pdf",
       "path": "2014/2014-027/tamang_sagot/TS_circ27_2014.pdf",
       "status": "ok",
-      "bytes": 157313
+      "bytes": 157313,
+      "ocr_markdown": "2014/2014-027/tamang_sagot/TS_circ27_2014.paddleocr.md",
+      "ocr_json": "2014/2014-027/tamang_sagot/TS_circ27_2014.paddleocr.json"
     }
   ]
 }

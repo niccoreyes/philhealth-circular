@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2021/circ2021-0001.pdf",
     "path": "2021/2021-0001/main.pdf",
     "status": "ok",
-    "bytes": 228219
+    "bytes": 228219,
+    "ocr_markdown": "2021/2021-0001/main.paddleocr.md",
+    "ocr_json": "2021/2021-0001/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,35 +21,45 @@
       "url": "https://www.philhealth.gov.ph/circulars/2021/001/AnnexA_ApplicationForAccreditationOfSARS-CoV-2TestLabsGuidelines.pdf",
       "path": "2021/2021-0001/annex/AnnexA_ApplicationForAccreditationOfSARS-CoV-2TestLabsGuidelines.pdf",
       "status": "ok",
-      "bytes": 102427
+      "bytes": 102427,
+      "ocr_markdown": "2021/2021-0001/annex/AnnexA_ApplicationForAccreditationOfSARS-CoV-2TestLabsGuidelines.paddleocr.md",
+      "ocr_json": "2021/2021-0001/annex/AnnexA_ApplicationForAccreditationOfSARS-CoV-2TestLabsGuidelines.paddleocr.json"
     },
     {
       "label": "Annex B - Sub-groups of at-risk individuals for SARS-CoV-2 testing",
       "url": "https://www.philhealth.gov.ph/circulars/2021/001/AnnexB_Sub-groupsOfAt-riskIndividualsForSARS-CoV-2Testing.pdf",
       "path": "2021/2021-0001/annex/AnnexB_Sub-groupsOfAt-riskIndividualsForSARS-CoV-2Testing.pdf",
       "status": "ok",
-      "bytes": 145091
+      "bytes": 145091,
+      "ocr_markdown": "2021/2021-0001/annex/AnnexB_Sub-groupsOfAt-riskIndividualsForSARS-CoV-2Testing.paddleocr.md",
+      "ocr_json": "2021/2021-0001/annex/AnnexB_Sub-groupsOfAt-riskIndividualsForSARS-CoV-2Testing.paddleocr.json"
     },
     {
       "label": "Annex C - SARS-CoV-2 claims summary form and instructions for electronic submission",
       "url": "https://www.philhealth.gov.ph/circulars/2021/001/AnnexC_SARS-CoV-2ClaimsSummaryFormAndElectronicSubmissionInstructions.pdf",
       "path": "2021/2021-0001/annex/AnnexC_SARS-CoV-2ClaimsSummaryFormAndElectronicSubmissionInstructions.pdf",
       "status": "ok",
-      "bytes": 578899
+      "bytes": 578899,
+      "ocr_markdown": "2021/2021-0001/annex/AnnexC_SARS-CoV-2ClaimsSummaryFormAndElectronicSubmissionInstructions.paddleocr.md",
+      "ocr_json": "2021/2021-0001/annex/AnnexC_SARS-CoV-2ClaimsSummaryFormAndElectronicSubmissionInstructions.paddleocr.json"
     },
     {
       "label": "Annex D - Waiver for Directly Filed Claims for SARS-CoV-2 Testing Package",
       "url": "https://www.philhealth.gov.ph/circulars/2021/001/AnnexD_WaiverForDirectlyFiledClaimsForSARS-CoV-2.pdf",
       "path": "2021/2021-0001/annex/AnnexD_WaiverForDirectlyFiledClaimsForSARS-CoV-2.pdf",
       "status": "ok",
-      "bytes": 87352
+      "bytes": 87352,
+      "ocr_markdown": "2021/2021-0001/annex/AnnexD_WaiverForDirectlyFiledClaimsForSARS-CoV-2.paddleocr.md",
+      "ocr_json": "2021/2021-0001/annex/AnnexD_WaiverForDirectlyFiledClaimsForSARS-CoV-2.paddleocr.json"
     },
     {
       "label": "Annex E - Certificate of classification of at-risk individuals and actual charges for SARS-CoV-2 test",
       "url": "https://www.philhealth.gov.ph/circulars/2021/001/AnnexE_CertificateOfClassificationOfAt-riskIndividualsAndActualChargesForSARS-CoV-2 test.pdf",
       "path": "2021/2021-0001/annex/AnnexE_CertificateOfClassificationOfAt-riskIndividualsAndActualChargesForSARS-CoV-2_test.pdf",
       "status": "ok",
-      "bytes": 68178
+      "bytes": 68178,
+      "ocr_markdown": "2021/2021-0001/annex/AnnexE_CertificateOfClassificationOfAt-riskIndividualsAndActualChargesForSARS-CoV-2_test.paddleocr.md",
+      "ocr_json": "2021/2021-0001/annex/AnnexE_CertificateOfClassificationOfAt-riskIndividualsAndActualChargesForSARS-CoV-2_test.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -56,7 +68,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2021/TS_circ2021-0001.pdf",
       "path": "2021/2021-0001/tamang_sagot/TS_circ2021-0001.pdf",
       "status": "ok",
-      "bytes": 165117
+      "bytes": 165117,
+      "ocr_markdown": "2021/2021-0001/tamang_sagot/TS_circ2021-0001.paddleocr.md",
+      "ocr_json": "2021/2021-0001/tamang_sagot/TS_circ2021-0001.paddleocr.json"
     }
   ]
 }

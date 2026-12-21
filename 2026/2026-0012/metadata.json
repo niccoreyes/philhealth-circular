@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2026/PC-2026-0012.pdf",
     "path": "2026/2026-0012/main.pdf",
     "status": "ok",
-    "bytes": 1409498
+    "bytes": 1409498,
+    "ocr_markdown": "2026/2026-0012/main.paddleocr.md",
+    "ocr_json": "2026/2026-0012/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,7 +21,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2026/PC2026-0012_Annexes-Revision-2.pdf",
       "path": "2026/2026-0012/annex/PC2026-0012_Annexes-Revision-2.pdf",
       "status": "ok",
-      "bytes": 2306860
+      "bytes": 2306860,
+      "ocr_markdown": "2026/2026-0012/annex/PC2026-0012_Annexes-Revision-2.paddleocr.md",
+      "ocr_json": "2026/2026-0012/annex/PC2026-0012_Annexes-Revision-2.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -28,14 +32,18 @@
       "url": "https://www.philhealth.gov.ph/circulars/2026/TS-PC-2026-0012-Filipino.pdf",
       "path": "2026/2026-0012/tamang_sagot/TS-PC-2026-0012-Filipino.pdf",
       "status": "ok",
-      "bytes": 156283
+      "bytes": 156283,
+      "ocr_markdown": "2026/2026-0012/tamang_sagot/TS-PC-2026-0012-Filipino.paddleocr.md",
+      "ocr_json": "2026/2026-0012/tamang_sagot/TS-PC-2026-0012-Filipino.paddleocr.json"
     },
     {
       "label": "Tamang Sagot for Circular No. 2026-0012 (English Version) »",
       "url": "https://www.philhealth.gov.ph/circulars/2026/TS-PC-2026-0012-English.pdf",
       "path": "2026/2026-0012/tamang_sagot/TS-PC-2026-0012-English.pdf",
       "status": "ok",
-      "bytes": 153184
+      "bytes": 153184,
+      "ocr_markdown": "2026/2026-0012/tamang_sagot/TS-PC-2026-0012-English.paddleocr.md",
+      "ocr_json": "2026/2026-0012/tamang_sagot/TS-PC-2026-0012-English.paddleocr.json"
     }
   ]
 }

@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2013/circ02_2013.pdf",
     "path": "2013/2013-002/main.pdf",
     "status": "ok",
-    "bytes": 6547154
+    "bytes": 6547154,
+    "ocr_markdown": "2013/2013-002/main.paddleocr.md",
+    "ocr_json": "2013/2013-002/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,84 +21,108 @@
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/Pre-authorizationCABG.pdf",
       "path": "2013/2013-002/annex/Pre-authorizationCABG.pdf",
       "status": "ok",
-      "bytes": 105865
+      "bytes": 105865,
+      "ocr_markdown": "2013/2013-002/annex/Pre-authorizationCABG.paddleocr.md",
+      "ocr_json": "2013/2013-002/annex/Pre-authorizationCABG.paddleocr.json"
     },
     {
       "label": "• TOF",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/Pre-authorizationTOF.pdf",
       "path": "2013/2013-002/annex/Pre-authorizationTOF.pdf",
       "status": "ok",
-      "bytes": 104144
+      "bytes": 104144,
+      "ocr_markdown": "2013/2013-002/annex/Pre-authorizationTOF.paddleocr.md",
+      "ocr_json": "2013/2013-002/annex/Pre-authorizationTOF.paddleocr.json"
     },
     {
       "label": "• VSD",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/Pre-authorizationVSD.pdf",
       "path": "2013/2013-002/annex/Pre-authorizationVSD.pdf",
       "status": "ok",
-      "bytes": 103223
+      "bytes": 103223,
+      "ocr_markdown": "2013/2013-002/annex/Pre-authorizationVSD.paddleocr.md",
+      "ocr_json": "2013/2013-002/annex/Pre-authorizationVSD.paddleocr.json"
     },
     {
       "label": "• Cervical Cancer",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/Pre-authorizationCervicalCancer.pdf",
       "path": "2013/2013-002/annex/Pre-authorizationCervicalCancer.pdf",
       "status": "ok",
-      "bytes": 134399
+      "bytes": 134399,
+      "ocr_markdown": "2013/2013-002/annex/Pre-authorizationCervicalCancer.paddleocr.md",
+      "ocr_json": "2013/2013-002/annex/Pre-authorizationCervicalCancer.paddleocr.json"
     },
     {
       "label": "• TOF Checklist for Tranche I",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/TOFChecklistPerTranche.pdf",
       "path": "2013/2013-002/annex/TOFChecklistPerTranche.pdf",
       "status": "ok",
-      "bytes": 158238
+      "bytes": 158238,
+      "ocr_markdown": "2013/2013-002/annex/TOFChecklistPerTranche.paddleocr.md",
+      "ocr_json": "2013/2013-002/annex/TOFChecklistPerTranche.paddleocr.json"
     },
     {
       "label": "• VSD Checklist for Tranche I",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/VSDChecklistPerTranche.pdf",
       "path": "2013/2013-002/annex/VSDChecklistPerTranche.pdf",
       "status": "ok",
-      "bytes": 154458
+      "bytes": 154458,
+      "ocr_markdown": "2013/2013-002/annex/VSDChecklistPerTranche.paddleocr.md",
+      "ocr_json": "2013/2013-002/annex/VSDChecklistPerTranche.paddleocr.json"
     },
     {
       "label": "• CABG",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/ChecklistofMandatoryandOtherServicesCABG.pdf",
       "path": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesCABG.pdf",
       "status": "ok",
-      "bytes": 188217
+      "bytes": 188217,
+      "ocr_markdown": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesCABG.paddleocr.md",
+      "ocr_json": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesCABG.paddleocr.json"
     },
     {
       "label": "• TOF",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/ChecklistofMandatoryandOtherServicesTranche1-TOF.pdf",
       "path": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesTranche1-TOF.pdf",
       "status": "ok",
-      "bytes": 194882
+      "bytes": 194882,
+      "ocr_markdown": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesTranche1-TOF.paddleocr.md",
+      "ocr_json": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesTranche1-TOF.paddleocr.json"
     },
     {
       "label": "• VSD",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/ChecklistofMandatoryandOtherServicesTranche1-VSD.pdf",
       "path": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesTranche1-VSD.pdf",
       "status": "ok",
-      "bytes": 195263
+      "bytes": 195263,
+      "ocr_markdown": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesTranche1-VSD.paddleocr.md",
+      "ocr_json": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesTranche1-VSD.paddleocr.json"
     },
     {
       "label": "• Surgery for Cervical Cancer Stage IA1 - II A1",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/ChecklistofMandatoryandOtherServicesCCASurgery.pdf",
       "path": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesCCASurgery.pdf",
       "status": "ok",
-      "bytes": 148162
+      "bytes": 148162,
+      "ocr_markdown": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesCCASurgery.paddleocr.md",
+      "ocr_json": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesCCASurgery.paddleocr.json"
     },
     {
       "label": "• Chemotherapy, High Dose Brachytherapy (Low Dose) with Cobalt Cervical Cancer",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/ChecklistofMandatoryandOtherServicespertrancheCCAchemoradwithcobalt.pdf",
       "path": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicespertrancheCCAchemoradwithcobalt.pdf",
       "status": "ok",
-      "bytes": 151500
+      "bytes": 151500,
+      "ocr_markdown": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicespertrancheCCAchemoradwithcobalt.paddleocr.md",
+      "ocr_json": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicespertrancheCCAchemoradwithcobalt.paddleocr.json"
     },
     {
       "label": "• Chemotheraphy, Hight Dose Brachytherapy and Linear Accelerator for Cervical Cancer",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/ChecklistofMandatoryandOtherServicespertrancheCCAchemoradwithlinac.pdf",
       "path": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicespertrancheCCAchemoradwithlinac.pdf",
       "status": "ok",
-      "bytes": 151452
+      "bytes": 151452,
+      "ocr_markdown": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicespertrancheCCAchemoradwithlinac.paddleocr.md",
+      "ocr_json": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicespertrancheCCAchemoradwithlinac.paddleocr.json"
     }
   ],
   "tamang_sagot": []

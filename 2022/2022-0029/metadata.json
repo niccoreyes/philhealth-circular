@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2022/circ2022-0029.pdf",
     "path": "2022/2022-0029/main.pdf",
     "status": "ok",
-    "bytes": 813661
+    "bytes": 813661,
+    "ocr_markdown": "2022/2022-0029/main.paddleocr.md",
+    "ocr_json": "2022/2022-0029/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,35 +21,45 @@
       "url": "https://www.philhealth.gov.ph/circulars/2022/029/AnnexA_DocumentaryRequirementsforAccreditationofHealthCareProfessionals.pdf",
       "path": "2022/2022-0029/annex/AnnexA_DocumentaryRequirementsforAccreditationofHealthCareProfessionals.pdf",
       "status": "ok",
-      "bytes": 647534
+      "bytes": 647534,
+      "ocr_markdown": "2022/2022-0029/annex/AnnexA_DocumentaryRequirementsforAccreditationofHealthCareProfessionals.paddleocr.md",
+      "ocr_json": "2022/2022-0029/annex/AnnexA_DocumentaryRequirementsforAccreditationofHealthCareProfessionals.paddleocr.json"
     },
     {
       "label": "Annex B - Provider Data Record for Health Care Professionals",
       "url": "https://www.philhealth.gov.ph/circulars/2022/029/AnnexB_ProviderDataRecordforHealthCareProfessionals.pdf",
       "path": "2022/2022-0029/annex/AnnexB_ProviderDataRecordforHealthCareProfessionals.pdf",
       "status": "ok",
-      "bytes": 1256092
+      "bytes": 1256092,
+      "ocr_markdown": "2022/2022-0029/annex/AnnexB_ProviderDataRecordforHealthCareProfessionals.paddleocr.md",
+      "ocr_json": "2022/2022-0029/annex/AnnexB_ProviderDataRecordforHealthCareProfessionals.paddleocr.json"
     },
     {
       "label": "Annex C - Supporting Documents for Updating of Records of Health Care Professionals",
       "url": "https://www.philhealth.gov.ph/circulars/2022/029/AnnexC_SupportingDocumentsforUpdatingofRecordsofHealthCareProfessionals.pdf",
       "path": "2022/2022-0029/annex/AnnexC_SupportingDocumentsforUpdatingofRecordsofHealthCareProfessionals.pdf",
       "status": "ok",
-      "bytes": 713504
+      "bytes": 713504,
+      "ocr_markdown": "2022/2022-0029/annex/AnnexC_SupportingDocumentsforUpdatingofRecordsofHealthCareProfessionals.paddleocr.md",
+      "ocr_json": "2022/2022-0029/annex/AnnexC_SupportingDocumentsforUpdatingofRecordsofHealthCareProfessionals.paddleocr.json"
     },
     {
       "label": "Annex D - Performance Commitment for Health Care Professionals (Revised October 2022)",
       "url": "https://www.philhealth.gov.ph/circulars/2022/029/AnnexD_PerformanceCommitmentforHealthCareProfessionals(RevisedOctober2022).pdf",
       "path": "2022/2022-0029/annex/AnnexD_PerformanceCommitmentforHealthCareProfessionals_RevisedOctober2022.pdf",
       "status": "ok",
-      "bytes": 428595
+      "bytes": 428595,
+      "ocr_markdown": "2022/2022-0029/annex/AnnexD_PerformanceCommitmentforHealthCareProfessionals_RevisedOctober2022.paddleocr.md",
+      "ocr_json": "2022/2022-0029/annex/AnnexD_PerformanceCommitmentforHealthCareProfessionals_RevisedOctober2022.paddleocr.json"
     },
     {
       "label": "Annex E - PhilHealth Regional Offices Coverage Areas and Contact Information",
       "url": "https://www.philhealth.gov.ph/circulars/2022/029/AnnexE_PhilHealthRegionalOfficesCoverageAreasandContactInformation.pdf",
       "path": "2022/2022-0029/annex/AnnexE_PhilHealthRegionalOfficesCoverageAreasandContactInformation.pdf",
       "status": "ok",
-      "bytes": 597377
+      "bytes": 597377,
+      "ocr_markdown": "2022/2022-0029/annex/AnnexE_PhilHealthRegionalOfficesCoverageAreasandContactInformation.paddleocr.md",
+      "ocr_json": "2022/2022-0029/annex/AnnexE_PhilHealthRegionalOfficesCoverageAreasandContactInformation.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -56,7 +68,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2022/TS_circ2022-0029.pdf",
       "path": "2022/2022-0029/tamang_sagot/TS_circ2022-0029.pdf",
       "status": "ok",
-      "bytes": 250943
+      "bytes": 250943,
+      "ocr_markdown": "2022/2022-0029/tamang_sagot/TS_circ2022-0029.paddleocr.md",
+      "ocr_json": "2022/2022-0029/tamang_sagot/TS_circ2022-0029.paddleocr.json"
     }
   ]
 }

@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2024/PC2024-0012.pdf",
     "path": "2024/2024-0012/main.pdf",
     "status": "ok",
-    "bytes": 14468899
+    "bytes": 14468899,
+    "ocr_markdown": "2024/2024-0012/main.paddleocr.md",
+    "ocr_json": "2024/2024-0012/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,42 +21,54 @@
       "url": "https://www.philhealth.gov.ph/circulars/2024/0012/AnnexA_List_of_Medical_Case_Rates.pdf",
       "path": "2024/2024-0012/annex/AnnexA_List_of_Medical_Case_Rates.pdf",
       "status": "ok",
-      "bytes": 2601156
+      "bytes": 2601156,
+      "ocr_markdown": "2024/2024-0012/annex/AnnexA_List_of_Medical_Case_Rates.paddleocr.md",
+      "ocr_json": "2024/2024-0012/annex/AnnexA_List_of_Medical_Case_Rates.paddleocr.json"
     },
     {
       "label": "Annex B - List of Procedure Case Rates",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0012/AnnexB_List_of_Procedure_Case_Rates.pdf",
       "path": "2024/2024-0012/annex/AnnexB_List_of_Procedure_Case_Rates.pdf",
       "status": "ok",
-      "bytes": 2650746
+      "bytes": 2650746,
+      "ocr_markdown": "2024/2024-0012/annex/AnnexB_List_of_Procedure_Case_Rates.paddleocr.md",
+      "ocr_json": "2024/2024-0012/annex/AnnexB_List_of_Procedure_Case_Rates.paddleocr.json"
     },
     {
       "label": "Annex C - List of Excluded Benefits from 30 inflation",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0012/AnnexC_List_of_Excluded_Benefits_from_30_inflation.pdf",
       "path": "2024/2024-0012/annex/AnnexC_List_of_Excluded_Benefits_from_30_inflation.pdf",
       "status": "ok",
-      "bytes": 208579
+      "bytes": 208579,
+      "ocr_markdown": "2024/2024-0012/annex/AnnexC_List_of_Excluded_Benefits_from_30_inflation.paddleocr.md",
+      "ocr_json": "2024/2024-0012/annex/AnnexC_List_of_Excluded_Benefits_from_30_inflation.paddleocr.json"
     },
     {
       "label": "Annex D - List of Medical Conditions and Procedures allowed as Second Case Rate",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0012/AnnexD_List_of_Medical_Conditions_and_Procedures_allowed_as_Second_Case_Rate.pdf",
       "path": "2024/2024-0012/annex/AnnexD_List_of_Medical_Conditions_and_Procedures_allowed_as_Second_Case_Rate.pdf",
       "status": "ok",
-      "bytes": 457462
+      "bytes": 457462,
+      "ocr_markdown": "2024/2024-0012/annex/AnnexD_List_of_Medical_Conditions_and_Procedures_allowed_as_Second_Case_Rate.paddleocr.md",
+      "ocr_json": "2024/2024-0012/annex/AnnexD_List_of_Medical_Conditions_and_Procedures_allowed_as_Second_Case_Rate.paddleocr.json"
     },
     {
       "label": "Annex E - List of Medical Case Rates for Primary Care",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0012/AnnexE_List_of_Medical_Case_Rates_for_Primary_Care.pdf",
       "path": "2024/2024-0012/annex/AnnexE_List_of_Medical_Case_Rates_for_Primary_Care.pdf",
       "status": "ok",
-      "bytes": 374360
+      "bytes": 374360,
+      "ocr_markdown": "2024/2024-0012/annex/AnnexE_List_of_Medical_Case_Rates_for_Primary_Care.paddleocr.md",
+      "ocr_json": "2024/2024-0012/annex/AnnexE_List_of_Medical_Case_Rates_for_Primary_Care.paddleocr.json"
     },
     {
       "label": "Annex F - List of Procedure Case Rates for Primary Care",
       "url": "https://www.philhealth.gov.ph/circulars/2024/0012/AnnexF_List_of_Procedure_Case_Rates_for_Primary_Care.pdf",
       "path": "2024/2024-0012/annex/AnnexF_List_of_Procedure_Case_Rates_for_Primary_Care.pdf",
       "status": "ok",
-      "bytes": 392871
+      "bytes": 392871,
+      "ocr_markdown": "2024/2024-0012/annex/AnnexF_List_of_Procedure_Case_Rates_for_Primary_Care.paddleocr.md",
+      "ocr_json": "2024/2024-0012/annex/AnnexF_List_of_Procedure_Case_Rates_for_Primary_Care.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -63,7 +77,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2024/TS_PC2024-0012.pdf",
       "path": "2024/2024-0012/tamang_sagot/TS_PC2024-0012.pdf",
       "status": "ok",
-      "bytes": 226122
+      "bytes": 226122,
+      "ocr_markdown": "2024/2024-0012/tamang_sagot/TS_PC2024-0012.paddleocr.md",
+      "ocr_json": "2024/2024-0012/tamang_sagot/TS_PC2024-0012.paddleocr.json"
     }
   ]
 }

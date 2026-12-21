@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2020/circ2020-0017.pdf",
     "path": "2020/2020-0017/main.pdf",
     "status": "ok",
-    "bytes": 1096136
+    "bytes": 1096136,
+    "ocr_markdown": "2020/2020-0017/main.paddleocr.md",
+    "ocr_json": "2020/2020-0017/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,21 +21,27 @@
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexA-GuidelinesForAccreditingSARS-CoV2Labs.pdf",
       "path": "2020/2020-0017/annex/AnnexA-GuidelinesForAccreditingSARS-CoV2Labs.pdf",
       "status": "ok",
-      "bytes": 84307
+      "bytes": 84307,
+      "ocr_markdown": "2020/2020-0017/annex/AnnexA-GuidelinesForAccreditingSARS-CoV2Labs.paddleocr.md",
+      "ocr_json": "2020/2020-0017/annex/AnnexA-GuidelinesForAccreditingSARS-CoV2Labs.paddleocr.json"
     },
     {
       "label": "Annex C - SARS-CoV-2 Claims Summary Form",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexC_SARS-CoV2_ClaimSummaryForm.pdf",
       "path": "2020/2020-0017/annex/AnnexC_SARS-CoV2_ClaimSummaryForm.pdf",
       "status": "ok",
-      "bytes": 62232
+      "bytes": 62232,
+      "ocr_markdown": "2020/2020-0017/annex/AnnexC_SARS-CoV2_ClaimSummaryForm.paddleocr.md",
+      "ocr_json": "2020/2020-0017/annex/AnnexC_SARS-CoV2_ClaimSummaryForm.paddleocr.json"
     },
     {
       "label": "Annex D - Waiver Form",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexD_WaiverForm.pdf",
       "path": "2020/2020-0017/annex/AnnexD_WaiverForm.pdf",
       "status": "ok",
-      "bytes": 59503
+      "bytes": 59503,
+      "ocr_markdown": "2020/2020-0017/annex/AnnexD_WaiverForm.paddleocr.md",
+      "ocr_json": "2020/2020-0017/annex/AnnexD_WaiverForm.paddleocr.json"
     }
   ],
   "tamang_sagot": []

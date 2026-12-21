@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2023/PC2023-0012.pdf",
     "path": "2023/2023-0012/main.pdf",
     "status": "ok",
-    "bytes": 1772340
+    "bytes": 1772340,
+    "ocr_markdown": "2023/2023-0012/main.paddleocr.md",
+    "ocr_json": "2023/2023-0012/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,35 +21,45 @@
       "url": "https://www.philhealth.gov.ph/downloads/accreditation/AnnexA_DocumentaryRequirementsforAccreditationofHealthFacilities2023_v1.pdf",
       "path": "2023/2023-0012/annex/AnnexA_DocumentaryRequirementsforAccreditationofHealthFacilities2023_v1.pdf",
       "status": "ok",
-      "bytes": 816953
+      "bytes": 816953,
+      "ocr_markdown": "2023/2023-0012/annex/AnnexA_DocumentaryRequirementsforAccreditationofHealthFacilities2023_v1.paddleocr.md",
+      "ocr_json": "2023/2023-0012/annex/AnnexA_DocumentaryRequirementsforAccreditationofHealthFacilities2023_v1.paddleocr.json"
     },
     {
       "label": "Annex B - Provider Data Record for Health Facilities (FILLABLE)",
       "url": "https://www.philhealth.gov.ph/downloads/accreditation/ANNEXB_PDR-HF-230804_FILLABLE.pdf",
       "path": "2023/2023-0012/annex/ANNEXB_PDR-HF-230804_FILLABLE.pdf",
       "status": "ok",
-      "bytes": 1018371
+      "bytes": 1018371,
+      "ocr_markdown": "2023/2023-0012/annex/ANNEXB_PDR-HF-230804_FILLABLE.paddleocr.md",
+      "ocr_json": "2023/2023-0012/annex/ANNEXB_PDR-HF-230804_FILLABLE.paddleocr.json"
     },
     {
       "label": "Annex C - Performance Commitment for Health Facilities (Revised June 2023) (FILLABLE)",
       "url": "https://www.philhealth.gov.ph/downloads/accreditation/AnnexC_PerformanceCommitment(Revised062023).pdf",
       "path": "2023/2023-0012/annex/AnnexC_PerformanceCommitment_Revised062023.pdf",
       "status": "ok",
-      "bytes": 139082
+      "bytes": 139082,
+      "ocr_markdown": "2023/2023-0012/annex/AnnexC_PerformanceCommitment_Revised062023.paddleocr.md",
+      "ocr_json": "2023/2023-0012/annex/AnnexC_PerformanceCommitment_Revised062023.paddleocr.json"
     },
     {
       "label": "Annex D - Classification of Administrative Offenses of Health Care Providers as Provided in RA No. 10606",
       "url": "https://www.philhealth.gov.ph/downloads/accreditation/AnnexD_ClassificationOfAdministrativeOffensesOfHealthCareProviders.pdf",
       "path": "2023/2023-0012/annex/AnnexD_ClassificationOfAdministrativeOffensesOfHealthCareProviders.pdf",
       "status": "ok",
-      "bytes": 372089
+      "bytes": 372089,
+      "ocr_markdown": "2023/2023-0012/annex/AnnexD_ClassificationOfAdministrativeOffensesOfHealthCareProviders.paddleocr.md",
+      "ocr_json": "2023/2023-0012/annex/AnnexD_ClassificationOfAdministrativeOffensesOfHealthCareProviders.paddleocr.json"
     },
     {
       "label": "Annex E - Classification of Offenses of Health Care Providers as Provided in the PROAC of RA No. 11223",
       "url": "https://www.philhealth.gov.ph/downloads/accreditation/AnnexE_ClassificationOfOffensesOfHealthCareProviders.pdf",
       "path": "2023/2023-0012/annex/AnnexE_ClassificationOfOffensesOfHealthCareProviders.pdf",
       "status": "ok",
-      "bytes": 500803
+      "bytes": 500803,
+      "ocr_markdown": "2023/2023-0012/annex/AnnexE_ClassificationOfOffensesOfHealthCareProviders.paddleocr.md",
+      "ocr_json": "2023/2023-0012/annex/AnnexE_ClassificationOfOffensesOfHealthCareProviders.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -56,7 +68,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2023/TS_PC2023-0012.pdf",
       "path": "2023/2023-0012/tamang_sagot/TS_PC2023-0012.pdf",
       "status": "ok",
-      "bytes": 204607
+      "bytes": 204607,
+      "ocr_markdown": "2023/2023-0012/tamang_sagot/TS_PC2023-0012.paddleocr.md",
+      "ocr_json": "2023/2023-0012/tamang_sagot/TS_PC2023-0012.paddleocr.json"
     }
   ]
 }

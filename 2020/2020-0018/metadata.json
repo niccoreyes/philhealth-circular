@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2020/circ2020-0018.pdf",
     "path": "2020/2020-0018/main.pdf",
     "status": "ok",
-    "bytes": 833450
+    "bytes": 833450,
+    "ocr_markdown": "2020/2020-0018/main.paddleocr.md",
+    "ocr_json": "2020/2020-0018/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,77 +21,99 @@
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexA_PDR-HCI.pdf",
       "path": "2020/2020-0018/annex/AnnexA_PDR-HCI.pdf",
       "status": "ok",
-      "bytes": 167274
+      "bytes": 167274,
+      "ocr_markdown": "2020/2020-0018/annex/AnnexA_PDR-HCI.paddleocr.md",
+      "ocr_json": "2020/2020-0018/annex/AnnexA_PDR-HCI.paddleocr.json"
     },
     {
       "label": "Annex B - Performance Commitment",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexB_PerformanceCommitment-HCI.pdf",
       "path": "2020/2020-0018/annex/AnnexB_PerformanceCommitment-HCI.pdf",
       "status": "ok",
-      "bytes": 204845
+      "bytes": 204845,
+      "ocr_markdown": "2020/2020-0018/annex/AnnexB_PerformanceCommitment-HCI.paddleocr.md",
+      "ocr_json": "2020/2020-0018/annex/AnnexB_PerformanceCommitment-HCI.paddleocr.json"
     },
     {
       "label": "Annex C - Supplemental Provider Data Record",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexC_SupplementalPDR.pdf",
       "path": "2020/2020-0018/annex/AnnexC_SupplementalPDR.pdf",
       "status": "ok",
-      "bytes": 279049
+      "bytes": 279049,
+      "ocr_markdown": "2020/2020-0018/annex/AnnexC_SupplementalPDR.paddleocr.md",
+      "ocr_json": "2020/2020-0018/annex/AnnexC_SupplementalPDR.paddleocr.json"
     },
     {
       "label": "Annex D - Possible Scenarios in Terms of CIU Management and Ownership",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexD_ PossibleScenarios.pdf",
       "path": "2020/2020-0018/annex/AnnexD__PossibleScenarios.pdf",
       "status": "ok",
-      "bytes": 93222
+      "bytes": 93222,
+      "ocr_markdown": "2020/2020-0018/annex/AnnexD__PossibleScenarios.paddleocr.md",
+      "ocr_json": "2020/2020-0018/annex/AnnexD__PossibleScenarios.paddleocr.json"
     },
     {
       "label": "Annex E - Mandatory and Other Health Services",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexE_Mandatory&OtherHealthServices.pdf",
       "path": "2020/2020-0018/annex/AnnexE_Mandatory_OtherHealthServices.pdf",
       "status": "ok",
-      "bytes": 88848
+      "bytes": 88848,
+      "ocr_markdown": "2020/2020-0018/annex/AnnexE_Mandatory_OtherHealthServices.paddleocr.md",
+      "ocr_json": "2020/2020-0018/annex/AnnexE_Mandatory_OtherHealthServices.paddleocr.json"
     },
     {
       "label": "Annex F - Clinical and Social Criteria",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexF_Clinical&SocialCriteria.pdf",
       "path": "2020/2020-0018/annex/AnnexF_Clinical_SocialCriteria.pdf",
       "status": "ok",
-      "bytes": 302002
+      "bytes": 302002,
+      "ocr_markdown": "2020/2020-0018/annex/AnnexF_Clinical_SocialCriteria.paddleocr.md",
+      "ocr_json": "2020/2020-0018/annex/AnnexF_Clinical_SocialCriteria.paddleocr.json"
     },
     {
       "label": "Annex G - Package Rate and Rules on Co-pay",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexG_PackageRate&RulesOnCo-pay.pdf",
       "path": "2020/2020-0018/annex/AnnexG_PackageRate_RulesOnCo-pay.pdf",
       "status": "ok",
-      "bytes": 73306
+      "bytes": 73306,
+      "ocr_markdown": "2020/2020-0018/annex/AnnexG_PackageRate_RulesOnCo-pay.paddleocr.md",
+      "ocr_json": "2020/2020-0018/annex/AnnexG_PackageRate_RulesOnCo-pay.paddleocr.json"
     },
     {
       "label": "Annex G1 - Expenditure and Utilization Report",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexG1_Expenditure&UtilizationReport.pdf",
       "path": "2020/2020-0018/annex/AnnexG1_Expenditure_UtilizationReport.pdf",
       "status": "ok",
-      "bytes": 177674
+      "bytes": 177674,
+      "ocr_markdown": "2020/2020-0018/annex/AnnexG1_Expenditure_UtilizationReport.paddleocr.md",
+      "ocr_json": "2020/2020-0018/annex/AnnexG1_Expenditure_UtilizationReport.paddleocr.json"
     },
     {
       "label": "Annex G2 - Case Investigation Form",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexG2_CIF.pdf",
       "path": "2020/2020-0018/annex/AnnexG2_CIF.pdf",
       "status": "ok",
-      "bytes": 243800
+      "bytes": 243800,
+      "ocr_markdown": "2020/2020-0018/annex/AnnexG2_CIF.paddleocr.md",
+      "ocr_json": "2020/2020-0018/annex/AnnexG2_CIF.paddleocr.json"
     },
     {
       "label": "Annex G3- List Of Admitted Patient",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexG3_ListOfAdmittedPatient.pdf",
       "path": "2020/2020-0018/annex/AnnexG3_ListOfAdmittedPatient.pdf",
       "status": "ok",
-      "bytes": 58005
+      "bytes": 58005,
+      "ocr_markdown": "2020/2020-0018/annex/AnnexG3_ListOfAdmittedPatient.paddleocr.md",
+      "ocr_json": "2020/2020-0018/annex/AnnexG3_ListOfAdmittedPatient.paddleocr.json"
     },
     {
       "label": "PhilHealth's guidelines for Community Isolation Benefit Package",
       "url": "https://www.philhealth.gov.ph/covid/Guidelines_CommunityIsolationBenefitPackage.pdf",
       "path": "2020/2020-0018/annex/Guidelines_CommunityIsolationBenefitPackage.pdf",
       "status": "ok",
-      "bytes": 5957228
+      "bytes": 5957228,
+      "ocr_markdown": "2020/2020-0018/annex/Guidelines_CommunityIsolationBenefitPackage.paddleocr.md",
+      "ocr_json": "2020/2020-0018/annex/Guidelines_CommunityIsolationBenefitPackage.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -98,7 +122,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2020/TS_circ2020-0018.pdf",
       "path": "2020/2020-0018/tamang_sagot/TS_circ2020-0018.pdf",
       "status": "ok",
-      "bytes": 179293
+      "bytes": 179293,
+      "ocr_markdown": "2020/2020-0018/tamang_sagot/TS_circ2020-0018.paddleocr.md",
+      "ocr_json": "2020/2020-0018/tamang_sagot/TS_circ2020-0018.paddleocr.json"
     }
   ]
 }

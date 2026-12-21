@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2007/circ10_2007.pdf",
     "path": "2007/2007-010/main.pdf",
     "status": "ok",
-    "bytes": 117768
+    "bytes": 117768,
+    "ocr_markdown": "2007/2007-010/main.paddleocr.md",
+    "ocr_json": "2007/2007-010/main.paddleocr.json"
   },
   "annexes": [],
   "tamang_sagot": []

@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2024/PC2024-0025.pdf",
     "path": "2024/2024-0025/main.pdf",
     "status": "ok",
-    "bytes": 509741
+    "bytes": 509741,
+    "ocr_markdown": "2024/2024-0025/main.paddleocr.md",
+    "ocr_json": "2024/2024-0025/main.paddleocr.json"
   },
   "annexes": [],
   "tamang_sagot": []

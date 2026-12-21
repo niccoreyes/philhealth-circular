@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2013/circ35_2013.pdf",
     "path": "2013/2013-035/main.pdf",
     "status": "ok",
-    "bytes": 4763991
+    "bytes": 4763991,
+    "ocr_markdown": "2013/2013-035/main.paddleocr.md",
+    "ocr_json": "2013/2013-035/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,119 +21,153 @@
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex1_ListOfMedicalCaseRates.pdf",
       "path": "2013/2013-035/annex/Annex1_ListOfMedicalCaseRates.pdf",
       "status": "ok",
-      "bytes": 3267869
+      "bytes": 3267869,
+      "ocr_markdown": "2013/2013-035/annex/Annex1_ListOfMedicalCaseRates.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex1_ListOfMedicalCaseRates.paddleocr.json"
     },
     {
       "label": "• Annex 2: List Of Procedure Case Rates",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex2_ListOfProcedureCaseRates.pdf",
       "path": "2013/2013-035/annex/Annex2_ListOfProcedureCaseRates.pdf",
       "status": "ok",
-      "bytes": 2524008
+      "bytes": 2524008,
+      "ocr_markdown": "2013/2013-035/annex/Annex2_ListOfProcedureCaseRates.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex2_ListOfProcedureCaseRates.paddleocr.json"
     },
     {
       "label": "• Annex 3: List Of Medical Conditions And Procedures Allowed As Second Case Rate",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex3_ListOfMedicalConditionsAndProceduresAllowedAsSecondCaseRate.pdf",
       "path": "2013/2013-035/annex/Annex3_ListOfMedicalConditionsAndProceduresAllowedAsSecondCaseRate.pdf",
       "status": "ok",
-      "bytes": 614215
+      "bytes": 614215,
+      "ocr_markdown": "2013/2013-035/annex/Annex3_ListOfMedicalConditionsAndProceduresAllowedAsSecondCaseRate.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex3_ListOfMedicalConditionsAndProceduresAllowedAsSecondCaseRate.paddleocr.json"
     },
     {
       "label": "• Annex 4: Examples And Scenarios For The All Case Rates Implementing Guidelines",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex4_ExamplesAndScenariosForTheAllCaseRatesImplementingGuidelines.pdf",
       "path": "2013/2013-035/annex/Annex4_ExamplesAndScenariosForTheAllCaseRatesImplementingGuidelines.pdf",
       "status": "ok",
-      "bytes": 931997
+      "bytes": 931997,
+      "ocr_markdown": "2013/2013-035/annex/Annex4_ExamplesAndScenariosForTheAllCaseRatesImplementingGuidelines.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex4_ExamplesAndScenariosForTheAllCaseRatesImplementingGuidelines.paddleocr.json"
     },
     {
       "label": "• Annex 5: List Of Medical Case Rates For Primary Care Facilities - Infirmaries/Dispensaries",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex5_ListOfMedicalCaseRatesForPrimaryCareFacilities.pdf",
       "path": "2013/2013-035/annex/Annex5_ListOfMedicalCaseRatesForPrimaryCareFacilities.pdf",
       "status": "ok",
-      "bytes": 487947
+      "bytes": 487947,
+      "ocr_markdown": "2013/2013-035/annex/Annex5_ListOfMedicalCaseRatesForPrimaryCareFacilities.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex5_ListOfMedicalCaseRatesForPrimaryCareFacilities.paddleocr.json"
     },
     {
       "label": "• Annex 6: List Of Procedure Case Rates For Primary Care Facilities - Infirmaries/Dispensaries",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex6_ListOfProcedureCaseRatesForPrimaryCareFacilities.pdf",
       "path": "2013/2013-035/annex/Annex6_ListOfProcedureCaseRatesForPrimaryCareFacilities.pdf",
       "status": "ok",
-      "bytes": 497897
+      "bytes": 497897,
+      "ocr_markdown": "2013/2013-035/annex/Annex6_ListOfProcedureCaseRatesForPrimaryCareFacilities.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex6_ListOfProcedureCaseRatesForPrimaryCareFacilities.paddleocr.json"
     },
     {
       "label": "• Annex 7: List Of Procedures With Laterality",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex7_ListOfProceduresWithLaterality.pdf",
       "path": "2013/2013-035/annex/Annex7_ListOfProceduresWithLaterality.pdf",
       "status": "ok",
-      "bytes": 335714
+      "bytes": 335714,
+      "ocr_markdown": "2013/2013-035/annex/Annex7_ListOfProceduresWithLaterality.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex7_ListOfProceduresWithLaterality.paddleocr.json"
     },
     {
       "label": "• Annex 8: List Of Medical Conditions Allowed For Referral Package",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex8_ListOfMedicalConditionsAllowedForReferralPackage.pdf",
       "path": "2013/2013-035/annex/Annex8_ListOfMedicalConditionsAllowedForReferralPackage.pdf",
       "status": "ok",
-      "bytes": 251789
+      "bytes": 251789,
+      "ocr_markdown": "2013/2013-035/annex/Annex8_ListOfMedicalConditionsAllowedForReferralPackage.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex8_ListOfMedicalConditionsAllowedForReferralPackage.paddleocr.json"
     },
     {
       "label": "• Annex 9: Referral Form",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex9_ReferralForm.pdf",
       "path": "2013/2013-035/annex/Annex9_ReferralForm.pdf",
       "status": "ok",
-      "bytes": 271120
+      "bytes": 271120,
+      "ocr_markdown": "2013/2013-035/annex/Annex9_ReferralForm.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex9_ReferralForm.paddleocr.json"
     },
     {
       "label": "• Annex 10: List Of Alternative Documents For Record Of Operative Or Surgical Technique",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex10_ListOfAlternativeDocumentsForRecordOfOperativeOrSurgicalTechnique.pdf",
       "path": "2013/2013-035/annex/Annex10_ListOfAlternativeDocumentsForRecordOfOperativeOrSurgicalTechnique.pdf",
       "status": "ok",
-      "bytes": 291301
+      "bytes": 291301,
+      "ocr_markdown": "2013/2013-035/annex/Annex10_ListOfAlternativeDocumentsForRecordOfOperativeOrSurgicalTechnique.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex10_ListOfAlternativeDocumentsForRecordOfOperativeOrSurgicalTechnique.paddleocr.json"
     },
     {
       "label": "• Annex 11: Guidelines On The Proper Accomplishment Of Claim Form1 (November 2013)",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex11_GuidelinesOnTheProperAccomplishmentOfClaimForm1(November2013).pdf",
       "path": "2013/2013-035/annex/Annex11_GuidelinesOnTheProperAccomplishmentOfClaimForm1_November2013.pdf",
       "status": "ok",
-      "bytes": 188927
+      "bytes": 188927,
+      "ocr_markdown": "2013/2013-035/annex/Annex11_GuidelinesOnTheProperAccomplishmentOfClaimForm1_November2013.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex11_GuidelinesOnTheProperAccomplishmentOfClaimForm1_November2013.paddleocr.json"
     },
     {
       "label": "• Annex 11: Guidelines On The Proper Accomplishment Of Claim Form 2 (November 2013)",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex11_GuidelinesOnTheProperAccomplishmentOfClaimForm2(November2013).pdf",
       "path": "2013/2013-035/annex/Annex11_GuidelinesOnTheProperAccomplishmentOfClaimForm2_November2013.pdf",
       "status": "ok",
-      "bytes": 268769
+      "bytes": 268769,
+      "ocr_markdown": "2013/2013-035/annex/Annex11_GuidelinesOnTheProperAccomplishmentOfClaimForm2_November2013.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex11_GuidelinesOnTheProperAccomplishmentOfClaimForm2_November2013.paddleocr.json"
     },
     {
       "label": "• Annex 11: Important Reminders For The PhilHealth Claim Forms 1, 2 and 3 (November 2013)",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex11_ImportantRemindersForThePhilHealthClaimForms(November2013).pdf",
       "path": "2013/2013-035/annex/Annex11_ImportantRemindersForThePhilHealthClaimForms_November2013.pdf",
       "status": "ok",
-      "bytes": 122960
+      "bytes": 122960,
+      "ocr_markdown": "2013/2013-035/annex/Annex11_ImportantRemindersForThePhilHealthClaimForms_November2013.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex11_ImportantRemindersForThePhilHealthClaimForms_November2013.paddleocr.json"
     },
     {
       "label": "• Annex 11: PhilHealth Claim Form 1 (revised November 2013)",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex11_PhilHealthClaimForm1(revisedNovember2013).pdf",
       "path": "2013/2013-035/annex/Annex11_PhilHealthClaimForm1_revisedNovember2013.pdf",
       "status": "ok",
-      "bytes": 215833
+      "bytes": 215833,
+      "ocr_markdown": "2013/2013-035/annex/Annex11_PhilHealthClaimForm1_revisedNovember2013.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex11_PhilHealthClaimForm1_revisedNovember2013.paddleocr.json"
     },
     {
       "label": "• Annex 11: PhilHealth Claim Form 2 (revised November 2013)",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex11_PhilHealthClaimForm2(revisedNovember2013).pdf",
       "path": "2013/2013-035/annex/Annex11_PhilHealthClaimForm2_revisedNovember2013.pdf",
       "status": "ok",
-      "bytes": 241936
+      "bytes": 241936,
+      "ocr_markdown": "2013/2013-035/annex/Annex11_PhilHealthClaimForm2_revisedNovember2013.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex11_PhilHealthClaimForm2_revisedNovember2013.paddleocr.json"
     },
     {
       "label": "• Annex 11: PhilHealth Claim Form 3 Frontpage (revised November 2013)",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex11_PhilHealthClaimForm3_Frontpage(revisedNovember2013).pdf",
       "path": "2013/2013-035/annex/Annex11_PhilHealthClaimForm3_Frontpage_revisedNovember2013.pdf",
       "status": "ok",
-      "bytes": 82519
+      "bytes": 82519,
+      "ocr_markdown": "2013/2013-035/annex/Annex11_PhilHealthClaimForm3_Frontpage_revisedNovember2013.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex11_PhilHealthClaimForm3_Frontpage_revisedNovember2013.paddleocr.json"
     },
     {
       "label": "• Annex 11: PhilHealth Claim Form 3 Backpage (revised November 2013)",
       "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/circ35_2013/Annex11_PhilHealthClaimForm3_Backpage(revisedNovember2013).pdf",
       "path": "2013/2013-035/annex/Annex11_PhilHealthClaimForm3_Backpage_revisedNovember2013.pdf",
       "status": "ok",
-      "bytes": 99034
+      "bytes": 99034,
+      "ocr_markdown": "2013/2013-035/annex/Annex11_PhilHealthClaimForm3_Backpage_revisedNovember2013.paddleocr.md",
+      "ocr_json": "2013/2013-035/annex/Annex11_PhilHealthClaimForm3_Backpage_revisedNovember2013.paddleocr.json"
     }
   ],
   "tamang_sagot": []

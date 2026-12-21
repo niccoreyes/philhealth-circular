@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2020/circ2020-0011.pdf",
     "path": "2020/2020-0011/main.pdf",
     "status": "ok",
-    "bytes": 170917
+    "bytes": 170917,
+    "ocr_markdown": "2020/2020-0011/main.paddleocr.md",
+    "ocr_json": "2020/2020-0011/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,14 +21,18 @@
       "url": "https://www.philhealth.gov.ph/circulars/2020/ItemizedBillingNarratives.pdf",
       "path": "2020/2020-0011/annex/ItemizedBillingNarratives.pdf",
       "status": "ok",
-      "bytes": 141189
+      "bytes": 141189,
+      "ocr_markdown": "2020/2020-0011/annex/ItemizedBillingNarratives.paddleocr.md",
+      "ocr_json": "2020/2020-0011/annex/ItemizedBillingNarratives.paddleocr.json"
     },
     {
       "label": "2. Process flow for the submission of itemized billing and expenditure and utilization Report.",
       "url": "https://www.philhealth.gov.ph/circulars/2020/ProcessFlow-ItemizedBillingAndEUR.pdf",
       "path": "2020/2020-0011/annex/ProcessFlow-ItemizedBillingAndEUR.pdf",
       "status": "ok",
-      "bytes": 278973
+      "bytes": 278973,
+      "ocr_markdown": "2020/2020-0011/annex/ProcessFlow-ItemizedBillingAndEUR.paddleocr.md",
+      "ocr_json": "2020/2020-0011/annex/ProcessFlow-ItemizedBillingAndEUR.paddleocr.json"
     }
   ],
   "tamang_sagot": []

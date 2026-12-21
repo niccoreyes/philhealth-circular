@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2020/circ2020-0022.pdf",
     "path": "2020/2020-0022/main.pdf",
     "status": "ok",
-    "bytes": 1410439
+    "bytes": 1410439,
+    "ocr_markdown": "2020/2020-0022/main.paddleocr.md",
+    "ocr_json": "2020/2020-0022/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,77 +21,99 @@
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexA_RegistrationToAPhilHealthKonsultaProvider.pdf",
       "path": "2020/2020-0022/annex/AnnexA_RegistrationToAPhilHealthKonsultaProvider.pdf",
       "status": "ok",
-      "bytes": 373760
+      "bytes": 373760,
+      "ocr_markdown": "2020/2020-0022/annex/AnnexA_RegistrationToAPhilHealthKonsultaProvider.paddleocr.md",
+      "ocr_json": "2020/2020-0022/annex/AnnexA_RegistrationToAPhilHealthKonsultaProvider.paddleocr.json"
     },
     {
       "label": "Annex B - PhilHealth MOP for Assisted Registration",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexB_PhilHealthMOPforAssistedRegistration.pdf",
       "path": "2020/2020-0022/annex/AnnexB_PhilHealthMOPforAssistedRegistration.pdf",
       "status": "ok",
-      "bytes": 528117
+      "bytes": 528117,
+      "ocr_markdown": "2020/2020-0022/annex/AnnexB_PhilHealthMOPforAssistedRegistration.paddleocr.md",
+      "ocr_json": "2020/2020-0022/annex/AnnexB_PhilHealthMOPforAssistedRegistration.paddleocr.json"
     },
     {
       "label": "Annex B.2 - Checklist of PhilHealth Konsulta Drugs",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexB.2_ChecklistOfPhilHealthKonsultaDrugs_AsOfSeptember2022.pdf",
       "path": "2020/2020-0022/annex/AnnexB.2_ChecklistOfPhilHealthKonsultaDrugs_AsOfSeptember2022.pdf",
       "status": "ok",
-      "bytes": 198075
+      "bytes": 198075,
+      "ocr_markdown": "2020/2020-0022/annex/AnnexB.2_ChecklistOfPhilHealthKonsultaDrugs_AsOfSeptember2022.paddleocr.md",
+      "ocr_json": "2020/2020-0022/annex/AnnexB.2_ChecklistOfPhilHealthKonsultaDrugs_AsOfSeptember2022.paddleocr.json"
     },
     {
       "label": "Annex C - PhilHealth Konsulta Registration Form",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexC_PhilHealthKonsultaRegistrationForm.pdf",
       "path": "2020/2020-0022/annex/AnnexC_PhilHealthKonsultaRegistrationForm.pdf",
       "status": "ok",
-      "bytes": 233361
+      "bytes": 233361,
+      "ocr_markdown": "2020/2020-0022/annex/AnnexC_PhilHealthKonsultaRegistrationForm.paddleocr.md",
+      "ocr_json": "2020/2020-0022/annex/AnnexC_PhilHealthKonsultaRegistrationForm.paddleocr.json"
     },
     {
       "label": "Annex D - PhilHealth Konsulta Benefit Table",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexD_PhilHealthKonsultaBenefitTable.pdf",
       "path": "2020/2020-0022/annex/AnnexD_PhilHealthKonsultaBenefitTable.pdf",
       "status": "ok",
-      "bytes": 72556
+      "bytes": 72556,
+      "ocr_markdown": "2020/2020-0022/annex/AnnexD_PhilHealthKonsultaBenefitTable.paddleocr.md",
+      "ocr_json": "2020/2020-0022/annex/AnnexD_PhilHealthKonsultaBenefitTable.paddleocr.json"
     },
     {
       "label": "Annex E - List of Preventive Health Services based on Lifestage Guarantees",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexE_ListOfPreventiveHealthServicesbasedonLifestageGuarantees.pdf",
       "path": "2020/2020-0022/annex/AnnexE_ListOfPreventiveHealthServicesbasedonLifestageGuarantees.pdf",
       "status": "ok",
-      "bytes": 104570
+      "bytes": 104570,
+      "ocr_markdown": "2020/2020-0022/annex/AnnexE_ListOfPreventiveHealthServicesbasedonLifestageGuarantees.paddleocr.md",
+      "ocr_json": "2020/2020-0022/annex/AnnexE_ListOfPreventiveHealthServicesbasedonLifestageGuarantees.paddleocr.json"
     },
     {
       "label": "Annex F - Benefit Availment",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexF_BenefitAvailment.pdf",
       "path": "2020/2020-0022/annex/AnnexF_BenefitAvailment.pdf",
       "status": "ok",
-      "bytes": 374532
+      "bytes": 374532,
+      "ocr_markdown": "2020/2020-0022/annex/AnnexF_BenefitAvailment.paddleocr.md",
+      "ocr_json": "2020/2020-0022/annex/AnnexF_BenefitAvailment.paddleocr.json"
     },
     {
       "label": "Annex G - eKAS and ePresS",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexG_eKAS&ePresS.pdf",
       "path": "2020/2020-0022/annex/AnnexG_eKAS_ePresS.pdf",
       "status": "ok",
-      "bytes": 207253
+      "bytes": 207253,
+      "ocr_markdown": "2020/2020-0022/annex/AnnexG_eKAS_ePresS.paddleocr.md",
+      "ocr_json": "2020/2020-0022/annex/AnnexG_eKAS_ePresS.paddleocr.json"
     },
     {
       "label": "Annex H - Approved Benefit Payment and Balance Billing Co-payment Schedule",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexH_ApprovedBenefitPaymentandBalanceBillingCo-paymentSchedule.pdf",
       "path": "2020/2020-0022/annex/AnnexH_ApprovedBenefitPaymentandBalanceBillingCo-paymentSchedule.pdf",
       "status": "ok",
-      "bytes": 128007
+      "bytes": 128007,
+      "ocr_markdown": "2020/2020-0022/annex/AnnexH_ApprovedBenefitPaymentandBalanceBillingCo-paymentSchedule.paddleocr.md",
+      "ocr_json": "2020/2020-0022/annex/AnnexH_ApprovedBenefitPaymentandBalanceBillingCo-paymentSchedule.paddleocr.json"
     },
     {
       "label": "Annex I - Submission of Report",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexI_SubmissionofReport.pdf",
       "path": "2020/2020-0022/annex/AnnexI_SubmissionofReport.pdf",
       "status": "ok",
-      "bytes": 152434
+      "bytes": 152434,
+      "ocr_markdown": "2020/2020-0022/annex/AnnexI_SubmissionofReport.paddleocr.md",
+      "ocr_json": "2020/2020-0022/annex/AnnexI_SubmissionofReport.paddleocr.json"
     },
     {
       "label": "Annex J - List of Minimum Personal Information for the First Patient Encounter",
       "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexJ_ListofMinimumPersonalInformationfortheFirstPatientEncounter.pdf",
       "path": "2020/2020-0022/annex/AnnexJ_ListofMinimumPersonalInformationfortheFirstPatientEncounter.pdf",
       "status": "ok",
-      "bytes": 68801
+      "bytes": 68801,
+      "ocr_markdown": "2020/2020-0022/annex/AnnexJ_ListofMinimumPersonalInformationfortheFirstPatientEncounter.paddleocr.md",
+      "ocr_json": "2020/2020-0022/annex/AnnexJ_ListofMinimumPersonalInformationfortheFirstPatientEncounter.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -98,7 +122,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2020/TS_circ2020-0022.pdf",
       "path": "2020/2020-0022/tamang_sagot/TS_circ2020-0022.pdf",
       "status": "ok",
-      "bytes": 174859
+      "bytes": 174859,
+      "ocr_markdown": "2020/2020-0022/tamang_sagot/TS_circ2020-0022.paddleocr.md",
+      "ocr_json": "2020/2020-0022/tamang_sagot/TS_circ2020-0022.paddleocr.json"
     }
   ]
 }

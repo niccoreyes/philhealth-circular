@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2014/circ10_2014.pdf",
     "path": "2014/2014-010/main.pdf",
     "status": "ok",
-    "bytes": 3390786
+    "bytes": 3390786,
+    "ocr_markdown": "2014/2014-010/main.paddleocr.md",
+    "ocr_json": "2014/2014-010/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,7 +21,9 @@
       "url": "https://www.philhealth.gov.ph/downloads/accreditation/HCProfessional_Requirements.pdf",
       "path": "2014/2014-010/annex/HCProfessional_Requirements.pdf",
       "status": "ok",
-      "bytes": 188580
+      "bytes": 188580,
+      "ocr_markdown": "2014/2014-010/annex/HCProfessional_Requirements.paddleocr.md",
+      "ocr_json": "2014/2014-010/annex/HCProfessional_Requirements.paddleocr.json"
     },
     {
       "label": "• Annex B: Performance Commitment for Health Care Professionals",
@@ -40,7 +44,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2014/TS_circ10_2014.pdf",
       "path": "2014/2014-010/tamang_sagot/TS_circ10_2014.pdf",
       "status": "ok",
-      "bytes": 68824
+      "bytes": 68824,
+      "ocr_markdown": "2014/2014-010/tamang_sagot/TS_circ10_2014.paddleocr.md",
+      "ocr_json": "2014/2014-010/tamang_sagot/TS_circ10_2014.paddleocr.json"
     }
   ]
 }

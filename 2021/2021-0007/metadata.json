@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2021/circ2021-0007.pdf",
     "path": "2021/2021-0007/main.pdf",
     "status": "ok",
-    "bytes": 893018
+    "bytes": 893018,
+    "ocr_markdown": "2021/2021-0007/main.paddleocr.md",
+    "ocr_json": "2021/2021-0007/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,56 +21,72 @@
       "url": "https://www.philhealth.gov.ph/circulars/2021/007/AnnexA_PackageRatesAndBenefitCap.pdf",
       "path": "2021/2021-0007/annex/AnnexA_PackageRatesAndBenefitCap.pdf",
       "status": "ok",
-      "bytes": 173018
+      "bytes": 173018,
+      "ocr_markdown": "2021/2021-0007/annex/AnnexA_PackageRatesAndBenefitCap.paddleocr.md",
+      "ocr_json": "2021/2021-0007/annex/AnnexA_PackageRatesAndBenefitCap.paddleocr.json"
     },
     {
       "label": "Annex B - List of Conditions that may be claimed from COVID-19 Vaccine Injury Compensation Package",
       "url": "https://www.philhealth.gov.ph/circulars/2021/007/AnnexB_ListOfConditions.pdf",
       "path": "2021/2021-0007/annex/AnnexB_ListOfConditions.pdf",
       "status": "ok",
-      "bytes": 170678
+      "bytes": 170678,
+      "ocr_markdown": "2021/2021-0007/annex/AnnexB_ListOfConditions.paddleocr.md",
+      "ocr_json": "2021/2021-0007/annex/AnnexB_ListOfConditions.paddleocr.json"
     },
     {
       "label": "Annex C - Claims Filing, Motion for Reconsideration, and Appeals Process for the COVID-19 Vaccine Injury Package",
       "url": "https://www.philhealth.gov.ph/circulars/2021/007/AnnexC_ClaimsFilingMotionforReconsiderationAndAppealsProcess.pdf",
       "path": "2021/2021-0007/annex/AnnexC_ClaimsFilingMotionforReconsiderationAndAppealsProcess.pdf",
       "status": "ok",
-      "bytes": 229481
+      "bytes": 229481,
+      "ocr_markdown": "2021/2021-0007/annex/AnnexC_ClaimsFilingMotionforReconsiderationAndAppealsProcess.paddleocr.md",
+      "ocr_json": "2021/2021-0007/annex/AnnexC_ClaimsFilingMotionforReconsiderationAndAppealsProcess.paddleocr.json"
     },
     {
       "label": "Annex D - COVID-19 Vaccine Injury Claim Form",
       "url": "https://www.philhealth.gov.ph/circulars/2021/007/AnnexD_COVID-19VaccineInjuryClaimForm.pdf",
       "path": "2021/2021-0007/annex/AnnexD_COVID-19VaccineInjuryClaimForm.pdf",
       "status": "ok",
-      "bytes": 134901
+      "bytes": 134901,
+      "ocr_markdown": "2021/2021-0007/annex/AnnexD_COVID-19VaccineInjuryClaimForm.paddleocr.md",
+      "ocr_json": "2021/2021-0007/annex/AnnexD_COVID-19VaccineInjuryClaimForm.paddleocr.json"
     },
     {
       "label": "Annex E - List of Documentary Requirement when filing for a Claim for the COVID-19 Vaccine Injury Compensation Package",
       "url": "https://www.philhealth.gov.ph/circulars/2021/007/AnnexE_DocumentaryRequirementsFilingforClaim.pdf",
       "path": "2021/2021-0007/annex/AnnexE_DocumentaryRequirementsFilingforClaim.pdf",
       "status": "ok",
-      "bytes": 189029
+      "bytes": 189029,
+      "ocr_markdown": "2021/2021-0007/annex/AnnexE_DocumentaryRequirementsFilingforClaim.paddleocr.md",
+      "ocr_json": "2021/2021-0007/annex/AnnexE_DocumentaryRequirementsFilingforClaim.paddleocr.json"
     },
     {
       "label": "Annex F - COVID-19 Vaccine Injury Survey",
       "url": "https://www.philhealth.gov.ph/circulars/2021/007/AnnexF_COVID-19VaccineInjurySurvey.pdf",
       "path": "2021/2021-0007/annex/AnnexF_COVID-19VaccineInjurySurvey.pdf",
       "status": "ok",
-      "bytes": 187901
+      "bytes": 187901,
+      "ocr_markdown": "2021/2021-0007/annex/AnnexF_COVID-19VaccineInjurySurvey.paddleocr.md",
+      "ocr_json": "2021/2021-0007/annex/AnnexF_COVID-19VaccineInjurySurvey.paddleocr.json"
     },
     {
       "label": "Annex G - PhilHealth Member Registration Form",
       "url": "https://www.philhealth.gov.ph/circulars/2021/007/AnnexG_PMRF.pdf",
       "path": "2021/2021-0007/annex/AnnexG_PMRF.pdf",
       "status": "ok",
-      "bytes": 644661
+      "bytes": 644661,
+      "ocr_markdown": "2021/2021-0007/annex/AnnexG_PMRF.paddleocr.md",
+      "ocr_json": "2021/2021-0007/annex/AnnexG_PMRF.paddleocr.json"
     },
     {
       "label": "Annex H - Sample for Motion for Reconsideration or Appeal",
       "url": "https://www.philhealth.gov.ph/circulars/2021/007/AnnexH_MotionforReconsiderationSample.pdf",
       "path": "2021/2021-0007/annex/AnnexH_MotionforReconsiderationSample.pdf",
       "status": "ok",
-      "bytes": 173640
+      "bytes": 173640,
+      "ocr_markdown": "2021/2021-0007/annex/AnnexH_MotionforReconsiderationSample.paddleocr.md",
+      "ocr_json": "2021/2021-0007/annex/AnnexH_MotionforReconsiderationSample.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -77,7 +95,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2021/TS_circ2021-0007.pdf",
       "path": "2021/2021-0007/tamang_sagot/TS_circ2021-0007.pdf",
       "status": "ok",
-      "bytes": 483346
+      "bytes": 483346,
+      "ocr_markdown": "2021/2021-0007/tamang_sagot/TS_circ2021-0007.paddleocr.md",
+      "ocr_json": "2021/2021-0007/tamang_sagot/TS_circ2021-0007.paddleocr.json"
     }
   ]
 }

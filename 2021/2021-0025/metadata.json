@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2021/circ2021-0025.pdf",
     "path": "2021/2021-0025/main.pdf",
     "status": "ok",
-    "bytes": 271271
+    "bytes": 271271,
+    "ocr_markdown": "2021/2021-0025/main.paddleocr.md",
+    "ocr_json": "2021/2021-0025/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,21 +21,27 @@
       "url": "https://www.philhealth.gov.ph/circulars/2021/025/AnnexA_SampleTemplateOfStatementOfAccount.pdf",
       "path": "2021/2021-0025/annex/AnnexA_SampleTemplateOfStatementOfAccount.pdf",
       "status": "ok",
-      "bytes": 61269
+      "bytes": 61269,
+      "ocr_markdown": "2021/2021-0025/annex/AnnexA_SampleTemplateOfStatementOfAccount.paddleocr.md",
+      "ocr_json": "2021/2021-0025/annex/AnnexA_SampleTemplateOfStatementOfAccount.paddleocr.json"
     },
     {
       "label": "Annex B - Waiver and Consent for Release of Confidential Patient Health Information",
       "url": "https://www.philhealth.gov.ph/circulars/2021/025/AnnexB_WaiverAndConsentForReleaseOfConfidentialPatientHealthInformation.pdf",
       "path": "2021/2021-0025/annex/AnnexB_WaiverAndConsentForReleaseOfConfidentialPatientHealthInformation.pdf",
       "status": "ok",
-      "bytes": 29085
+      "bytes": 29085,
+      "ocr_markdown": "2021/2021-0025/annex/AnnexB_WaiverAndConsentForReleaseOfConfidentialPatientHealthInformation.paddleocr.md",
+      "ocr_json": "2021/2021-0025/annex/AnnexB_WaiverAndConsentForReleaseOfConfidentialPatientHealthInformation.paddleocr.json"
     },
     {
       "label": "Annex C - Non-Disclosure Agreement",
       "url": "https://www.philhealth.gov.ph/circulars/2021/025/AnnexC_Non-DisclosureAgreement.pdf",
       "path": "2021/2021-0025/annex/AnnexC_Non-DisclosureAgreement.pdf",
       "status": "ok",
-      "bytes": 79158
+      "bytes": 79158,
+      "ocr_markdown": "2021/2021-0025/annex/AnnexC_Non-DisclosureAgreement.paddleocr.md",
+      "ocr_json": "2021/2021-0025/annex/AnnexC_Non-DisclosureAgreement.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -42,7 +50,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2021/TS_circ2021-0025.pdf",
       "path": "2021/2021-0025/tamang_sagot/TS_circ2021-0025.pdf",
       "status": "ok",
-      "bytes": 141548
+      "bytes": 141548,
+      "ocr_markdown": "2021/2021-0025/tamang_sagot/TS_circ2021-0025.paddleocr.md",
+      "ocr_json": "2021/2021-0025/tamang_sagot/TS_circ2021-0025.paddleocr.json"
     }
   ]
 }

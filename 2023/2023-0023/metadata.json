@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2023/PC2023-0023.pdf",
     "path": "2023/2023-0023/main.pdf",
     "status": "ok",
-    "bytes": 139078
+    "bytes": 139078,
+    "ocr_markdown": "2023/2023-0023/main.paddleocr.md",
+    "ocr_json": "2023/2023-0023/main.paddleocr.json"
   },
   "annexes": [
     {
@@ -19,7 +21,9 @@
       "url": "https://www.philhealth.gov.ph/downloads/accreditation/AnnexA_UpdatedProviderDataRecord_HealthFacilities(FILLABLE).pdf",
       "path": "2023/2023-0023/annex/AnnexA_UpdatedProviderDataRecord_HealthFacilities_FILLABLE.pdf",
       "status": "ok",
-      "bytes": 1807169
+      "bytes": 1807169,
+      "ocr_markdown": "2023/2023-0023/annex/AnnexA_UpdatedProviderDataRecord_HealthFacilities_FILLABLE.paddleocr.md",
+      "ocr_json": "2023/2023-0023/annex/AnnexA_UpdatedProviderDataRecord_HealthFacilities_FILLABLE.paddleocr.json"
     }
   ],
   "tamang_sagot": [
@@ -28,7 +32,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2023/TS_PC2023-0023.pdf",
       "path": "2023/2023-0023/tamang_sagot/TS_PC2023-0023.pdf",
       "status": "ok",
-      "bytes": 440865
+      "bytes": 440865,
+      "ocr_markdown": "2023/2023-0023/tamang_sagot/TS_PC2023-0023.paddleocr.md",
+      "ocr_json": "2023/2023-0023/tamang_sagot/TS_PC2023-0023.paddleocr.json"
     }
   ]
 }

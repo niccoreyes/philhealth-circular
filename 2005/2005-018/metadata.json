@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2005/circ18_2005.pdf",
     "path": "2005/2005-018/main.pdf",
     "status": "ok",
-    "bytes": 6140996
+    "bytes": 6140996,
+    "ocr_markdown": "2005/2005-018/main.paddleocr.md",
+    "ocr_json": "2005/2005-018/main.paddleocr.json"
   },
   "annexes": [],
   "tamang_sagot": []

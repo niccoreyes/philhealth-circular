@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2002/circ27_2002.pdf",
     "path": "2002/2002-027/main.pdf",
     "status": "ok",
-    "bytes": 68417
+    "bytes": 68417,
+    "ocr_markdown": "2002/2002-027/main.paddleocr.md",
+    "ocr_json": "2002/2002-027/main.paddleocr.json"
   },
   "annexes": [],
   "tamang_sagot": []

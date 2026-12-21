@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2004/circ09_2004.pdf",
     "path": "2004/2004-009/main.pdf",
     "status": "ok",
-    "bytes": 83658
+    "bytes": 83658,
+    "ocr_markdown": "2004/2004-009/main.paddleocr.md",
+    "ocr_json": "2004/2004-009/main.paddleocr.json"
   },
   "annexes": [],
   "tamang_sagot": []

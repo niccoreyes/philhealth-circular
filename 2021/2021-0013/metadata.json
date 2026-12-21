@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2021/circ2021-0013.pdf",
     "path": "2021/2021-0013/main.pdf",
     "status": "ok",
-    "bytes": 117480
+    "bytes": 117480,
+    "ocr_markdown": "2021/2021-0013/main.paddleocr.md",
+    "ocr_json": "2021/2021-0013/main.paddleocr.json"
   },
   "annexes": [],
   "tamang_sagot": []

@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2021/circ2021-0023.pdf",
     "path": "2021/2021-0023/main.pdf",
     "status": "ok",
-    "bytes": 281802
+    "bytes": 281802,
+    "ocr_markdown": "2021/2021-0023/main.paddleocr.md",
+    "ocr_json": "2021/2021-0023/main.paddleocr.json"
   },
   "annexes": [],
   "tamang_sagot": [
@@ -20,7 +22,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2021/FAQ-DCPM_Nationwide.pdf",
       "path": "2021/2021-0023/tamang_sagot/FAQ-DCPM_Nationwide.pdf",
       "status": "ok",
-      "bytes": 531368
+      "bytes": 531368,
+      "ocr_markdown": "2021/2021-0023/tamang_sagot/FAQ-DCPM_Nationwide.paddleocr.md",
+      "ocr_json": "2021/2021-0023/tamang_sagot/FAQ-DCPM_Nationwide.paddleocr.json"
     }
   ]
 }

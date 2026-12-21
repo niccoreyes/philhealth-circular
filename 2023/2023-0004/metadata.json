@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2023/PC2023-0004.pdf",
     "path": "2023/2023-0004/main.pdf",
     "status": "ok",
-    "bytes": 314506
+    "bytes": 314506,
+    "ocr_markdown": "2023/2023-0004/main.paddleocr.md",
+    "ocr_json": "2023/2023-0004/main.paddleocr.json"
   },
   "annexes": [],
   "tamang_sagot": [
@@ -20,7 +22,9 @@
       "url": "https://www.philhealth.gov.ph/circulars/2023/TS_PC2023-0004.pdf",
       "path": "2023/2023-0004/tamang_sagot/TS_PC2023-0004.pdf",
       "status": "ok",
-      "bytes": 560239
+      "bytes": 560239,
+      "ocr_markdown": "2023/2023-0004/tamang_sagot/TS_PC2023-0004.paddleocr.md",
+      "ocr_json": "2023/2023-0004/tamang_sagot/TS_PC2023-0004.paddleocr.json"
     }
   ]
 }

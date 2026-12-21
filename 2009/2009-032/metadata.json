@@ -11,7 +11,9 @@
     "url": "https://www.philhealth.gov.ph/circulars/2009/circ32_2009.pdf",
     "path": "2009/2009-032/main.pdf",
     "status": "ok",
-    "bytes": 332570
+    "bytes": 332570,
+    "ocr_markdown": "2009/2009-032/main.paddleocr.md",
+    "ocr_json": "2009/2009-032/main.paddleocr.json"
   },
   "annexes": [],
   "tamang_sagot": []
