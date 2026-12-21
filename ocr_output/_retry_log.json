@@ -1,0 +1,2541 @@
+[
+ {
+  "path": "2000/2000-001/main.pdf",
+  "page": 4,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "nearly as complete as plain reading, keeps layout/tables",
+  "layer_words": 95,
+  "layer_quality": 0.694,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 77,
+    "good": 35,
+    "q": 0.814,
+    "loop": false
+   },
+   "B": {
+    "words": 75,
+    "good": 35,
+    "q": 0.814,
+    "loop": false
+   },
+   "C": {
+    "words": 81,
+    "good": 37,
+    "q": 0.771,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2000/2000-040/main.pdf",
+  "page": 15,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 33,
+  "layer_quality": 0.8,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 2,
+    "good": 0,
+    "q": 0.0,
+    "loop": false
+   },
+   "A": {
+    "words": 2,
+    "good": 0,
+    "q": 0.0,
+    "loop": false
+   },
+   "B": {
+    "words": 2,
+    "good": 0,
+    "q": 0.0,
+    "loop": false
+   },
+   "C": {
+    "words": 12,
+    "good": 10,
+    "q": 0.909,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2003/2003-012/main.pdf",
+  "page": 3,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 6,
+  "layer_quality": 0.0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 2,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 10,
+    "good": 4,
+    "q": 0.8,
+    "loop": false
+   },
+   "B": {
+    "words": 4,
+    "good": 1,
+    "q": 0.5,
+    "loop": false
+   },
+   "C": {
+    "words": 2,
+    "good": 0,
+    "q": 0.0,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2005/2005-009/main.pdf",
+  "page": 2,
+  "issue": "garbled: repeated phrase loop",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 161,
+  "layer_quality": 0.381,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 2301,
+    "good": 1434,
+    "q": 0.99,
+    "loop": true
+   },
+   "A": {
+    "words": 149,
+    "good": 89,
+    "q": 0.809,
+    "loop": false
+   },
+   "B": {
+    "words": 65,
+    "good": 41,
+    "q": 0.82,
+    "loop": false
+   },
+   "C": {
+    "words": 85,
+    "good": 51,
+    "q": 0.81,
+    "loop": false
+   },
+   "orig*": {
+    "words": 149,
+    "good": 89,
+    "q": 0.864,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2008/2008-003/main.pdf",
+  "page": 3,
+  "issue": "garbled: repeated phrase loop",
+  "choice": "B",
+  "why": "most real words",
+  "layer_words": 294,
+  "layer_quality": 0.928,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 2361,
+    "good": 229,
+    "q": 0.939,
+    "loop": true
+   },
+   "A": {
+    "words": 348,
+    "good": 240,
+    "q": 0.923,
+    "loop": false
+   },
+   "B": {
+    "words": 349,
+    "good": 241,
+    "q": 0.923,
+    "loop": false
+   },
+   "C": {
+    "words": 324,
+    "good": 225,
+    "q": 0.918,
+    "loop": false
+   },
+   "orig*": {
+    "words": 331,
+    "good": 229,
+    "q": 0.939,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2009/2009-049/main.pdf",
+  "page": 1,
+  "issue": "garbled: repeated phrase loop",
+  "choice": "A*",
+  "why": "most real words",
+  "layer_words": 193,
+  "layer_quality": 0.698,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 2326,
+    "good": 1428,
+    "q": 0.917,
+    "loop": true
+   },
+   "A": {
+    "words": 2330,
+    "good": 1427,
+    "q": 0.916,
+    "loop": true
+   },
+   "B": {
+    "words": 295,
+    "good": 155,
+    "q": 0.764,
+    "loop": false
+   },
+   "C": {
+    "words": 1408,
+    "good": 1302,
+    "q": 0.969,
+    "loop": true
+   },
+   "orig*": {
+    "words": 292,
+    "good": 156,
+    "q": 0.776,
+    "loop": false
+   },
+   "A*": {
+    "words": 302,
+    "good": 159,
+    "q": 0.772,
+    "loop": false
+   },
+   "C*": {
+    "words": 250,
+    "good": 144,
+    "q": 0.778,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2012/2012-010/main.pdf",
+  "page": 9,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "nearly as complete as plain reading, keeps layout/tables",
+  "layer_words": 439,
+  "layer_quality": 0.771,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 4,
+    "good": 4,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 4,
+    "good": 4,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 373,
+    "good": 213,
+    "q": 0.884,
+    "loop": false
+   },
+   "C": {
+    "words": 379,
+    "good": 214,
+    "q": 0.899,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2012/2012-010/main.pdf",
+  "page": 10,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "nearly as complete as plain reading, keeps layout/tables",
+  "layer_words": 290,
+  "layer_quality": 0.722,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 1,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 262,
+    "good": 142,
+    "q": 0.866,
+    "loop": false
+   },
+   "B": {
+    "words": 262,
+    "good": 142,
+    "q": 0.866,
+    "loop": false
+   },
+   "C": {
+    "words": 272,
+    "good": 143,
+    "q": 0.867,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2012/2012-013/main.pdf",
+  "page": 10,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "nearly as complete as plain reading, keeps layout/tables",
+  "layer_words": 442,
+  "layer_quality": 0.753,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 2,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 2,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 330,
+    "good": 218,
+    "q": 0.901,
+    "loop": false
+   },
+   "C": {
+    "words": 412,
+    "good": 233,
+    "q": 0.869,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2012/2012-033/main.pdf",
+  "page": 25,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 0,
+  "layer_quality": 0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 4,
+    "good": 3,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 6,
+    "good": 3,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 6,
+    "good": 3,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 3,
+    "good": 3,
+    "q": 1.0,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2012/2012-037/main.pdf",
+  "page": 15,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "most real words",
+  "layer_words": 193,
+  "layer_quality": 0.292,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 164,
+    "good": 104,
+    "q": 0.722,
+    "loop": false
+   },
+   "B": {
+    "words": 171,
+    "good": 109,
+    "q": 0.722,
+    "loop": false
+   },
+   "C": {
+    "words": 151,
+    "good": 96,
+    "q": 0.727,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2012/2012-037/main.pdf",
+  "page": 21,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "orig",
+  "why": "kept: every reading finds the page nearly empty (no usable text layer)",
+  "layer_words": 7,
+  "layer_quality": 0.5,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 4,
+    "good": 4,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 4,
+    "good": 4,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 4,
+    "good": 4,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 4,
+    "good": 4,
+    "q": 1.0,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2013/2013-010/main.pdf",
+  "page": 5,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "most real words",
+  "layer_words": 195,
+  "layer_quality": 0.701,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 4,
+    "good": 4,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 4,
+    "good": 4,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 372,
+    "good": 215,
+    "q": 0.9,
+    "loop": false
+   },
+   "C": {
+    "words": 2708,
+    "good": 77,
+    "q": 0.951,
+    "loop": true
+   },
+   "C*": {
+    "words": 118,
+    "good": 77,
+    "q": 0.951,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2013/2013-010/main.pdf",
+  "page": 6,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "nearly as complete as plain reading, keeps layout/tables",
+  "layer_words": 295,
+  "layer_quality": 0.756,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 1,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 267,
+    "good": 142,
+    "q": 0.866,
+    "loop": false
+   },
+   "B": {
+    "words": 267,
+    "good": 142,
+    "q": 0.866,
+    "loop": false
+   },
+   "C": {
+    "words": 273,
+    "good": 143,
+    "q": 0.867,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2014/2014-014/annex/annex4SampleClaimForm2.pdf",
+  "page": 1,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "best match to the clean text layer",
+  "layer_words": 90,
+  "layer_quality": 0.954,
+  "layer_clean": true,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 510,
+    "good": 343,
+    "q": 0.843,
+    "loop": false,
+    "match": [
+     0.285,
+     0.492,
+     0.079
+    ]
+   },
+   "B": {
+    "words": 100,
+    "good": 68,
+    "q": 0.944,
+    "loop": false,
+    "match": [
+     0.907,
+     0.954,
+     0.861
+    ]
+   },
+   "C": {
+    "words": 507,
+    "good": 309,
+    "q": 0.809,
+    "loop": false,
+    "match": [
+     0.297,
+     0.508,
+     0.086
+    ]
+   }
+  }
+ },
+ {
+  "path": "2014/2014-014/annex/annex4SampleClaimForm2.pdf",
+  "page": 2,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "layer",
+  "why": "no OCR reading matched the clean text layer",
+  "layer_words": 69,
+  "layer_quality": 0.962,
+  "layer_clean": true,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 520,
+    "good": 397,
+    "q": 0.904,
+    "loop": false,
+    "match": [
+     0.473,
+     0.846,
+     0.1
+    ]
+   },
+   "B": {
+    "words": 546,
+    "good": 377,
+    "q": 0.891,
+    "loop": false,
+    "match": [
+     0.421,
+     0.75,
+     0.092
+    ]
+   },
+   "C": {
+    "words": 2,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2014/2014-014/main.pdf",
+  "page": 18,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "most real words",
+  "layer_words": 225,
+  "layer_quality": 0.46,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 1063,
+    "good": 59,
+    "q": 0.937,
+    "loop": true
+   },
+   "B": {
+    "words": 579,
+    "good": 374,
+    "q": 0.878,
+    "loop": false
+   },
+   "C": {
+    "words": 274,
+    "good": 145,
+    "q": 0.901,
+    "loop": false
+   },
+   "A*": {
+    "words": 93,
+    "good": 59,
+    "q": 0.937,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2014/2014-014/main.pdf",
+  "page": 19,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "most real words",
+  "layer_words": 328,
+  "layer_quality": 0.283,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 13,
+    "good": 8,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 388,
+    "good": 260,
+    "q": 0.85,
+    "loop": false
+   },
+   "C": {
+    "words": 105,
+    "good": 69,
+    "q": 0.932,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2014/2014-022/main.pdf",
+  "page": 17,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "most real words",
+  "layer_words": 378,
+  "layer_quality": 0.583,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 659,
+    "good": 386,
+    "q": 0.837,
+    "loop": false
+   },
+   "B": {
+    "words": 637,
+    "good": 397,
+    "q": 0.832,
+    "loop": false
+   },
+   "C": {
+    "words": 320,
+    "good": 185,
+    "q": 0.845,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2015/2015-025-2015/main.pdf",
+  "page": 16,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "most real words",
+  "layer_words": 343,
+  "layer_quality": 0.629,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 961,
+    "good": 1135,
+    "q": 0.747,
+    "loop": true
+   },
+   "B": {
+    "words": 537,
+    "good": 352,
+    "q": 0.836,
+    "loop": false
+   },
+   "C": {
+    "words": 751,
+    "good": 133,
+    "q": 0.816,
+    "loop": false
+   },
+   "A*": {
+    "words": 454,
+    "good": 290,
+    "q": 0.863,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2015/2015-028-2015/main.pdf",
+  "page": 17,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 225,
+  "layer_quality": 0.799,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 2,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 2,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 2,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 200,
+    "good": 138,
+    "q": 0.847,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2015/2015-028-2015/main.pdf",
+  "page": 44,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 23,
+  "layer_quality": 0.5,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 3,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 3,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 3,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 47,
+    "good": 22,
+    "q": 0.55,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2015/2015-035-2015/main.pdf",
+  "page": 70,
+  "issue": "garbled: repeated phrase loop",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 290,
+  "layer_quality": 0.698,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 1194,
+    "good": 82,
+    "q": 0.781,
+    "loop": true
+   },
+   "A": {
+    "words": 1194,
+    "good": 82,
+    "q": 0.781,
+    "loop": true
+   },
+   "B": {
+    "words": 182,
+    "good": 85,
+    "q": 0.787,
+    "loop": false
+   },
+   "C": {
+    "words": 223,
+    "good": 127,
+    "q": 0.756,
+    "loop": false
+   },
+   "orig*": {
+    "words": 180,
+    "good": 82,
+    "q": 0.781,
+    "loop": false
+   },
+   "A*": {
+    "words": 180,
+    "good": 82,
+    "q": 0.781,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2015/2015-035-2015/main.pdf",
+  "page": 74,
+  "issue": "garbled: repeated phrase loop",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 347,
+  "layer_quality": 0.773,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 4296,
+    "good": 4214,
+    "q": 0.996,
+    "loop": true
+   },
+   "A": {
+    "words": 218,
+    "good": 135,
+    "q": 0.9,
+    "loop": false
+   },
+   "B": {
+    "words": 190,
+    "good": 120,
+    "q": 0.889,
+    "loop": false
+   },
+   "C": {
+    "words": 298,
+    "good": 171,
+    "q": 0.826,
+    "loop": false
+   },
+   "orig*": {
+    "words": 216,
+    "good": 134,
+    "q": 0.899,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2016/2016-023/main.pdf",
+  "page": 2,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 100,
+  "layer_quality": 0.845,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 128,
+    "good": 73,
+    "q": 0.88,
+    "loop": false
+   },
+   "B": {
+    "words": 104,
+    "good": 65,
+    "q": 0.867,
+    "loop": false
+   },
+   "C": {
+    "words": 20,
+    "good": 17,
+    "q": 0.895,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2017/2017-0009/main.pdf",
+  "page": 27,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "most real words",
+  "layer_words": 70,
+  "layer_quality": 0.596,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 1,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 1,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 86,
+    "good": 61,
+    "q": 0.836,
+    "loop": false
+   },
+   "C": {
+    "words": 59,
+    "good": 42,
+    "q": 0.875,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2017/2017-0009/main.pdf",
+  "page": 34,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 40,
+  "layer_quality": 0.0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 4,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 5,
+    "good": 1,
+    "q": 0.5,
+    "loop": false
+   },
+   "B": {
+    "words": 10,
+    "good": 6,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 83,
+    "good": 47,
+    "q": 0.746,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2017/2017-0031/main.pdf",
+  "page": 52,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 252,
+  "layer_quality": 0.449,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 178,
+    "good": 119,
+    "q": 0.862,
+    "loop": false
+   },
+   "B": {
+    "words": 4,
+    "good": 3,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 4,
+    "good": 2,
+    "q": 0.667,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2017/2017-0031/main.pdf",
+  "page": 53,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "nearly as complete as plain reading, keeps layout/tables",
+  "layer_words": 170,
+  "layer_quality": 0.486,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 532,
+    "good": 401,
+    "q": 0.885,
+    "loop": false
+   },
+   "B": {
+    "words": 538,
+    "good": 389,
+    "q": 0.882,
+    "loop": false
+   },
+   "C": {
+    "words": 648,
+    "good": 441,
+    "q": 0.893,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2018/2018-0010/main.pdf",
+  "page": 57,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "most real words",
+  "layer_words": 436,
+  "layer_quality": 0.526,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 3,
+    "good": 3,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 2679,
+    "good": 753,
+    "q": 0.973,
+    "loop": false
+   },
+   "C": {
+    "words": 3,
+    "good": 1,
+    "q": 0.5,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2018/2018-0011/main.pdf",
+  "page": 35,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A*",
+  "why": "most real words",
+  "layer_words": 528,
+  "layer_quality": 0.539,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 2063,
+    "good": 137,
+    "q": 0.873,
+    "loop": true
+   },
+   "B": {
+    "words": 3,
+    "good": 3,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 2056,
+    "good": 133,
+    "q": 0.875,
+    "loop": false
+   },
+   "A*": {
+    "words": 211,
+    "good": 137,
+    "q": 0.873,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2018/2018-0017/main.pdf",
+  "page": 13,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 15,
+  "layer_quality": 0.818,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 2,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 2,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 2,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 15,
+    "good": 10,
+    "q": 0.909,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2018/2018-0017/main.pdf",
+  "page": 71,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 190,
+  "layer_quality": 0.863,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 166,
+    "good": 135,
+    "q": 0.871,
+    "loop": false
+   },
+   "B": {
+    "words": 155,
+    "good": 124,
+    "q": 0.861,
+    "loop": false
+   },
+   "C": {
+    "words": 155,
+    "good": 124,
+    "q": 0.861,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2018/2018-0021/main.pdf",
+  "page": 8,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 0,
+  "layer_quality": 0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 3,
+    "good": 2,
+    "q": 0.667,
+    "loop": false
+   },
+   "A": {
+    "words": 3,
+    "good": 2,
+    "q": 0.667,
+    "loop": false
+   },
+   "B": {
+    "words": 3,
+    "good": 2,
+    "q": 0.667,
+    "loop": false
+   },
+   "C": {
+    "words": 185,
+    "good": 96,
+    "q": 0.881,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2022/2022-0005/main.pdf",
+  "page": 19,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 113,
+  "layer_quality": 0.937,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 4,
+    "good": 3,
+    "q": 0.75,
+    "loop": false
+   },
+   "A": {
+    "words": 114,
+    "good": 93,
+    "q": 0.979,
+    "loop": false
+   },
+   "B": {
+    "words": 116,
+    "good": 93,
+    "q": 0.979,
+    "loop": false
+   },
+   "C": {
+    "words": 109,
+    "good": 88,
+    "q": 0.978,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2022/2022-0005/main.pdf",
+  "page": 34,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "most real words",
+  "layer_words": 32,
+  "layer_quality": 0.737,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 2,
+    "good": 0,
+    "q": 0.0,
+    "loop": false
+   },
+   "A": {
+    "words": 124,
+    "good": 64,
+    "q": 0.78,
+    "loop": false
+   },
+   "B": {
+    "words": 127,
+    "good": 67,
+    "q": 0.779,
+    "loop": false
+   },
+   "C": {
+    "words": 14,
+    "good": 5,
+    "q": 0.833,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2022/2022-0005/main.pdf",
+  "page": 35,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 94,
+  "layer_quality": 0.703,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 148,
+    "good": 83,
+    "q": 0.776,
+    "loop": false
+   },
+   "B": {
+    "words": 150,
+    "good": 80,
+    "q": 0.777,
+    "loop": false
+   },
+   "C": {
+    "words": 11,
+    "good": 3,
+    "q": 0.6,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2022/2022-0007/main.pdf",
+  "page": 24,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 595,
+  "layer_quality": 0.795,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 3,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 644,
+    "good": 393,
+    "q": 0.873,
+    "loop": false
+   },
+   "B": {
+    "words": 3,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 586,
+    "good": 333,
+    "q": 0.856,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2022/2022-0023/main.pdf",
+  "page": 16,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 27,
+  "layer_quality": 0.773,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 5,
+    "good": 2,
+    "q": 0.667,
+    "loop": false
+   },
+   "B": {
+    "words": 6,
+    "good": 2,
+    "q": 0.667,
+    "loop": false
+   },
+   "C": {
+    "words": 22,
+    "good": 13,
+    "q": 0.867,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2022/2022-0030/main.pdf",
+  "page": 32,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 127,
+  "layer_quality": 0.618,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 4,
+    "good": 4,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 4,
+    "good": 4,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 4,
+    "good": 4,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 153,
+    "good": 62,
+    "q": 0.596,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2023/2023-0005/main.pdf",
+  "page": 42,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 14,
+  "layer_quality": 0.583,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 2,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 2,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 2,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 4036,
+    "good": 32,
+    "q": 0.821,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2023/2023-0005/main.pdf",
+  "page": 45,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 13,
+  "layer_quality": 0.444,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 2,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 2,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 2,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 108,
+    "good": 52,
+    "q": 0.684,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2023/2023-0007/main.pdf",
+  "page": 51,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 158,
+  "layer_quality": 0.822,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 4,
+    "good": 4,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 52,
+    "good": 40,
+    "q": 0.93,
+    "loop": false
+   },
+   "B": {
+    "words": 51,
+    "good": 40,
+    "q": 0.93,
+    "loop": false
+   },
+   "C": {
+    "words": 126,
+    "good": 89,
+    "q": 0.899,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2023/2023-0008/main.pdf",
+  "page": 33,
+  "issue": "garbled: repeated phrase loop",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 37,
+  "layer_quality": 0.579,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 888,
+    "good": 445,
+    "q": 0.817,
+    "loop": true
+   },
+   "A": {
+    "words": 553,
+    "good": 332,
+    "q": 0.838,
+    "loop": false
+   },
+   "B": {
+    "words": 547,
+    "good": 330,
+    "q": 0.835,
+    "loop": false
+   },
+   "C": {
+    "words": 2587,
+    "good": 302,
+    "q": 0.827,
+    "loop": true
+   },
+   "orig*": {
+    "words": 888,
+    "good": 445,
+    "q": 0.817,
+    "loop": true
+   },
+   "C*": {
+    "words": 501,
+    "good": 302,
+    "q": 0.827,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2023/2023-0008/main.pdf",
+  "page": 34,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "most real words",
+  "layer_words": 5,
+  "layer_quality": 1.0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 3,
+    "good": 1,
+    "q": 0.5,
+    "loop": false
+   },
+   "A": {
+    "words": 519,
+    "good": 248,
+    "q": 0.821,
+    "loop": false
+   },
+   "B": {
+    "words": 495,
+    "good": 249,
+    "q": 0.825,
+    "loop": false
+   },
+   "C": {
+    "words": 1,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0002/annex/AnnexE_ListofPreventiveHealthServicesBasedonLifestageGuarantees.pdf",
+  "page": 1,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 74,
+  "layer_quality": 0.766,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "B": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "C": {
+    "words": 74,
+    "good": 36,
+    "q": 0.766,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0002/annex/AnnexJ_ScheduleforSubmissionofReports.pdf",
+  "page": 1,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 135,
+  "layer_quality": 0.796,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 3,
+    "good": 0,
+    "q": 0.0,
+    "loop": false
+   },
+   "A": {
+    "words": 117,
+    "good": 70,
+    "q": 0.795,
+    "loop": false
+   },
+   "B": {
+    "words": 124,
+    "good": 69,
+    "q": 0.775,
+    "loop": false
+   },
+   "C": {
+    "words": 22,
+    "good": 13,
+    "q": 0.929,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0002/annex/AnnexJ_ScheduleforSubmissionofReports.pdf",
+  "page": 2,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 163,
+  "layer_quality": 0.777,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 105,
+    "good": 66,
+    "q": 0.786,
+    "loop": false
+   },
+   "B": {
+    "words": 109,
+    "good": 66,
+    "q": 0.786,
+    "loop": false
+   },
+   "C": {
+    "words": 13,
+    "good": 6,
+    "q": 0.857,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0006/main.pdf",
+  "page": 12,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 0,
+  "layer_quality": 0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 4,
+    "good": 3,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 71,
+    "good": 43,
+    "q": 0.705,
+    "loop": false
+   },
+   "B": {
+    "words": 61,
+    "good": 37,
+    "q": 0.698,
+    "loop": false
+   },
+   "C": {
+    "words": 84,
+    "good": 53,
+    "q": 0.757,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0007/main.pdf",
+  "page": 103,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 27,
+  "layer_quality": 0.762,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 53,
+    "good": 44,
+    "q": 0.846,
+    "loop": false
+   },
+   "B": {
+    "words": 53,
+    "good": 44,
+    "q": 0.83,
+    "loop": false
+   },
+   "C": {
+    "words": 60,
+    "good": 41,
+    "q": 0.837,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0012/annex/AnnexA_List_of_Medical_Case_Rates.pdf",
+  "page": 58,
+  "issue": "garbled: repeated phrase loop",
+  "choice": "orig*",
+  "why": "most real words",
+  "layer_words": 516,
+  "layer_quality": 0.797,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 919,
+    "good": 217,
+    "q": 0.436,
+    "loop": true
+   },
+   "A": {
+    "words": 919,
+    "good": 217,
+    "q": 0.436,
+    "loop": true
+   },
+   "B": {
+    "words": 879,
+    "good": 489,
+    "q": 0.796,
+    "loop": true
+   },
+   "C": {
+    "words": 852,
+    "good": 407,
+    "q": 0.686,
+    "loop": true
+   },
+   "orig*": {
+    "words": 473,
+    "good": 217,
+    "q": 0.789,
+    "loop": false
+   },
+   "A*": {
+    "words": 473,
+    "good": 217,
+    "q": 0.789,
+    "loop": false
+   },
+   "B*": {
+    "words": 453,
+    "good": 205,
+    "q": 0.792,
+    "loop": false
+   },
+   "C*": {
+    "words": 462,
+    "good": 212,
+    "q": 0.791,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0013/annex/Annex_K_Submission_of_Reports.pdf",
+  "page": 1,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 135,
+  "layer_quality": 0.796,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 3,
+    "good": 0,
+    "q": 0.0,
+    "loop": false
+   },
+   "A": {
+    "words": 121,
+    "good": 71,
+    "q": 0.78,
+    "loop": false
+   },
+   "B": {
+    "words": 97,
+    "good": 51,
+    "q": 0.739,
+    "loop": false
+   },
+   "C": {
+    "words": 20,
+    "good": 11,
+    "q": 0.917,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0013/annex/Annex_K_Submission_of_Reports.pdf",
+  "page": 2,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "A",
+  "why": "most real words",
+  "layer_words": 163,
+  "layer_quality": 0.777,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 138,
+    "good": 83,
+    "q": 0.783,
+    "loop": false
+   },
+   "B": {
+    "words": 144,
+    "good": 83,
+    "q": 0.783,
+    "loop": false
+   },
+   "C": {
+    "words": 13,
+    "good": 6,
+    "q": 0.857,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0016/main.pdf",
+  "page": 25,
+  "issue": "garbled: repeated phrase loop",
+  "choice": "A",
+  "why": "nearly as complete as plain reading, keeps layout/tables",
+  "layer_words": 0,
+  "layer_quality": 0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 1001,
+    "good": 410,
+    "q": 0.856,
+    "loop": true
+   },
+   "A": {
+    "words": 706,
+    "good": 426,
+    "q": 0.862,
+    "loop": false
+   },
+   "B": {
+    "words": 716,
+    "good": 426,
+    "q": 0.862,
+    "loop": false
+   },
+   "C": {
+    "words": 616,
+    "good": 432,
+    "q": 0.871,
+    "loop": false
+   },
+   "orig*": {
+    "words": 1001,
+    "good": 410,
+    "q": 0.856,
+    "loop": true
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0017/main.pdf",
+  "page": 37,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "most real words",
+  "layer_words": 256,
+  "layer_quality": 0.41,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 3663,
+    "good": 3543,
+    "q": 0.989,
+    "loop": true
+   },
+   "B": {
+    "words": 600,
+    "good": 405,
+    "q": 0.847,
+    "loop": false
+   },
+   "C": {
+    "words": 56,
+    "good": 34,
+    "q": 0.85,
+    "loop": false
+   },
+   "A*": {
+    "words": 348,
+    "good": 228,
+    "q": 0.851,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0017/main.pdf",
+  "page": 39,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 334,
+  "layer_quality": 0.469,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 0,
+    "good": 0,
+    "q": 0,
+    "loop": false
+   },
+   "A": {
+    "words": 216,
+    "good": 147,
+    "q": 0.84,
+    "loop": false
+   },
+   "B": {
+    "words": 1341,
+    "good": 1015,
+    "q": 0.813,
+    "loop": true
+   },
+   "C": {
+    "words": 1791,
+    "good": 1180,
+    "q": 0.711,
+    "loop": false
+   },
+   "B*": {
+    "words": 341,
+    "good": 215,
+    "q": 0.863,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0036/main.pdf",
+  "page": 61,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 0,
+  "layer_quality": 0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 3,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 5,
+    "good": 2,
+    "q": 0.5,
+    "loop": false
+   },
+   "B": {
+    "words": 5,
+    "good": 2,
+    "q": 0.5,
+    "loop": false
+   },
+   "C": {
+    "words": 179,
+    "good": 94,
+    "q": 0.839,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0036/main.pdf",
+  "page": 62,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 0,
+  "layer_quality": 0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 3,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 5,
+    "good": 2,
+    "q": 0.5,
+    "loop": false
+   },
+   "B": {
+    "words": 5,
+    "good": 2,
+    "q": 0.5,
+    "loop": false
+   },
+   "C": {
+    "words": 185,
+    "good": 102,
+    "q": 0.843,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0037/main.pdf",
+  "page": 65,
+  "issue": "garbled: repeated phrase loop",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 0,
+  "layer_quality": 0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 886,
+    "good": 512,
+    "q": 0.809,
+    "loop": true
+   },
+   "A": {
+    "words": 886,
+    "good": 512,
+    "q": 0.809,
+    "loop": true
+   },
+   "B": {
+    "words": 885,
+    "good": 512,
+    "q": 0.809,
+    "loop": true
+   },
+   "C": {
+    "words": 576,
+    "good": 286,
+    "q": 0.817,
+    "loop": false
+   },
+   "orig*": {
+    "words": 406,
+    "good": 192,
+    "q": 0.824,
+    "loop": false
+   },
+   "A*": {
+    "words": 406,
+    "good": 192,
+    "q": 0.824,
+    "loop": false
+   },
+   "B*": {
+    "words": 405,
+    "good": 192,
+    "q": 0.824,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2024/2024-0037/main.pdf",
+  "page": 255,
+  "issue": "garbled: repeated phrase loop",
+  "choice": "orig*",
+  "why": "most real words",
+  "layer_words": 0,
+  "layer_quality": 0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 962,
+    "good": 478,
+    "q": 0.781,
+    "loop": true
+   },
+   "A": {
+    "words": 1023,
+    "good": 559,
+    "q": 0.785,
+    "loop": true
+   },
+   "B": {
+    "words": 948,
+    "good": 468,
+    "q": 0.772,
+    "loop": true
+   },
+   "C": {
+    "words": 562,
+    "good": 201,
+    "q": 0.657,
+    "loop": false
+   },
+   "orig*": {
+    "words": 578,
+    "good": 238,
+    "q": 0.735,
+    "loop": false
+   },
+   "A*": {
+    "words": 554,
+    "good": 224,
+    "q": 0.723,
+    "loop": false
+   },
+   "B*": {
+    "words": 572,
+    "good": 233,
+    "q": 0.719,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2025/2025-0004/main.pdf",
+  "page": 52,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 0,
+  "layer_quality": 0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 2,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 2,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 2,
+    "good": 1,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 264,
+    "good": 173,
+    "q": 0.874,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2025/2025-0004/main.pdf",
+  "page": 57,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 0,
+  "layer_quality": 0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 3,
+    "good": 3,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 17,
+    "good": 13,
+    "q": 0.812,
+    "loop": false
+   },
+   "B": {
+    "words": 58,
+    "good": 37,
+    "q": 0.771,
+    "loop": false
+   },
+   "C": {
+    "words": 141,
+    "good": 85,
+    "q": 0.787,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2025/2025-0005/main.pdf",
+  "page": 39,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "B",
+  "why": "most real words",
+  "layer_words": 0,
+  "layer_quality": 0,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 3,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 3,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 119,
+    "good": 68,
+    "q": 0.895,
+    "loop": false
+   },
+   "C": {
+    "words": 2721,
+    "good": 16,
+    "q": 1.0,
+    "loop": true
+   },
+   "C*": {
+    "words": 29,
+    "good": 16,
+    "q": 1.0,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2025/2025-0009/main.pdf",
+  "page": 39,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C*",
+  "why": "most real words",
+  "layer_words": 126,
+  "layer_quality": 0.807,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 3,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 3,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "B": {
+    "words": 3,
+    "good": 2,
+    "q": 1.0,
+    "loop": false
+   },
+   "C": {
+    "words": 2721,
+    "good": 16,
+    "q": 1.0,
+    "loop": true
+   },
+   "C*": {
+    "words": 29,
+    "good": 16,
+    "q": 1.0,
+    "loop": false
+   }
+  }
+ },
+ {
+  "path": "2026/2026-0012/main.pdf",
+  "page": 13,
+  "issue": "blank: page read as a picture or empty table",
+  "choice": "C",
+  "why": "most real words",
+  "layer_words": 122,
+  "layer_quality": 0.636,
+  "layer_clean": false,
+  "candidates": {
+   "orig": {
+    "words": 4,
+    "good": 3,
+    "q": 1.0,
+    "loop": false
+   },
+   "A": {
+    "words": 73,
+    "good": 40,
+    "q": 0.656,
+    "loop": false
+   },
+   "B": {
+    "words": 59,
+    "good": 34,
+    "q": 0.618,
+    "loop": false
+   },
+   "C": {
+    "words": 82,
+    "good": 51,
+    "q": 0.718,
+    "loop": false
+   }
+  }
+ }
+]

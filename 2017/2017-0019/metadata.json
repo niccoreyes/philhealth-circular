@@ -1,0 +1,41 @@
+{
+  "id": "2017-0019",
+  "year": 2017,
+  "number": "2017-0019",
+  "title": "Updated List of ICD-10 codes for Selected Medical Case Rates",
+  "publication_date": "08-15-2017",
+  "publisher": "People's Journal",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2017/archives.php",
+  "main": {
+    "label": "Updated List of ICD-10 codes for Selected Medical Case Rates",
+    "url": "https://www.philhealth.gov.ph/circulars/2017/circ2017-0019.pdf",
+    "path": "2017/2017-0019/main.pdf",
+    "status": "ok",
+    "bytes": 207375
+  },
+  "annexes": [
+    {
+      "label": "Annex A - List of Medical Case Rates",
+      "url": "https://www.philhealth.gov.ph/circulars/2017/annexes/0019/AnnexA-MedicalCaseRates.pdf",
+      "path": "2017/2017-0019/annex/AnnexA-MedicalCaseRates.pdf",
+      "status": "ok",
+      "bytes": 3412122
+    },
+    {
+      "label": "Annex B - List of Medical Case Rates for Primary Care Facilities",
+      "url": "https://www.philhealth.gov.ph/circulars/2017/annexes/0019/AnnexB-MedicalCaseRatesforPrimaryCare.pdf",
+      "path": "2017/2017-0019/annex/AnnexB-MedicalCaseRatesforPrimaryCare.pdf",
+      "status": "ok",
+      "bytes": 493436
+    }
+  ],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2017/TS_circ2017-0019.pdf",
+      "path": "2017/2017-0019/tamang_sagot/TS_circ2017-0019.pdf",
+      "status": "ok",
+      "bytes": 87863
+    }
+  ]
+}

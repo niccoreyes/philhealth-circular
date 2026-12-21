@@ -1,0 +1,487 @@
+[
+ {
+  "path": "2000/2000-001/main.pdf",
+  "pages": [
+   {
+    "page": 4,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2000/2000-040/main.pdf",
+  "pages": [
+   {
+    "page": 15,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2003/2003-012/main.pdf",
+  "pages": [
+   {
+    "page": 3,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2005/2005-009/main.pdf",
+  "pages": [
+   {
+    "page": 2,
+    "issue": "garbled: repeated phrase loop"
+   }
+  ]
+ },
+ {
+  "path": "2008/2008-003/main.pdf",
+  "pages": [
+   {
+    "page": 3,
+    "issue": "garbled: repeated phrase loop"
+   }
+  ]
+ },
+ {
+  "path": "2009/2009-049/main.pdf",
+  "pages": [
+   {
+    "page": 1,
+    "issue": "garbled: repeated phrase loop"
+   }
+  ]
+ },
+ {
+  "path": "2012/2012-010/main.pdf",
+  "pages": [
+   {
+    "page": 9,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 10,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2012/2012-013/main.pdf",
+  "pages": [
+   {
+    "page": 10,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2012/2012-033/main.pdf",
+  "pages": [
+   {
+    "page": 25,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2012/2012-037/main.pdf",
+  "pages": [
+   {
+    "page": 15,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 21,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2013/2013-010/main.pdf",
+  "pages": [
+   {
+    "page": 5,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 6,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2014/2014-014/annex/annex4SampleClaimForm2.pdf",
+  "pages": [
+   {
+    "page": 1,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 2,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2014/2014-014/main.pdf",
+  "pages": [
+   {
+    "page": 18,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 19,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2014/2014-022/main.pdf",
+  "pages": [
+   {
+    "page": 17,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2015/2015-025-2015/main.pdf",
+  "pages": [
+   {
+    "page": 16,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2015/2015-028-2015/main.pdf",
+  "pages": [
+   {
+    "page": 17,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 44,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2015/2015-035-2015/main.pdf",
+  "pages": [
+   {
+    "page": 70,
+    "issue": "garbled: repeated phrase loop"
+   },
+   {
+    "page": 74,
+    "issue": "garbled: repeated phrase loop"
+   }
+  ]
+ },
+ {
+  "path": "2016/2016-023/main.pdf",
+  "pages": [
+   {
+    "page": 2,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2017/2017-0009/main.pdf",
+  "pages": [
+   {
+    "page": 27,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 34,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2017/2017-0031/main.pdf",
+  "pages": [
+   {
+    "page": 52,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 53,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2018/2018-0010/main.pdf",
+  "pages": [
+   {
+    "page": 57,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2018/2018-0011/main.pdf",
+  "pages": [
+   {
+    "page": 35,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2018/2018-0017/main.pdf",
+  "pages": [
+   {
+    "page": 13,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 71,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2018/2018-0021/main.pdf",
+  "pages": [
+   {
+    "page": 8,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2022/2022-0005/main.pdf",
+  "pages": [
+   {
+    "page": 19,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 34,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 35,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2022/2022-0007/main.pdf",
+  "pages": [
+   {
+    "page": 24,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2022/2022-0023/main.pdf",
+  "pages": [
+   {
+    "page": 16,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2022/2022-0030/main.pdf",
+  "pages": [
+   {
+    "page": 32,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2023/2023-0005/main.pdf",
+  "pages": [
+   {
+    "page": 42,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 45,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2023/2023-0007/main.pdf",
+  "pages": [
+   {
+    "page": 51,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2023/2023-0008/main.pdf",
+  "pages": [
+   {
+    "page": 33,
+    "issue": "garbled: repeated phrase loop"
+   },
+   {
+    "page": 34,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2024/2024-0002/annex/AnnexE_ListofPreventiveHealthServicesBasedonLifestageGuarantees.pdf",
+  "pages": [
+   {
+    "page": 1,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2024/2024-0002/annex/AnnexJ_ScheduleforSubmissionofReports.pdf",
+  "pages": [
+   {
+    "page": 1,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 2,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2024/2024-0006/main.pdf",
+  "pages": [
+   {
+    "page": 12,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2024/2024-0007/main.pdf",
+  "pages": [
+   {
+    "page": 103,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2024/2024-0012/annex/AnnexA_List_of_Medical_Case_Rates.pdf",
+  "pages": [
+   {
+    "page": 58,
+    "issue": "garbled: repeated phrase loop"
+   }
+  ]
+ },
+ {
+  "path": "2024/2024-0013/annex/Annex_K_Submission_of_Reports.pdf",
+  "pages": [
+   {
+    "page": 1,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 2,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2024/2024-0016/main.pdf",
+  "pages": [
+   {
+    "page": 25,
+    "issue": "garbled: repeated phrase loop"
+   }
+  ]
+ },
+ {
+  "path": "2024/2024-0017/main.pdf",
+  "pages": [
+   {
+    "page": 37,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 39,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2024/2024-0036/main.pdf",
+  "pages": [
+   {
+    "page": 61,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 62,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2024/2024-0037/main.pdf",
+  "pages": [
+   {
+    "page": 65,
+    "issue": "garbled: repeated phrase loop"
+   },
+   {
+    "page": 255,
+    "issue": "garbled: repeated phrase loop"
+   }
+  ]
+ },
+ {
+  "path": "2025/2025-0004/main.pdf",
+  "pages": [
+   {
+    "page": 52,
+    "issue": "blank: page read as a picture or empty table"
+   },
+   {
+    "page": 57,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2025/2025-0005/main.pdf",
+  "pages": [
+   {
+    "page": 39,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2025/2025-0009/main.pdf",
+  "pages": [
+   {
+    "page": 39,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ },
+ {
+  "path": "2026/2026-0012/main.pdf",
+  "pages": [
+   {
+    "page": 13,
+    "issue": "blank: page read as a picture or empty table"
+   }
+  ]
+ }
+]

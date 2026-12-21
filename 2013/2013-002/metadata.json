@@ -1,0 +1,103 @@
+{
+  "id": "2013-002",
+  "year": 2013,
+  "number": "02, s-2013",
+  "title": "Z Benefit Package Rates for Coronary Artery Bypass Graft Surgery, Surgery for Tetralogy of Fallot, Surgery for Ventricular Septal Defect and Cervical Cancer",
+  "publication_date": "02-12-2013",
+  "publisher": "Manila Bulletin",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2013/archives.php",
+  "main": {
+    "label": "Z Benefit Package Rates for Coronary Artery Bypass Graft Surgery, Surgery for Tetralogy of Fallot, Surgery for Ventricular Septal Defect and Cervical Cancer",
+    "url": "https://www.philhealth.gov.ph/circulars/2013/circ02_2013.pdf",
+    "path": "2013/2013-002/main.pdf",
+    "status": "ok",
+    "bytes": 6547154
+  },
+  "annexes": [
+    {
+      "label": "• CABG",
+      "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/Pre-authorizationCABG.pdf",
+      "path": "2013/2013-002/annex/Pre-authorizationCABG.pdf",
+      "status": "ok",
+      "bytes": 105865
+    },
+    {
+      "label": "• TOF",
+      "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/Pre-authorizationTOF.pdf",
+      "path": "2013/2013-002/annex/Pre-authorizationTOF.pdf",
+      "status": "ok",
+      "bytes": 104144
+    },
+    {
+      "label": "• VSD",
+      "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/Pre-authorizationVSD.pdf",
+      "path": "2013/2013-002/annex/Pre-authorizationVSD.pdf",
+      "status": "ok",
+      "bytes": 103223
+    },
+    {
+      "label": "• Cervical Cancer",
+      "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/Pre-authorizationCervicalCancer.pdf",
+      "path": "2013/2013-002/annex/Pre-authorizationCervicalCancer.pdf",
+      "status": "ok",
+      "bytes": 134399
+    },
+    {
+      "label": "• TOF Checklist for Tranche I",
+      "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/TOFChecklistPerTranche.pdf",
+      "path": "2013/2013-002/annex/TOFChecklistPerTranche.pdf",
+      "status": "ok",
+      "bytes": 158238
+    },
+    {
+      "label": "• VSD Checklist for Tranche I",
+      "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/VSDChecklistPerTranche.pdf",
+      "path": "2013/2013-002/annex/VSDChecklistPerTranche.pdf",
+      "status": "ok",
+      "bytes": 154458
+    },
+    {
+      "label": "• CABG",
+      "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/ChecklistofMandatoryandOtherServicesCABG.pdf",
+      "path": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesCABG.pdf",
+      "status": "ok",
+      "bytes": 188217
+    },
+    {
+      "label": "• TOF",
+      "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/ChecklistofMandatoryandOtherServicesTranche1-TOF.pdf",
+      "path": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesTranche1-TOF.pdf",
+      "status": "ok",
+      "bytes": 194882
+    },
+    {
+      "label": "• VSD",
+      "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/ChecklistofMandatoryandOtherServicesTranche1-VSD.pdf",
+      "path": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesTranche1-VSD.pdf",
+      "status": "ok",
+      "bytes": 195263
+    },
+    {
+      "label": "• Surgery for Cervical Cancer Stage IA1 - II A1",
+      "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/ChecklistofMandatoryandOtherServicesCCASurgery.pdf",
+      "path": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicesCCASurgery.pdf",
+      "status": "ok",
+      "bytes": 148162
+    },
+    {
+      "label": "• Chemotherapy, High Dose Brachytherapy (Low Dose) with Cobalt Cervical Cancer",
+      "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/ChecklistofMandatoryandOtherServicespertrancheCCAchemoradwithcobalt.pdf",
+      "path": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicespertrancheCCAchemoradwithcobalt.pdf",
+      "status": "ok",
+      "bytes": 151500
+    },
+    {
+      "label": "• Chemotheraphy, Hight Dose Brachytherapy and Linear Accelerator for Cervical Cancer",
+      "url": "https://www.philhealth.gov.ph/circulars/2013/annexes/ChecklistofMandatoryandOtherServicespertrancheCCAchemoradwithlinac.pdf",
+      "path": "2013/2013-002/annex/ChecklistofMandatoryandOtherServicespertrancheCCAchemoradwithlinac.pdf",
+      "status": "ok",
+      "bytes": 151452
+    }
+  ],
+  "tamang_sagot": []
+}

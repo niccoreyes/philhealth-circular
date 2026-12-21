@@ -1,0 +1,40 @@
+{
+  "id": "2020-0017",
+  "year": 2020,
+  "number": "2020-0017",
+  "title": "Benefit package for SARS-CoV-2 testing using RT-PCR (Revision 1)",
+  "publication_date": "06-25-2020",
+  "publisher": "Manila Bulletin",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2020/archives.php",
+  "main": {
+    "label": "Benefit package for SARS-CoV-2 testing using RT-PCR (Revision 1)",
+    "url": "https://www.philhealth.gov.ph/circulars/2020/circ2020-0017.pdf",
+    "path": "2020/2020-0017/main.pdf",
+    "status": "ok",
+    "bytes": 1096136
+  },
+  "annexes": [
+    {
+      "label": "Annex A - Guidelines on the application for Accreditation of SARS-CoV-2 testing laboratories",
+      "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexA-GuidelinesForAccreditingSARS-CoV2Labs.pdf",
+      "path": "2020/2020-0017/annex/AnnexA-GuidelinesForAccreditingSARS-CoV2Labs.pdf",
+      "status": "ok",
+      "bytes": 84307
+    },
+    {
+      "label": "Annex C - SARS-CoV-2 Claims Summary Form",
+      "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexC_SARS-CoV2_ClaimSummaryForm.pdf",
+      "path": "2020/2020-0017/annex/AnnexC_SARS-CoV2_ClaimSummaryForm.pdf",
+      "status": "ok",
+      "bytes": 62232
+    },
+    {
+      "label": "Annex D - Waiver Form",
+      "url": "https://www.philhealth.gov.ph/circulars/2020/AnnexD_WaiverForm.pdf",
+      "path": "2020/2020-0017/annex/AnnexD_WaiverForm.pdf",
+      "status": "ok",
+      "bytes": 59503
+    }
+  ],
+  "tamang_sagot": []
+}

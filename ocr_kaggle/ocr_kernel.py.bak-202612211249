@@ -1,0 +1,161 @@
+# PhilHealth circulars OCR on Kaggle (GPU T4 x2) with PaddleOCR-VL 1.8.
+# The settings block is rewritten by run_ocr.py before each push.
+# --- settings ---
+LIMIT_PAGES = 0          # >0: test mode, stop after about this many pages
+TIME_BUDGET_H = 11.0     # stop starting new PDFs after this many hours (Kaggle max is 12h)
+WORKERS_PER_GPU = 3      # concurrent pipelines feeding each vLLM server
+TODO = None              # list of relative PDF paths to process; None = all
+# --- end settings ---
+
+import glob, json, os, subprocess, sys, time, urllib.request
+from pathlib import Path
+
+START = float(os.environ.get("OCR_START", time.time()))
+os.environ["OCR_START"] = str(START)
+WORK = Path("/kaggle/working")
+OUT = WORK / "out"
+VPY = "/kaggle/tmp/venv/bin/python"        # paddle + paddleocr
+SPY = "/kaggle/tmp/vllmenv/bin/python"     # vLLM server (own torch)
+MODEL = "PaddleOCR-VL-1.8-0.9B"
+
+
+def sh(cmd, check=True):
+    print("+", cmd, flush=True)
+    return subprocess.run(cmd, shell=True, check=check).returncode
+
+
+def server_up(port):
+    try:
+        urllib.request.urlopen(f"http://127.0.0.1:{port}/v1/models", timeout=5)
+        return True
+    except Exception:
+        return False
+
+
+def save_result(rel, res):
+    dest = OUT / (rel[:-4] + ".md")
+    img_dir_name = Path(rel).stem + "_imgs"
+    img_dir = dest.parent / img_dir_name
+    parts, pages_json = [], []
+    for i, r in enumerate(res, 1):
+        md = r.markdown
+        text = md.get("markdown_texts", "") if isinstance(md, dict) else str(md)
+        imgs = md.get("markdown_images", {}) if isinstance(md, dict) else {}
+        for name, im in (imgs or {}).items():
+            new = f"p{i}_{Path(name).name}"
+            try:
+                img_dir.mkdir(parents=True, exist_ok=True)
+                im.save(img_dir / new)
+                text = text.replace(name, f"{img_dir_name}/{new}")
+            except Exception:
+                pass
+        parts.append(f"<!-- page {i} -->\n{text.strip()}\n")
+        j = r.json
+        j = j.get("res", j) if isinstance(j, dict) else j
+        if isinstance(j, dict):
+            j.pop("input_path", None)
+        pages_json.append({"page": i, "result": j})
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.with_suffix(".json").write_text(json.dumps(
+        {"source": rel, "engine": "PaddleOCR-VL-1.8",
+         "coords": "pixels of the page image the model saw; scale by PDF page size / (width,height)",
+         "pages": pages_json},
+        ensure_ascii=False, default=lambda o: o.tolist() if hasattr(o, "tolist") else str(o)))
+    dest.write_text("\n".join(parts))
+    return len(res)
+
+
+def worker(gpu, slot, files, budget_s, limit, use_server):
+    os.environ["CUDA_VISIBLE_DEVICES"] = str(gpu)
+    from paddleocr import PaddleOCRVL
+    if use_server:
+        pipe = PaddleOCRVL(vl_rec_backend="vllm-server",
+                           vl_rec_server_url=f"http://127.0.0.1:{8110 + gpu}/v1")
+    else:
+        pipe = PaddleOCRVL()
+    pages_done = 0
+    log = open(WORK / f"log_gpu{gpu}_{slot}.jsonl", "a")
+    for rel, src in files:
+        if time.time() - START > budget_s or (limit and pages_done >= limit):
+            break
+        if (OUT / (rel[:-4] + ".md")).exists():
+            continue
+        t0 = time.time()
+        try:
+            n = save_result(rel, list(pipe.predict(src)))
+            pages_done += n
+            rec = dict(path=rel, pages=n, seconds=round(time.time() - t0, 1), status="ok", gpu=gpu)
+        except Exception as e:
+            rec = dict(path=rel, status=f"error: {e!r}"[:500], seconds=round(time.time() - t0, 1))
+        log.write(json.dumps(rec) + "\n"); log.flush()
+        print(gpu, slot, rec, flush=True)
+
+
+def main():
+    subprocess.run("nvidia-smi --query-gpu=name,memory.total --format=csv", shell=True)
+    sh("pip install -q uv")
+    # Separate envs: Kaggle's torch, Paddle, and vLLM's torch must not share one env.
+    sh("uv venv -q /kaggle/tmp/venv --python 3.12")
+    sh(f"uv pip install -q --python {VPY} paddlepaddle-gpu==3.3.1 "
+       "--extra-index-url https://www.paddlepaddle.org.cn/packages/stable/cu126/")
+    sh(f'uv pip install -q --python {VPY} "paddleocr[doc-parser]"')
+    sh(f'{VPY} -c "import paddle; print(paddle.__version__, paddle.version.cuda())"')
+
+    use_server = False
+    sh("uv venv -q /kaggle/tmp/vllmenv --python 3.12")
+    if sh(f'uv pip install -q --python {SPY} "paddleocr" "paddlex[genai-vllm-server]"', check=False) == 0:
+        Path("/kaggle/tmp/vllm.yaml").write_text(
+            "dtype: half\ngpu-memory-utilization: 0.55\nmax-num-seqs: 64\n")
+        servers = []
+        for g in (0, 1):
+            env = dict(os.environ, CUDA_VISIBLE_DEVICES=str(g))
+            servers.append(subprocess.Popen(
+                f"/kaggle/tmp/vllmenv/bin/paddleocr genai_server --model_name {MODEL} --backend vllm "
+                f"--host 127.0.0.1 --port {8110 + g} --backend_config /kaggle/tmp/vllm.yaml "
+                f"> {WORK}/vllm_gpu{g}.log 2>&1", shell=True, env=env))
+        t0 = time.time()
+        while time.time() - t0 < 1200:
+            if all(server_up(8110 + g) for g in (0, 1)):
+                use_server = True
+                break
+            if any(s.poll() is not None for s in servers):
+                break
+            time.sleep(10)
+        print(f"vLLM servers up: {use_server} after {round(time.time() - t0)}s", flush=True)
+        if not use_server:
+            sh(f"tail -40 {WORK}/vllm_gpu0.log", check=False)
+            for s in servers:
+                s.kill()
+
+    pdfs = sorted(glob.glob("/kaggle/input/**/pdfs/**/*.pdf", recursive=True))
+    def rel(p):
+        parts = Path(p).parts
+        return "/".join(parts[parts.index("pdfs") + 1:])
+    files = [(rel(p), p) for p in pdfs]
+    if TODO is not None:
+        want = set(TODO)
+        files = [f for f in files if f[0] in want]
+    # big files first so the tail of the run is short
+    files.sort(key=lambda f: -os.path.getsize(f[1]))
+    print(f"{len(pdfs)} PDFs found, to process: {len(files)}, server={use_server}", flush=True)
+    json.dump(files, open(WORK / "files.json", "w"))
+
+    per_gpu = WORKERS_PER_GPU if use_server else 1
+    slots = [(g, s) for s in range(per_gpu) for g in (0, 1)]
+    procs = [subprocess.Popen([VPY, __file__, "--worker", str(g), str(s), str(k), str(len(slots)),
+                               "1" if use_server else "0"]) for k, (g, s) in enumerate(slots)]
+    for p in procs:
+        p.wait()
+    sh(f"cd {WORK} && (cat log_gpu*.jsonl > ocr_log.jsonl || true) && mkdir -p out "
+       "&& tar czf ocr_out.tgz out ocr_log.jsonl && rm -rf out files.json", check=False)
+    print("total seconds", round(time.time() - START), flush=True)
+
+
+if __name__ == "__main__":
+    if "--worker" in sys.argv:
+        i = sys.argv.index("--worker")
+        g, s, k, n, srv = (int(x) for x in sys.argv[i + 1:i + 6])
+        files = json.load(open(WORK / "files.json"))[k::n]
+        worker(g, s, files, TIME_BUDGET_H * 3600, LIMIT_PAGES // n, bool(srv))
+    else:
+        main()

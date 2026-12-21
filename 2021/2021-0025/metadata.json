@@ -1,0 +1,48 @@
+{
+  "id": "2021-0025",
+  "year": 2021,
+  "number": "2021-0025",
+  "title": "Outpatient HIV/ AIDS Treatment (OHAT) Package (Revision 2)",
+  "publication_date": "12-22-2021",
+  "publisher": "Manila Times",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2021/archives.php",
+  "main": {
+    "label": "Outpatient HIV/ AIDS Treatment (OHAT) Package (Revision 2)",
+    "url": "https://www.philhealth.gov.ph/circulars/2021/circ2021-0025.pdf",
+    "path": "2021/2021-0025/main.pdf",
+    "status": "ok",
+    "bytes": 271271
+  },
+  "annexes": [
+    {
+      "label": "Annex A - Sample Template of Statement of Account",
+      "url": "https://www.philhealth.gov.ph/circulars/2021/025/AnnexA_SampleTemplateOfStatementOfAccount.pdf",
+      "path": "2021/2021-0025/annex/AnnexA_SampleTemplateOfStatementOfAccount.pdf",
+      "status": "ok",
+      "bytes": 61269
+    },
+    {
+      "label": "Annex B - Waiver and Consent for Release of Confidential Patient Health Information",
+      "url": "https://www.philhealth.gov.ph/circulars/2021/025/AnnexB_WaiverAndConsentForReleaseOfConfidentialPatientHealthInformation.pdf",
+      "path": "2021/2021-0025/annex/AnnexB_WaiverAndConsentForReleaseOfConfidentialPatientHealthInformation.pdf",
+      "status": "ok",
+      "bytes": 29085
+    },
+    {
+      "label": "Annex C - Non-Disclosure Agreement",
+      "url": "https://www.philhealth.gov.ph/circulars/2021/025/AnnexC_Non-DisclosureAgreement.pdf",
+      "path": "2021/2021-0025/annex/AnnexC_Non-DisclosureAgreement.pdf",
+      "status": "ok",
+      "bytes": 79158
+    }
+  ],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot for Circular No. 2021-0025 »",
+      "url": "https://www.philhealth.gov.ph/circulars/2021/TS_circ2021-0025.pdf",
+      "path": "2021/2021-0025/tamang_sagot/TS_circ2021-0025.pdf",
+      "status": "ok",
+      "bytes": 141548
+    }
+  ]
+}

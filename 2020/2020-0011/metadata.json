@@ -1,0 +1,33 @@
+{
+  "id": "2020-0011",
+  "year": 2020,
+  "number": "2020-0011",
+  "title": "Full financial risk protection for Filipino health workers and patients against coronavirus disease (COVID-19)",
+  "publication_date": "04-14-2020",
+  "publisher": "Manila Bulletin",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2020/archives.php",
+  "main": {
+    "label": "Full financial risk protection for Filipino health workers and patients against coronavirus disease (COVID-19)",
+    "url": "https://www.philhealth.gov.ph/circulars/2020/circ2020-0011.pdf",
+    "path": "2020/2020-0011/main.pdf",
+    "status": "ok",
+    "bytes": 170917
+  },
+  "annexes": [
+    {
+      "label": "1. Guidelines in the submission of itemized billing for discharged patients managed as COVID-19",
+      "url": "https://www.philhealth.gov.ph/circulars/2020/ItemizedBillingNarratives.pdf",
+      "path": "2020/2020-0011/annex/ItemizedBillingNarratives.pdf",
+      "status": "ok",
+      "bytes": 141189
+    },
+    {
+      "label": "2. Process flow for the submission of itemized billing and expenditure and utilization Report.",
+      "url": "https://www.philhealth.gov.ph/circulars/2020/ProcessFlow-ItemizedBillingAndEUR.pdf",
+      "path": "2020/2020-0011/annex/ProcessFlow-ItemizedBillingAndEUR.pdf",
+      "status": "ok",
+      "bytes": 278973
+    }
+  ],
+  "tamang_sagot": []
+}

@@ -1,0 +1,15 @@
+<!-- page 1 -->
+# Republic of the Philippines PHILIPPINE HEALTH INSURANCE CORPORATION Citystate Centre, 709 Shaw Boulevard, Pasig City Call Center: (02) 8441-7442 | Trunkline: (02) 8441-7444 www.philhealth.gov.ph
+
+Annex B: List of Conditions that may be
+
+claimed from COVID-19 Vaccine Injury
+
+Compensation Package
+
+
+<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>Adverse Events of Special Interest</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>1. Anaphylaxis</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2. Thrombocytopenia</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>3. Generalized convulsion</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>4. Acute disseminated encephalomyelitis</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>5. Guillain Barré Syndrome</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>6. Acute respiratory distress syndrome</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>7. Multisystem inflammatory syndrome (children &amp; adults)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>8. Acute cardiovascular injury (Includes: myocarditis/pericarditis, microangiopathy, heart failure, stress cardiomyopathy, coronary artery disease arrhythmia)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>9. Coagulation disorder (Includes: thrombotic disorders, bleeding disorders)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>10. Anosmia, ageusia</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>11. Chilblain – like lesions</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>12. Erythema multiforme</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>13. Single Organ Cutaneous Vasculitis</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>14. Acute kidney injury</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>15. Acute liver injury</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>16. Acute pancreatitis</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>17. Rhabdomyolysis</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>18. Subacute thyroiditis</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>19. Acute aseptic arthritis</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>20. Aseptic meningitis</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>21. Encephalitis / Encephalomyelitis</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>22. Idiopathic Peripheral Facial Nerve Palsy</td></tr></table>
+
+Source: Brighton Collaboration
+
+Note: Under the COVID-19 Vaccine Injury Compensation Package, it must be established that these conditions are directly caused by COVID -19 vaccines and resulted to hospitalization, death, or permanent disability.

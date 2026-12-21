@@ -1,0 +1,34 @@
+{
+  "id": "2021-0021",
+  "year": 2021,
+  "number": "2021-0021",
+  "title": "Benefit Packages for SARS-CoV-2 Testing Using RT-PCRTests (Plate-based and Cartridge-based)",
+  "publication_date": "11-30-2021",
+  "publisher": "Philippine Star",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2021/archives.php",
+  "main": {
+    "label": "Benefit Packages for SARS-CoV-2 Testing Using RT-PCRTests (Plate-based and Cartridge-based)",
+    "url": "https://www.philhealth.gov.ph/circulars/2021/circ2021-0021.pdf",
+    "path": "2021/2021-0021/main.pdf",
+    "status": "ok",
+    "bytes": 2664937
+  },
+  "annexes": [
+    {
+      "label": "Annexes",
+      "url": "https://www.philhealth.gov.ph/circulars/2021/021/Annexes_2021-021.pdf",
+      "path": "2021/2021-0021/annex/Annexes_2021-021.pdf",
+      "status": "ok",
+      "bytes": 1480213
+    }
+  ],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot for Circular No. 2021-0021 »",
+      "url": "https://www.philhealth.gov.ph/circulars/2021/TS_circ2021-0021.pdf",
+      "path": "2021/2021-0021/tamang_sagot/TS_circ2021-0021.pdf",
+      "status": "ok",
+      "bytes": 486469
+    }
+  ]
+}

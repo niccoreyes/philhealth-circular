@@ -1,0 +1,69 @@
+{
+  "id": "2022-0003",
+  "year": 2022,
+  "number": "2022-0003",
+  "title": "Benefit Packages for Inpatient management of Confirmed Coronavirus Disease (COVID-19) and Clarification of Coverage of Probable Cases",
+  "publication_date": "03-02-2022",
+  "publisher": "The Philippine Star",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2022/archives.php",
+  "main": {
+    "label": "Benefit Packages for Inpatient management of Confirmed Coronavirus Disease (COVID-19) and Clarification of Coverage of Probable Cases",
+    "url": "https://www.philhealth.gov.ph/circulars/2022/circ2022-0003.pdf",
+    "path": "2022/2022-0003/main.pdf",
+    "status": "ok",
+    "bytes": 545236
+  },
+  "annexes": [
+    {
+      "label": "Annex A - Inpatient Package Rates",
+      "url": "https://www.philhealth.gov.ph/circulars/2022/003/AnnexA_InpatientPackageRates.pdf",
+      "path": "2022/2022-0003/annex/AnnexA_InpatientPackageRates.pdf",
+      "status": "ok",
+      "bytes": 177013
+    },
+    {
+      "label": "Annex B - Case Severity Classification and Definitions",
+      "url": "https://www.philhealth.gov.ph/circulars/2022/003/AnnexB_CaseSeverityClassificationandDefinitions.pdf",
+      "path": "2022/2022-0003/annex/AnnexB_CaseSeverityClassificationandDefinitions.pdf",
+      "status": "ok",
+      "bytes": 235155
+    },
+    {
+      "label": "Annex C - PhilHealth Approved Confirmatory Tests",
+      "url": "https://www.philhealth.gov.ph/circulars/2022/003/AnnexC_PhilHealthApprovedConfirmatoryTests.pdf",
+      "path": "2022/2022-0003/annex/AnnexC_PhilHealthApprovedConfirmatoryTests.pdf",
+      "status": "ok",
+      "bytes": 171755
+    },
+    {
+      "label": "Annex D - Sample Medical Certificate",
+      "url": "https://www.philhealth.gov.ph/circulars/2022/003/AnnexD_SampleMedicalCertificate.pdf",
+      "path": "2022/2022-0003/annex/AnnexD_SampleMedicalCertificate.pdf",
+      "status": "ok",
+      "bytes": 161466
+    },
+    {
+      "label": "Annex E - Rules on Claims Filing",
+      "url": "https://www.philhealth.gov.ph/circulars/2022/003/AnnexE_RulesOnClaimsFiling.pdf",
+      "path": "2022/2022-0003/annex/AnnexE_RulesOnClaimsFiling.pdf",
+      "status": "ok",
+      "bytes": 169785
+    },
+    {
+      "label": "Annex F - Inpatient Package for Probable Cases",
+      "url": "https://www.philhealth.gov.ph/circulars/2022/003/AnnexF_InpatientPackageForProbableCases.pdf",
+      "path": "2022/2022-0003/annex/AnnexF_InpatientPackageForProbableCases.pdf",
+      "status": "ok",
+      "bytes": 170594
+    }
+  ],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot for Circular No. 2022-0003 »",
+      "url": "https://www.philhealth.gov.ph/circulars/2022/TS_circ2022-0003.pdf",
+      "path": "2022/2022-0003/tamang_sagot/TS_circ2022-0003.pdf",
+      "status": "ok",
+      "bytes": 269701
+    }
+  ]
+}
