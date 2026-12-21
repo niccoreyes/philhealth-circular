@@ -45,6 +45,24 @@ as HTML tables inside the Markdown.
 To place a block on the PDF page, multiply its box by `page_width_in_points / width` (and the same
 for height). Positions are per block (paragraph, table cell group, heading), not per word.
 
+## Text inside the PDFs
+
+The PDFs themselves are searchable: their invisible text layer was updated from the OCR, page by page,
+and the pages look exactly as before.
+
+| Page type | Pages | What was done |
+|---|---|---|
+| Scan with an older text layer | 5,070 | old layer replaced by the OCR text (reads better) |
+| Scan with an older text layer | 777 | kept: the old layer found as many real words |
+| Page with no text at all | 2,075 | OCR text added |
+| Page with real digital text | 3,156 | left alone |
+| Other | 13 | left alone (no words found, or the text could not be written cleanly) |
+
+Every decision, with its reason, is in `reports/text_layer_decisions.csv`. The added text sits at the
+position of each OCR block, so search, select-and-copy and text extraction work; it is not aligned word
+by word. The versions as downloaded from PhilHealth are in the first commits of this repository
+(`git show b105ca1:<path>`). The change is made by `scripts/ocr/apply_text_layer.py`.
+
 ## Quality
 
 See [reports/ocr_quality.md](reports/ocr_quality.md). In short: against PDFs that already had clean
@@ -63,6 +81,7 @@ text; they are listed there.
 | `scripts/ocr/collect_ocr.py` | save results locally while the notebook is still running |
 | `scripts/ocr/merge_retry.py` | merge a second reading of selected pages, keeping the better version |
 | `scripts/ocr/audit_ocr.py` | re-check completeness and quality (`reports/ocr_audit.csv`) |
+| `scripts/ocr/apply_text_layer.py` | write the OCR text into the PDFs where it is better (`reports/text_layer_decisions.csv`) |
 
 Requirements: Python 3.10+, `requests`, `beautifulsoup4`, `pymupdf`; for OCR runs, the `kaggle`
 package and your own Kaggle login (`kernel-metadata.json` uses a `KAGGLE_USERNAME` placeholder that

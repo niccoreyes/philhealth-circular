@@ -12,6 +12,9 @@ Per PDF it checks:
                 (multiset) that the OCR also produced -> accuracy proxy
   tables        number of table blocks found
 Writes reports/ocr_audit.csv.
+Note: scanned PDFs now carry the OCR text as their text layer (apply_text_layer.py), so old_wordq
+compares against that unless the PDFs are checked out from the first commit. reports/ocr_audit.csv
+holds the comparison against the text layers as downloaded.
 """
 import csv, json, re, subprocess, sys
 from collections import Counter

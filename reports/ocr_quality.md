@@ -32,3 +32,24 @@ Pages that changed carry a `"retry"` note in their JSON saying which reading was
   match less than 80% of their built-in text: form fields and diagram labels are read as pictures.
   Their built-in PDF text is clean, so use it alongside the OCR for these files
   (list: `reports/ocr_audit.csv`, column `recall` < 0.8).
+
+## Text layer written into the PDFs (2026-12-21)
+The OCR text was written into the PDFs as their invisible text layer, page by page, only where it is better
+(`scripts/ocr/apply_text_layer.py`, every decision in `reports/text_layer_decisions.csv`):
+
+| | Pages | Real-word share (median) | Words |
+|---|---|---|---|
+| Scans, old layer replaced | 5,070 | 82.7% → 87.2% | 1,048,825 → 1,146,287 |
+| Pages with no text, OCR added | 2,075 (127 PDFs) | – → readable | 0 → 460,611 |
+| Scans, old layer kept (it found as many real words) | 777 | 81.9% (OCR 83.5%) | unchanged |
+| Digital pages, left alone | 3,156 | | unchanged |
+
+761 PDFs changed. Each changed page was rendered before and after and looks the same, and its text was
+read back from the saved file. 5 pages were left as they were because the text could not be written
+cleanly (2015-016 p.11, 2015-028 p.43, 2016-033 p.32, 2020-0018 Annex G2 p.1, 2020-0022 Annex G p.2).
+On 2015-008 p.6 one PDF viewer used to draw a thin underline that came from the old hidden text, not
+from the scan; it is gone now.
+
+The numbers above compare against the text layers as downloaded. Re-running `audit_ocr.py` now compares
+the OCR with itself on these pages.
+
