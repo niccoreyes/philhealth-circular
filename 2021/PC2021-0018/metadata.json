@@ -1,0 +1,40 @@
+{
+  "id": "PC2021-0018",
+  "year": 2021,
+  "number": "2021-0018",
+  "title": "Extension of Filing Period and Submission of Additional Requirement for SARS-CoV-2 Testing Benefit Packages",
+  "publication_date": "10-22-2021",
+  "publisher": "Manila Times",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2021/archives.php",
+  "main": {
+    "label": "Extension of Filing Period and Submission of Additional Requirement for SARS-CoV-2 Testing Benefit Packages",
+    "url": "https://www.philhealth.gov.ph/circulars/2021/circ2021-0018.pdf",
+    "path": "2021/PC2021-0018/PC2021-0018.pdf",
+    "status": "ok",
+    "bytes": 209179,
+    "ocr_markdown": "2021/PC2021-0018/PC2021-0018.paddleocr.md",
+    "ocr_json": "2021/PC2021-0018/PC2021-0018.paddleocr.json"
+  },
+  "annexes": [
+    {
+      "label": "Annex A - Table of Requirements and Applicable Period",
+      "url": "https://www.philhealth.gov.ph/circulars/2021/018/AnnexA_TableOfRequirements&ApplicablePeriod.pdf",
+      "path": "2021/PC2021-0018/annex/AnnexA_TableOfRequirements_ApplicablePeriod.pdf",
+      "status": "ok",
+      "bytes": 136349,
+      "ocr_markdown": "2021/PC2021-0018/annex/AnnexA_TableOfRequirements_ApplicablePeriod.paddleocr.md",
+      "ocr_json": "2021/PC2021-0018/annex/AnnexA_TableOfRequirements_ApplicablePeriod.paddleocr.json"
+    }
+  ],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot for Circular No. 2021-0018 »",
+      "url": "https://www.philhealth.gov.ph/circulars/2021/TS_circ2021-0018.pdf",
+      "path": "2021/PC2021-0018/tamang_sagot/TS_circ2021-0018.pdf",
+      "status": "ok",
+      "bytes": 463675,
+      "ocr_markdown": "2021/PC2021-0018/tamang_sagot/TS_circ2021-0018.paddleocr.md",
+      "ocr_json": "2021/PC2021-0018/tamang_sagot/TS_circ2021-0018.paddleocr.json"
+    }
+  ]
+}

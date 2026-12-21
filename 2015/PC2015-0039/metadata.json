@@ -1,0 +1,30 @@
+{
+  "id": "PC2015-0039",
+  "year": 2015,
+  "number": "039-2015",
+  "title": "Compliance to PhilHealth Remittance and Reporting Requirements Prior to Issuance/Renewal of Business License of Mayor's Permit",
+  "publication_date": "12-28-2015",
+  "publisher": "Philippine Star, Philippine Daily Inquirer and Manila Bulletin",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2015/archives.php",
+  "main": {
+    "label": "Compliance to PhilHealth Remittance and Reporting Requirements Prior to Issuance/Renewal of Business License of Mayor's Permit",
+    "url": "https://www.philhealth.gov.ph/circulars/2015/circ039-2015.pdf",
+    "path": "2015/PC2015-0039/PC2015-0039.pdf",
+    "status": "ok",
+    "bytes": 138102,
+    "ocr_markdown": "2015/PC2015-0039/PC2015-0039.paddleocr.md",
+    "ocr_json": "2015/PC2015-0039/PC2015-0039.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2015/TS_circ039-2015.pdf",
+      "path": "2015/PC2015-0039/tamang_sagot/TS_circ039-2015.pdf",
+      "status": "ok",
+      "bytes": 59873,
+      "ocr_markdown": "2015/PC2015-0039/tamang_sagot/TS_circ039-2015.paddleocr.md",
+      "ocr_json": "2015/PC2015-0039/tamang_sagot/TS_circ039-2015.paddleocr.json"
+    }
+  ]
+}

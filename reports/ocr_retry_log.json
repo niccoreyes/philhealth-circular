@@ -1,6 +1,6 @@
 [
  {
-  "path": "2000/2000-001/main.pdf",
+  "path": "2000/PC2000-0001/PC2000-0001.pdf",
   "page": 4,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -36,7 +36,7 @@
   }
  },
  {
-  "path": "2000/2000-040/main.pdf",
+  "path": "2000/PC2000-0040/PC2000-0040.pdf",
   "page": 15,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -72,7 +72,7 @@
   }
  },
  {
-  "path": "2003/2003-012/main.pdf",
+  "path": "2003/PC2003-0012/PC2003-0012.pdf",
   "page": 3,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -108,7 +108,7 @@
   }
  },
  {
-  "path": "2005/2005-009/main.pdf",
+  "path": "2005/PC2005-0009/PC2005-0009.pdf",
   "page": 2,
   "issue": "garbled: repeated phrase loop",
   "choice": "A",
@@ -150,7 +150,7 @@
   }
  },
  {
-  "path": "2008/2008-003/main.pdf",
+  "path": "2008/PC2008-0003/PC2008-0003.pdf",
   "page": 3,
   "issue": "garbled: repeated phrase loop",
   "choice": "B",
@@ -192,7 +192,7 @@
   }
  },
  {
-  "path": "2009/2009-049/main.pdf",
+  "path": "2009/PC2009-0049/PC2009-0049.pdf",
   "page": 1,
   "issue": "garbled: repeated phrase loop",
   "choice": "A*",
@@ -246,7 +246,7 @@
   }
  },
  {
-  "path": "2012/2012-010/main.pdf",
+  "path": "2012/PC2012-0010/PC2012-0010.pdf",
   "page": 9,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -282,7 +282,7 @@
   }
  },
  {
-  "path": "2012/2012-010/main.pdf",
+  "path": "2012/PC2012-0010/PC2012-0010.pdf",
   "page": 10,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -318,7 +318,7 @@
   }
  },
  {
-  "path": "2012/2012-013/main.pdf",
+  "path": "2012/PC2012-0013/PC2012-0013.pdf",
   "page": 10,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -354,7 +354,7 @@
   }
  },
  {
-  "path": "2012/2012-033/main.pdf",
+  "path": "2012/PC2012-0033/PC2012-0033.pdf",
   "page": 25,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -390,7 +390,7 @@
   }
  },
  {
-  "path": "2012/2012-037/main.pdf",
+  "path": "2012/PC2012-0037/PC2012-0037.pdf",
   "page": 15,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -426,7 +426,7 @@
   }
  },
  {
-  "path": "2012/2012-037/main.pdf",
+  "path": "2012/PC2012-0037/PC2012-0037.pdf",
   "page": 21,
   "issue": "blank: page read as a picture or empty table",
   "choice": "orig",
@@ -462,7 +462,7 @@
   }
  },
  {
-  "path": "2013/2013-010/main.pdf",
+  "path": "2013/PC2013-0010/PC2013-0010.pdf",
   "page": 5,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -504,7 +504,7 @@
   }
  },
  {
-  "path": "2013/2013-010/main.pdf",
+  "path": "2013/PC2013-0010/PC2013-0010.pdf",
   "page": 6,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -540,7 +540,7 @@
   }
  },
  {
-  "path": "2014/2014-014/annex/annex4SampleClaimForm2.pdf",
+  "path": "2014/PC2014-0014/annex/annex4SampleClaimForm2.pdf",
   "page": 1,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -591,7 +591,7 @@
   }
  },
  {
-  "path": "2014/2014-014/annex/annex4SampleClaimForm2.pdf",
+  "path": "2014/PC2014-0014/annex/annex4SampleClaimForm2.pdf",
   "page": 2,
   "issue": "blank: page read as a picture or empty table",
   "choice": "layer",
@@ -637,7 +637,7 @@
   }
  },
  {
-  "path": "2014/2014-014/main.pdf",
+  "path": "2014/PC2014-0014/PC2014-0014.pdf",
   "page": 18,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -679,7 +679,7 @@
   }
  },
  {
-  "path": "2014/2014-014/main.pdf",
+  "path": "2014/PC2014-0014/PC2014-0014.pdf",
   "page": 19,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -715,7 +715,7 @@
   }
  },
  {
-  "path": "2014/2014-022/main.pdf",
+  "path": "2014/PC2014-0022/PC2014-0022.pdf",
   "page": 17,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -751,7 +751,7 @@
   }
  },
  {
-  "path": "2015/2015-025-2015/main.pdf",
+  "path": "2015/PC2015-0025/PC2015-0025.pdf",
   "page": 16,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -793,7 +793,7 @@
   }
  },
  {
-  "path": "2015/2015-028-2015/main.pdf",
+  "path": "2015/PC2015-0028/PC2015-0028.pdf",
   "page": 17,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -829,7 +829,7 @@
   }
  },
  {
-  "path": "2015/2015-028-2015/main.pdf",
+  "path": "2015/PC2015-0028/PC2015-0028.pdf",
   "page": 44,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -865,7 +865,7 @@
   }
  },
  {
-  "path": "2015/2015-035-2015/main.pdf",
+  "path": "2015/PC2015-0035/PC2015-0035.pdf",
   "page": 70,
   "issue": "garbled: repeated phrase loop",
   "choice": "C",
@@ -913,7 +913,7 @@
   }
  },
  {
-  "path": "2015/2015-035-2015/main.pdf",
+  "path": "2015/PC2015-0035/PC2015-0035.pdf",
   "page": 74,
   "issue": "garbled: repeated phrase loop",
   "choice": "C",
@@ -955,7 +955,7 @@
   }
  },
  {
-  "path": "2016/2016-023/main.pdf",
+  "path": "2016/PC2016-0023/PC2016-0023.pdf",
   "page": 2,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -991,7 +991,7 @@
   }
  },
  {
-  "path": "2017/2017-0009/main.pdf",
+  "path": "2017/PC2017-0009/PC2017-0009.pdf",
   "page": 27,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -1027,7 +1027,7 @@
   }
  },
  {
-  "path": "2017/2017-0009/main.pdf",
+  "path": "2017/PC2017-0009/PC2017-0009.pdf",
   "page": 34,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -1063,7 +1063,7 @@
   }
  },
  {
-  "path": "2017/2017-0031/main.pdf",
+  "path": "2017/PC2017-0031/PC2017-0031.pdf",
   "page": 52,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -1099,7 +1099,7 @@
   }
  },
  {
-  "path": "2017/2017-0031/main.pdf",
+  "path": "2017/PC2017-0031/PC2017-0031.pdf",
   "page": 53,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -1135,7 +1135,7 @@
   }
  },
  {
-  "path": "2018/2018-0010/main.pdf",
+  "path": "2018/PC2018-0010/PC2018-0010.pdf",
   "page": 57,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -1171,7 +1171,7 @@
   }
  },
  {
-  "path": "2018/2018-0011/main.pdf",
+  "path": "2018/PC2018-0011/PC2018-0011.pdf",
   "page": 35,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A*",
@@ -1213,7 +1213,7 @@
   }
  },
  {
-  "path": "2018/2018-0017/main.pdf",
+  "path": "2018/PC2018-0017/PC2018-0017.pdf",
   "page": 13,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -1249,7 +1249,7 @@
   }
  },
  {
-  "path": "2018/2018-0017/main.pdf",
+  "path": "2018/PC2018-0017/PC2018-0017.pdf",
   "page": 71,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -1285,7 +1285,7 @@
   }
  },
  {
-  "path": "2018/2018-0021/main.pdf",
+  "path": "2018/PC2018-0021/PC2018-0021.pdf",
   "page": 8,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -1321,7 +1321,7 @@
   }
  },
  {
-  "path": "2022/2022-0005/main.pdf",
+  "path": "2022/PC2022-0005/PC2022-0005.pdf",
   "page": 19,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -1357,7 +1357,7 @@
   }
  },
  {
-  "path": "2022/2022-0005/main.pdf",
+  "path": "2022/PC2022-0005/PC2022-0005.pdf",
   "page": 34,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -1393,7 +1393,7 @@
   }
  },
  {
-  "path": "2022/2022-0005/main.pdf",
+  "path": "2022/PC2022-0005/PC2022-0005.pdf",
   "page": 35,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -1429,7 +1429,7 @@
   }
  },
  {
-  "path": "2022/2022-0007/main.pdf",
+  "path": "2022/PC2022-0007/PC2022-0007.pdf",
   "page": 24,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -1465,7 +1465,7 @@
   }
  },
  {
-  "path": "2022/2022-0023/main.pdf",
+  "path": "2022/PC2022-0023/PC2022-0023.pdf",
   "page": 16,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -1501,7 +1501,7 @@
   }
  },
  {
-  "path": "2022/2022-0030/main.pdf",
+  "path": "2022/PC2022-0030/PC2022-0030.pdf",
   "page": 32,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -1537,7 +1537,7 @@
   }
  },
  {
-  "path": "2023/2023-0005/main.pdf",
+  "path": "2023/PC2023-0005/PC2023-0005.pdf",
   "page": 42,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -1573,7 +1573,7 @@
   }
  },
  {
-  "path": "2023/2023-0005/main.pdf",
+  "path": "2023/PC2023-0005/PC2023-0005.pdf",
   "page": 45,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -1609,7 +1609,7 @@
   }
  },
  {
-  "path": "2023/2023-0007/main.pdf",
+  "path": "2023/PC2023-0007/PC2023-0007.pdf",
   "page": 51,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -1645,7 +1645,7 @@
   }
  },
  {
-  "path": "2023/2023-0008/main.pdf",
+  "path": "2023/PC2023-0008/PC2023-0008.pdf",
   "page": 33,
   "issue": "garbled: repeated phrase loop",
   "choice": "A",
@@ -1693,7 +1693,7 @@
   }
  },
  {
-  "path": "2023/2023-0008/main.pdf",
+  "path": "2023/PC2023-0008/PC2023-0008.pdf",
   "page": 34,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -1729,7 +1729,7 @@
   }
  },
  {
-  "path": "2024/2024-0002/annex/AnnexE_ListofPreventiveHealthServicesBasedonLifestageGuarantees.pdf",
+  "path": "2024/PC2024-0002/annex/AnnexE_ListofPreventiveHealthServicesBasedonLifestageGuarantees.pdf",
   "page": 1,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -1765,7 +1765,7 @@
   }
  },
  {
-  "path": "2024/2024-0002/annex/AnnexJ_ScheduleforSubmissionofReports.pdf",
+  "path": "2024/PC2024-0002/annex/AnnexJ_ScheduleforSubmissionofReports.pdf",
   "page": 1,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -1801,7 +1801,7 @@
   }
  },
  {
-  "path": "2024/2024-0002/annex/AnnexJ_ScheduleforSubmissionofReports.pdf",
+  "path": "2024/PC2024-0002/annex/AnnexJ_ScheduleforSubmissionofReports.pdf",
   "page": 2,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -1837,7 +1837,7 @@
   }
  },
  {
-  "path": "2024/2024-0006/main.pdf",
+  "path": "2024/PC2024-0006/PC2024-0006.pdf",
   "page": 12,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -1873,7 +1873,7 @@
   }
  },
  {
-  "path": "2024/2024-0007/main.pdf",
+  "path": "2024/PC2024-0007/PC2024-0007.pdf",
   "page": 103,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -1909,7 +1909,7 @@
   }
  },
  {
-  "path": "2024/2024-0012/annex/AnnexA_List_of_Medical_Case_Rates.pdf",
+  "path": "2024/PC2024-0012/annex/AnnexA_List_of_Medical_Case_Rates.pdf",
   "page": 58,
   "issue": "garbled: repeated phrase loop",
   "choice": "orig*",
@@ -1969,7 +1969,7 @@
   }
  },
  {
-  "path": "2024/2024-0013/annex/Annex_K_Submission_of_Reports.pdf",
+  "path": "2024/PC2024-0013/annex/Annex_K_Submission_of_Reports.pdf",
   "page": 1,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -2005,7 +2005,7 @@
   }
  },
  {
-  "path": "2024/2024-0013/annex/Annex_K_Submission_of_Reports.pdf",
+  "path": "2024/PC2024-0013/annex/Annex_K_Submission_of_Reports.pdf",
   "page": 2,
   "issue": "blank: page read as a picture or empty table",
   "choice": "A",
@@ -2041,7 +2041,7 @@
   }
  },
  {
-  "path": "2024/2024-0016/main.pdf",
+  "path": "2024/PC2024-0016/PC2024-0016.pdf",
   "page": 25,
   "issue": "garbled: repeated phrase loop",
   "choice": "A",
@@ -2083,7 +2083,7 @@
   }
  },
  {
-  "path": "2024/2024-0017/main.pdf",
+  "path": "2024/PC2024-0017/PC2024-0017.pdf",
   "page": 37,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -2125,7 +2125,7 @@
   }
  },
  {
-  "path": "2024/2024-0017/main.pdf",
+  "path": "2024/PC2024-0017/PC2024-0017.pdf",
   "page": 39,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -2167,7 +2167,7 @@
   }
  },
  {
-  "path": "2024/2024-0036/main.pdf",
+  "path": "2024/PC2024-0036/PC2024-0036.pdf",
   "page": 61,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -2203,7 +2203,7 @@
   }
  },
  {
-  "path": "2024/2024-0036/main.pdf",
+  "path": "2024/PC2024-0036/PC2024-0036.pdf",
   "page": 62,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -2239,7 +2239,7 @@
   }
  },
  {
-  "path": "2024/2024-0037/main.pdf",
+  "path": "2024/PC2024-0037/PC2024-0037.pdf",
   "page": 65,
   "issue": "garbled: repeated phrase loop",
   "choice": "C",
@@ -2293,7 +2293,7 @@
   }
  },
  {
-  "path": "2024/2024-0037/main.pdf",
+  "path": "2024/PC2024-0037/PC2024-0037.pdf",
   "page": 255,
   "issue": "garbled: repeated phrase loop",
   "choice": "orig*",
@@ -2347,7 +2347,7 @@
   }
  },
  {
-  "path": "2025/2025-0004/main.pdf",
+  "path": "2025/PC2025-0004/PC2025-0004.pdf",
   "page": 52,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -2383,7 +2383,7 @@
   }
  },
  {
-  "path": "2025/2025-0004/main.pdf",
+  "path": "2025/PC2025-0004/PC2025-0004.pdf",
   "page": 57,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",
@@ -2419,7 +2419,7 @@
   }
  },
  {
-  "path": "2025/2025-0005/main.pdf",
+  "path": "2025/PC2025-0005/PC2025-0005.pdf",
   "page": 39,
   "issue": "blank: page read as a picture or empty table",
   "choice": "B",
@@ -2461,7 +2461,7 @@
   }
  },
  {
-  "path": "2025/2025-0009/main.pdf",
+  "path": "2025/PC2025-0009/PC2025-0009.pdf",
   "page": 39,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C*",
@@ -2503,7 +2503,7 @@
   }
  },
  {
-  "path": "2026/2026-0012/main.pdf",
+  "path": "2026/PC2026-0012/PC2026-0012.pdf",
   "page": 13,
   "issue": "blank: page read as a picture or empty table",
   "choice": "C",

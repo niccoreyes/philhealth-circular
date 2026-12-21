@@ -1,0 +1,30 @@
+{
+  "id": "PC2015-0038",
+  "year": 2015,
+  "number": "038-2015",
+  "title": "PhilHealth Subdermal Contraceptive Implant Package",
+  "publication_date": "12-27-2015",
+  "publisher": "Manila Bulletin",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2015/archives.php",
+  "main": {
+    "label": "PhilHealth Subdermal Contraceptive Implant Package",
+    "url": "https://www.philhealth.gov.ph/circulars/2015/circ038-2015.pdf",
+    "path": "2015/PC2015-0038/PC2015-0038.pdf",
+    "status": "ok",
+    "bytes": 170621,
+    "ocr_markdown": "2015/PC2015-0038/PC2015-0038.paddleocr.md",
+    "ocr_json": "2015/PC2015-0038/PC2015-0038.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2015/TS_circ038-2015.pdf",
+      "path": "2015/PC2015-0038/tamang_sagot/TS_circ038-2015.pdf",
+      "status": "ok",
+      "bytes": 105646,
+      "ocr_markdown": "2015/PC2015-0038/tamang_sagot/TS_circ038-2015.paddleocr.md",
+      "ocr_json": "2015/PC2015-0038/tamang_sagot/TS_circ038-2015.paddleocr.json"
+    }
+  ]
+}

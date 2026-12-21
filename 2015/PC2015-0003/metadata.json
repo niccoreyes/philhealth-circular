@@ -1,0 +1,30 @@
+{
+  "id": "PC2015-0003",
+  "year": 2015,
+  "number": "003-2015",
+  "title": "Recovery of Payments for Properly Filed Claims by Employed Members but Without Qualifying Contributions",
+  "publication_date": "03-12-2015",
+  "publisher": "Manila Bulletin and Philippine Daily Inquirer",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2015/archives.php",
+  "main": {
+    "label": "Recovery of Payments for Properly Filed Claims by Employed Members but Without Qualifying Contributions",
+    "url": "https://www.philhealth.gov.ph/circulars/2015/circ003-2015.pdf",
+    "path": "2015/PC2015-0003/PC2015-0003.pdf",
+    "status": "ok",
+    "bytes": 75851,
+    "ocr_markdown": "2015/PC2015-0003/PC2015-0003.paddleocr.md",
+    "ocr_json": "2015/PC2015-0003/PC2015-0003.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2015/TS_circ03_2015.pdf",
+      "path": "2015/PC2015-0003/tamang_sagot/TS_circ03_2015.pdf",
+      "status": "ok",
+      "bytes": 80560,
+      "ocr_markdown": "2015/PC2015-0003/tamang_sagot/TS_circ03_2015.paddleocr.md",
+      "ocr_json": "2015/PC2015-0003/tamang_sagot/TS_circ03_2015.paddleocr.json"
+    }
+  ]
+}

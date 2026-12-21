@@ -1,0 +1,30 @@
+{
+  "id": "PC2016-0008",
+  "year": 2016,
+  "number": "2016-008",
+  "title": "Statement of Premium Account (SPA) to Replace PhilHealth Premium Payment Slip (PPPS) in all Employer Remittances",
+  "publication_date": "06-04-2016",
+  "publisher": "Philippine Daily Inquirer",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2016/archives.php",
+  "main": {
+    "label": "Statement of Premium Account (SPA) to Replace PhilHealth Premium Payment Slip (PPPS) in all Employer Remittances",
+    "url": "https://www.philhealth.gov.ph/circulars/2016/circ2016-008.pdf",
+    "path": "2016/PC2016-0008/PC2016-0008.pdf",
+    "status": "ok",
+    "bytes": 73362,
+    "ocr_markdown": "2016/PC2016-0008/PC2016-0008.paddleocr.md",
+    "ocr_json": "2016/PC2016-0008/PC2016-0008.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2016/TS_circ2016-008.pdf",
+      "path": "2016/PC2016-0008/tamang_sagot/TS_circ2016-008.pdf",
+      "status": "ok",
+      "bytes": 53397,
+      "ocr_markdown": "2016/PC2016-0008/tamang_sagot/TS_circ2016-008.paddleocr.md",
+      "ocr_json": "2016/PC2016-0008/tamang_sagot/TS_circ2016-008.paddleocr.json"
+    }
+  ]
+}

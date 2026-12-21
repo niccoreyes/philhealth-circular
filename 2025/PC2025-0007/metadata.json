@@ -1,0 +1,30 @@
+{
+  "id": "PC2025-0007",
+  "year": 2025,
+  "number": "2025-0007",
+  "title": "Lifting the 45-Day Benefit Limit Rule",
+  "publication_date": "03-20-2025",
+  "publisher": "The Manila Times",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2025/archives.php",
+  "main": {
+    "label": "Lifting the 45-Day Benefit Limit Rule",
+    "url": "https://www.philhealth.gov.ph/circulars/2025/PC2025-0007.pdf",
+    "path": "2025/PC2025-0007/PC2025-0007.pdf",
+    "status": "ok",
+    "bytes": 147740,
+    "ocr_markdown": "2025/PC2025-0007/PC2025-0007.paddleocr.md",
+    "ocr_json": "2025/PC2025-0007/PC2025-0007.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot for Circular No. 2025-0007 »",
+      "url": "https://www.philhealth.gov.ph/circulars/2025/TS_PC2025-0007_v1.pdf",
+      "path": "2025/PC2025-0007/tamang_sagot/TS_PC2025-0007_v1.pdf",
+      "status": "ok",
+      "bytes": 419964,
+      "ocr_markdown": "2025/PC2025-0007/tamang_sagot/TS_PC2025-0007_v1.paddleocr.md",
+      "ocr_json": "2025/PC2025-0007/tamang_sagot/TS_PC2025-0007_v1.paddleocr.json"
+    }
+  ]
+}

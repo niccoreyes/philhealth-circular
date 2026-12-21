@@ -1,0 +1,30 @@
+{
+  "id": "PC2021-0023",
+  "year": 2021,
+  "number": "2021-0023",
+  "title": "Implementation of the Debit-Credit Payment Method Nationwide",
+  "publication_date": "12-08-2021",
+  "publisher": "Malaya Business Insight",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2021/archives.php",
+  "main": {
+    "label": "Implementation of the Debit-Credit Payment Method Nationwide",
+    "url": "https://www.philhealth.gov.ph/circulars/2021/circ2021-0023.pdf",
+    "path": "2021/PC2021-0023/PC2021-0023.pdf",
+    "status": "ok",
+    "bytes": 281802,
+    "ocr_markdown": "2021/PC2021-0023/PC2021-0023.paddleocr.md",
+    "ocr_json": "2021/PC2021-0023/PC2021-0023.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Q & A for Healthcare Providers »",
+      "url": "https://www.philhealth.gov.ph/circulars/2021/FAQ-DCPM_Nationwide.pdf",
+      "path": "2021/PC2021-0023/tamang_sagot/FAQ-DCPM_Nationwide.pdf",
+      "status": "ok",
+      "bytes": 531368,
+      "ocr_markdown": "2021/PC2021-0023/tamang_sagot/FAQ-DCPM_Nationwide.paddleocr.md",
+      "ocr_json": "2021/PC2021-0023/tamang_sagot/FAQ-DCPM_Nationwide.paddleocr.json"
+    }
+  ]
+}

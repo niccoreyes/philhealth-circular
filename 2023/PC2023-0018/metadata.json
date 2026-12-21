@@ -1,0 +1,30 @@
+{
+  "id": "PC2023-0018",
+  "year": 2023,
+  "number": "2023-0018",
+  "title": "Outpatient Benefits Package for Mental Health",
+  "publication_date": "10-12-2023",
+  "publisher": "The Manila Times",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2023/archives.php",
+  "main": {
+    "label": "Outpatient Benefits Package for Mental Health",
+    "url": "https://www.philhealth.gov.ph/circulars/2023/PC2023-0018.pdf",
+    "path": "2023/PC2023-0018/PC2023-0018.pdf",
+    "status": "ok",
+    "bytes": 8357461,
+    "ocr_markdown": "2023/PC2023-0018/PC2023-0018.paddleocr.md",
+    "ocr_json": "2023/PC2023-0018/PC2023-0018.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot for Circular No. 2023-0018 »",
+      "url": "https://www.philhealth.gov.ph/circulars/2023/TS_PC2023-0018.pdf",
+      "path": "2023/PC2023-0018/tamang_sagot/TS_PC2023-0018.pdf",
+      "status": "ok",
+      "bytes": 489595,
+      "ocr_markdown": "2023/PC2023-0018/tamang_sagot/TS_PC2023-0018.paddleocr.md",
+      "ocr_json": "2023/PC2023-0018/tamang_sagot/TS_PC2023-0018.paddleocr.json"
+    }
+  ]
+}

@@ -4,9 +4,9 @@
 Layout produced at the repository root:
   index.json                 all circulars, one record each
   index.csv                  same, flat table
-  <year>/<circular-id>/
+  <year>/<id>/                 id = PC<year>-<number>, e.g. 2014/PC2014-0033/
       metadata.json          number, title, publication, source URLs, files
-      main.pdf               the circular
+      <id>.pdf               the circular
       annex/<name>.pdf       annexes
       tamang_sagot/<name>.pdf  FAQ documents (Tamang Sagot)
 
@@ -65,14 +65,20 @@ def year_pages():
 
 
 def circular_id(number, year, fallback):
-    # "2024-0029" stays; "43, s-2000" -> "2000-043"
-    m = re.match(r"^(\d{4})-(\d+)", number)
+    """PhilHealth's current naming, applied to every year: PC<year>-<4-digit number>[-<letter>].
+    "2024-0029" -> PC2024-0029; "43, s-2000" -> PC2000-0043; "033-2015" -> PC2015-0033;
+    "11-B, s-2011" -> PC2011-0011-B. The number as listed on the site stays in "number"."""
+    n = number.strip()
+    m = re.match(r"^(\d{4})-(\d+)$", n)
     if m:
-        return f"{m.group(1)}-{m.group(2)}"
-    m = re.match(r"^(\d+)[A-Za-z]?\s*,?\s*s-?\s*(\d{4})", number)
+        return f"PC{m.group(1)}-{int(m.group(2)):04d}"
+    m = re.match(r"^(\d+)-?([A-Za-z]?)\s*,?\s*s[-.]?\s*(\d{4})$", n)
     if m:
-        return f"{m.group(2)}-{int(m.group(1)):03d}" + re.sub(r"[^A-Za-z]", "", number.split(",")[0])[:2]
-    return f"{year}-{slug(number or fallback, 40)}"
+        return f"PC{m.group(3)}-{int(m.group(1)):04d}" + (f"-{m.group(2).upper()}" if m.group(2) else "")
+    m = re.match(r"^(\d+)-(\d{4})$", n)
+    if m:
+        return f"PC{m.group(2)}-{int(m.group(1)):04d}"
+    return f"PC{year}-{slug(number or fallback, 40)}"
 
 
 def parse_year(year, url):
@@ -155,7 +161,7 @@ def process(item):
     d = OUT / str(item["year"]) / item["id"]
     jobs = []
     if item["main"]:
-        jobs.append((item["main"], d / "main.pdf"))
+        jobs.append((item["main"], d / f"{item['id']}.pdf"))
     for a in item["annexes"]:
         name = slug(Path(unquote(urlparse(a["url"]).path)).stem)
         jobs.append((a, d / "annex" / f"{name}.pdf"))

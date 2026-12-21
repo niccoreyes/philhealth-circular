@@ -1,0 +1,30 @@
+{
+  "id": "PC2016-0015",
+  "year": 2016,
+  "number": "2016-015",
+  "title": "PhilHealth Agents Receipt (PAR) in Three (3) Copies",
+  "publication_date": "06-16-2016",
+  "publisher": "Manila Bulletin",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2016/archives.php",
+  "main": {
+    "label": "PhilHealth Agents Receipt (PAR) in Three (3) Copies",
+    "url": "https://www.philhealth.gov.ph/circulars/2016/circ2016-015.pdf",
+    "path": "2016/PC2016-0015/PC2016-0015.pdf",
+    "status": "ok",
+    "bytes": 36729,
+    "ocr_markdown": "2016/PC2016-0015/PC2016-0015.paddleocr.md",
+    "ocr_json": "2016/PC2016-0015/PC2016-0015.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2016/TS_circ2016-015.pdf",
+      "path": "2016/PC2016-0015/tamang_sagot/TS_circ2016-015.pdf",
+      "status": "ok",
+      "bytes": 24036,
+      "ocr_markdown": "2016/PC2016-0015/tamang_sagot/TS_circ2016-015.paddleocr.md",
+      "ocr_json": "2016/PC2016-0015/tamang_sagot/TS_circ2016-015.paddleocr.json"
+    }
+  ]
+}

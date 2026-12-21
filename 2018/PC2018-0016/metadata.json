@@ -1,0 +1,30 @@
+{
+  "id": "PC2018-0016",
+  "year": 2018,
+  "number": "2018-0016",
+  "title": "Display of NBB Streamer Within HCI Premises",
+  "publication_date": "10-11-2018",
+  "publisher": "Philippine Star",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2018/archives.php",
+  "main": {
+    "label": "Display of NBB Streamer Within HCI Premises",
+    "url": "https://www.philhealth.gov.ph/circulars/2018/circ2018-0016.pdf",
+    "path": "2018/PC2018-0016/PC2018-0016.pdf",
+    "status": "ok",
+    "bytes": 88425,
+    "ocr_markdown": "2018/PC2018-0016/PC2018-0016.paddleocr.md",
+    "ocr_json": "2018/PC2018-0016/PC2018-0016.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2018/TS_circ2018-0016.pdf",
+      "path": "2018/PC2018-0016/tamang_sagot/TS_circ2018-0016.pdf",
+      "status": "ok",
+      "bytes": 52548,
+      "ocr_markdown": "2018/PC2018-0016/tamang_sagot/TS_circ2018-0016.paddleocr.md",
+      "ocr_json": "2018/PC2018-0016/tamang_sagot/TS_circ2018-0016.paddleocr.json"
+    }
+  ]
+}

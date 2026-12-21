@@ -1,0 +1,49 @@
+{
+  "id": "PC2014-0020",
+  "year": 2014,
+  "number": "20, s-2014",
+  "title": "ACR Policy No. 4 - Directly Filed Claims for All Case Rates and Return to Sender",
+  "publication_date": "08-13-2014",
+  "publisher": "Manila Bulletin",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2014/archives.php",
+  "main": {
+    "label": "ACR Policy No. 4 - Directly Filed Claims for All Case Rates and Return to Sender",
+    "url": "https://www.philhealth.gov.ph/circulars/2014/circ20_2014.pdf",
+    "path": "2014/PC2014-0020/PC2014-0020.pdf",
+    "status": "ok",
+    "bytes": 221487,
+    "ocr_markdown": "2014/PC2014-0020/PC2014-0020.paddleocr.md",
+    "ocr_json": "2014/PC2014-0020/PC2014-0020.paddleocr.json"
+  },
+  "annexes": [
+    {
+      "label": "• Annex 1: Waiver Form",
+      "url": "https://www.philhealth.gov.ph/circulars/2014/annexes/circ27_2014/Annex1_ACR4WaiverForm.pdf",
+      "path": "2014/PC2014-0020/annex/Annex1_ACR4WaiverForm.pdf",
+      "status": "ok",
+      "bytes": 133885,
+      "ocr_markdown": "2014/PC2014-0020/annex/Annex1_ACR4WaiverForm.paddleocr.md",
+      "ocr_json": "2014/PC2014-0020/annex/Annex1_ACR4WaiverForm.paddleocr.json"
+    },
+    {
+      "label": "• Annex 2: Guidelines on the Proper Accomplishment of Waiver Form for Directly Filed Claims",
+      "url": "https://www.philhealth.gov.ph/circulars/2014/annexes/circ27_2014/Annex2_ACR4GuidelinesWaiverForm.pdf",
+      "path": "2014/PC2014-0020/annex/Annex2_ACR4GuidelinesWaiverForm.pdf",
+      "status": "ok",
+      "bytes": 132181,
+      "ocr_markdown": "2014/PC2014-0020/annex/Annex2_ACR4GuidelinesWaiverForm.paddleocr.md",
+      "ocr_json": "2014/PC2014-0020/annex/Annex2_ACR4GuidelinesWaiverForm.paddleocr.json"
+    }
+  ],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2014/TS_circ20_2014.pdf",
+      "path": "2014/PC2014-0020/tamang_sagot/TS_circ20_2014.pdf",
+      "status": "ok",
+      "bytes": 111198,
+      "ocr_markdown": "2014/PC2014-0020/tamang_sagot/TS_circ20_2014.paddleocr.md",
+      "ocr_json": "2014/PC2014-0020/tamang_sagot/TS_circ20_2014.paddleocr.json"
+    }
+  ]
+}

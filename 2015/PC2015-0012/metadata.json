@@ -1,0 +1,40 @@
+{
+  "id": "PC2015-0012",
+  "year": 2015,
+  "number": "012-2015",
+  "title": "Annex 2 - List of Procedures Case Rates (Revision 2.0) and Supplementary Guidelines for All Case Rates",
+  "publication_date": "07-01-2015",
+  "publisher": "Philippine Star",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2015/archives.php",
+  "main": {
+    "label": "Annex 2 - List of Procedures Case Rates (Revision 2.0) and Supplementary Guidelines for All Case Rates",
+    "url": "https://www.philhealth.gov.ph/circulars/2015/circ012-2015.pdf",
+    "path": "2015/PC2015-0012/PC2015-0012.pdf",
+    "status": "ok",
+    "bytes": 272629,
+    "ocr_markdown": "2015/PC2015-0012/PC2015-0012.paddleocr.md",
+    "ocr_json": "2015/PC2015-0012/PC2015-0012.paddleocr.json"
+  },
+  "annexes": [
+    {
+      "label": "• Annex 2: List of Procedure Case Rates Revision 2.0",
+      "url": "https://www.philhealth.gov.ph/circulars/2015/annexes/circ012_2015/Annex2_ListofProcedureCaseRatesRevision2.pdf",
+      "path": "2015/PC2015-0012/annex/Annex2_ListofProcedureCaseRatesRevision2.pdf",
+      "status": "ok",
+      "bytes": 2760274,
+      "ocr_markdown": "2015/PC2015-0012/annex/Annex2_ListofProcedureCaseRatesRevision2.paddleocr.md",
+      "ocr_json": "2015/PC2015-0012/annex/Annex2_ListofProcedureCaseRatesRevision2.paddleocr.json"
+    }
+  ],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2015/TS_circ012-2015.pdf",
+      "path": "2015/PC2015-0012/tamang_sagot/TS_circ012-2015.pdf",
+      "status": "ok",
+      "bytes": 175252,
+      "ocr_markdown": "2015/PC2015-0012/tamang_sagot/TS_circ012-2015.paddleocr.md",
+      "ocr_json": "2015/PC2015-0012/tamang_sagot/TS_circ012-2015.paddleocr.json"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "PC2018-0011",
+  "year": 2018,
+  "number": "2018-0011",
+  "title": "Z Benefits for Children with Hearing Impairment",
+  "publication_date": "06-14-2018",
+  "publisher": "Manila Times",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2018/archives.php",
+  "main": {
+    "label": "Z Benefits for Children with Hearing Impairment",
+    "url": "https://www.philhealth.gov.ph/circulars/2018/circ2018-0011.pdf",
+    "path": "2018/PC2018-0011/PC2018-0011.pdf",
+    "status": "ok",
+    "bytes": 1120835,
+    "ocr_markdown": "2018/PC2018-0011/PC2018-0011.paddleocr.md",
+    "ocr_json": "2018/PC2018-0011/PC2018-0011.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2018/TS_circ2018-0011.pdf",
+      "path": "2018/PC2018-0011/tamang_sagot/TS_circ2018-0011.pdf",
+      "status": "ok",
+      "bytes": 126259,
+      "ocr_markdown": "2018/PC2018-0011/tamang_sagot/TS_circ2018-0011.paddleocr.md",
+      "ocr_json": "2018/PC2018-0011/tamang_sagot/TS_circ2018-0011.paddleocr.json"
+    }
+  ]
+}

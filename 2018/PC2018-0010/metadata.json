@@ -1,0 +1,30 @@
+{
+  "id": "PC2018-0010",
+  "year": 2018,
+  "number": "2018-0010",
+  "title": "Z Benefits for Children with Visual Disabilities",
+  "publication_date": "06-12-2018",
+  "publisher": "Manila Times",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2018/archives.php",
+  "main": {
+    "label": "Z Benefits for Children with Visual Disabilities",
+    "url": "https://www.philhealth.gov.ph/circulars/2018/circ2018-0010.pdf",
+    "path": "2018/PC2018-0010/PC2018-0010.pdf",
+    "status": "ok",
+    "bytes": 1790647,
+    "ocr_markdown": "2018/PC2018-0010/PC2018-0010.paddleocr.md",
+    "ocr_json": "2018/PC2018-0010/PC2018-0010.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2018/TS_circ2018-0010.pdf",
+      "path": "2018/PC2018-0010/tamang_sagot/TS_circ2018-0010.pdf",
+      "status": "ok",
+      "bytes": 424740,
+      "ocr_markdown": "2018/PC2018-0010/tamang_sagot/TS_circ2018-0010.paddleocr.md",
+      "ocr_json": "2018/PC2018-0010/tamang_sagot/TS_circ2018-0010.paddleocr.json"
+    }
+  ]
+}

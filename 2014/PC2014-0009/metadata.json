@@ -1,0 +1,40 @@
+{
+  "id": "PC2014-0009",
+  "year": 2014,
+  "number": "09, s-2014",
+  "title": "ACR Policy No. 3 --- Additional List of Medical Conditions for Hospitals, New Rates for Selected Case Rates in Primary Care Facilities-Infirmaries/Dispensaries, and Clarification of Existing Rules on All Case Rates",
+  "publication_date": "03-05-2014",
+  "publisher": "Philippine Star",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2014/archives.php",
+  "main": {
+    "label": "ACR Policy No. 3 --- Additional List of Medical Conditions for Hospitals, New Rates for Selected Case Rates in Primary Care Facilities-Infirmaries/Dispensaries, and Clarification of Existing Rules on All Case Rates",
+    "url": "https://www.philhealth.gov.ph/circulars/2014/circ09_2014.pdf",
+    "path": "2014/PC2014-0009/PC2014-0009.pdf",
+    "status": "ok",
+    "bytes": 7582759,
+    "ocr_markdown": "2014/PC2014-0009/PC2014-0009.paddleocr.md",
+    "ocr_json": "2014/PC2014-0009/PC2014-0009.paddleocr.json"
+  },
+  "annexes": [
+    {
+      "label": "• Annex 1: List Of Medical Case Rates for Primary Care Facilities - Infirmaries/Dispensaries (Revised Annex 5 of PC 35 s.2013)",
+      "url": "https://www.philhealth.gov.ph/circulars/2014/annexes/circ09_2014/Annex1_ListOfMedicalCaseRates.pdf",
+      "path": "2014/PC2014-0009/annex/Annex1_ListOfMedicalCaseRates.pdf",
+      "status": "ok",
+      "bytes": 492877,
+      "ocr_markdown": "2014/PC2014-0009/annex/Annex1_ListOfMedicalCaseRates.paddleocr.md",
+      "ocr_json": "2014/PC2014-0009/annex/Annex1_ListOfMedicalCaseRates.paddleocr.json"
+    }
+  ],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2014/TS_circ09_2014.pdf",
+      "path": "2014/PC2014-0009/tamang_sagot/TS_circ09_2014.pdf",
+      "status": "ok",
+      "bytes": 113879,
+      "ocr_markdown": "2014/PC2014-0009/tamang_sagot/TS_circ09_2014.paddleocr.md",
+      "ocr_json": "2014/PC2014-0009/tamang_sagot/TS_circ09_2014.paddleocr.json"
+    }
+  ]
+}

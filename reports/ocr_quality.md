@@ -20,7 +20,7 @@ repetition limit; C: whole page read as plain text) and the best version kept pe
 
 | | Before | After |
 |---|---|---|
-| Blank pages | 55 | 1 (2012-037 p.21, genuinely almost empty) |
+| Blank pages | 55 | 1 (PC2012-0037 p.21, genuinely almost empty) |
 | Pages stuck repeating a phrase | 10 | 0 |
 | Words recovered in the 45 affected PDFs | 617,906 | 623,646 |
 
@@ -28,7 +28,7 @@ Pages that changed carry a `"retry"` note in their JSON saying which reading was
 22 of them were kept as plain text (reading C), so those pages have no table layout.
 
 ## Still to know
-- 10 born-digital forms and FAQ sheets (e.g. 2021-0007 Annex D claim form, 2024-0002 Annex A diagram)
+- 10 born-digital forms and FAQ sheets (e.g. PC2021-0007 Annex D claim form, PC2024-0002 Annex A diagram)
   match less than 80% of their built-in text: form fields and diagram labels are read as pictures.
   Their built-in PDF text is clean, so use it alongside the OCR for these files
   (list: `reports/ocr_audit.csv`, column `recall` < 0.8).
@@ -46,8 +46,8 @@ The OCR text was written into the PDFs as their invisible text layer, page by pa
 
 761 PDFs changed. Each changed page was rendered before and after and looks the same, and its text was
 read back from the saved file. 5 pages were left as they were because the text could not be written
-cleanly (2015-016 p.11, 2015-028 p.43, 2016-033 p.32, 2020-0018 Annex G2 p.1, 2020-0022 Annex G p.2).
-On 2015-008 p.6 one PDF viewer used to draw a thin underline that came from the old hidden text, not
+cleanly (PC2015-0016 p.11, PC2015-0028 p.43, PC2016-0033 p.32, PC2020-0018 Annex G2 p.1, PC2020-0022 Annex G p.2).
+On PC2015-0008 p.6 one PDF viewer used to draw a thin underline that came from the old hidden text, not
 from the scan; it is gone now.
 
 The numbers above compare against the text layers as downloaded. Re-running `audit_ocr.py` now compares

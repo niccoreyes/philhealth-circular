@@ -1,0 +1,30 @@
+{
+  "id": "PC2019-0006",
+  "year": 2019,
+  "number": "2019-0006",
+  "title": "Institutionalization of PhilHealth Customer Assistance, Relations and Empowerment Staff (P-CARES) Program (Revision 1)",
+  "publication_date": "08-12-2019",
+  "publisher": "Philippine Star",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2019/archives.php",
+  "main": {
+    "label": "Institutionalization of PhilHealth Customer Assistance, Relations and Empowerment Staff (P-CARES) Program (Revision 1)",
+    "url": "https://www.philhealth.gov.ph/circulars/2019/circ2019-0006.pdf",
+    "path": "2019/PC2019-0006/PC2019-0006.pdf",
+    "status": "ok",
+    "bytes": 158448,
+    "ocr_markdown": "2019/PC2019-0006/PC2019-0006.paddleocr.md",
+    "ocr_json": "2019/PC2019-0006/PC2019-0006.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2019/TS_circ2019-0006.pdf",
+      "path": "2019/PC2019-0006/tamang_sagot/TS_circ2019-0006.pdf",
+      "status": "ok",
+      "bytes": 95052,
+      "ocr_markdown": "2019/PC2019-0006/tamang_sagot/TS_circ2019-0006.paddleocr.md",
+      "ocr_json": "2019/PC2019-0006/tamang_sagot/TS_circ2019-0006.paddleocr.json"
+    }
+  ]
+}

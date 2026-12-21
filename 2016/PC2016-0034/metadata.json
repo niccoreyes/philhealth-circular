@@ -1,0 +1,30 @@
+{
+  "id": "PC2016-0034",
+  "year": 2016,
+  "number": "2016-034",
+  "title": "Compounded Computation of Interests and/or Surcharges on Delayed Employer Remittances",
+  "publication_date": "01-09-2017",
+  "publisher": "Pang Masa Newspaper",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2016/archives.php",
+  "main": {
+    "label": "Compounded Computation of Interests and/or Surcharges on Delayed Employer Remittances",
+    "url": "https://www.philhealth.gov.ph/circulars/2016/circ2016-034.pdf",
+    "path": "2016/PC2016-0034/PC2016-0034.pdf",
+    "status": "ok",
+    "bytes": 233254,
+    "ocr_markdown": "2016/PC2016-0034/PC2016-0034.paddleocr.md",
+    "ocr_json": "2016/PC2016-0034/PC2016-0034.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2016/TS_circ2016-034.pdf",
+      "path": "2016/PC2016-0034/tamang_sagot/TS_circ2016-034.pdf",
+      "status": "ok",
+      "bytes": 62450,
+      "ocr_markdown": "2016/PC2016-0034/tamang_sagot/TS_circ2016-034.paddleocr.md",
+      "ocr_json": "2016/PC2016-0034/tamang_sagot/TS_circ2016-034.paddleocr.json"
+    }
+  ]
+}

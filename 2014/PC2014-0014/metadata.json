@@ -1,0 +1,67 @@
+{
+  "id": "PC2014-0014",
+  "year": 2014,
+  "number": "14, s-2014",
+  "title": "Revised Guidelines for the PhilHealth Outpatient Anti-Tuberculosis Directly Observed Treatment Short-Course (DOTS) Benefit Package",
+  "publication_date": "06-24-2014",
+  "publisher": "Manila Bulletin",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2014/archives.php",
+  "main": {
+    "label": "Revised Guidelines for the PhilHealth Outpatient Anti-Tuberculosis Directly Observed Treatment Short-Course (DOTS) Benefit Package",
+    "url": "https://www.philhealth.gov.ph/circulars/2014/circ14_2014.pdf",
+    "path": "2014/PC2014-0014/PC2014-0014.pdf",
+    "status": "ok",
+    "bytes": 593142,
+    "ocr_markdown": "2014/PC2014-0014/PC2014-0014.paddleocr.md",
+    "ocr_json": "2014/PC2014-0014/PC2014-0014.paddleocr.json"
+  },
+  "annexes": [
+    {
+      "label": "• Annex 1: Definition of Terms",
+      "url": "https://www.philhealth.gov.ph/circulars/2014/annexes/circ14_2014/annex1DefinitionOfTerms.pdf",
+      "path": "2014/PC2014-0014/annex/annex1DefinitionOfTerms.pdf",
+      "status": "ok",
+      "bytes": 138271,
+      "ocr_markdown": "2014/PC2014-0014/annex/annex1DefinitionOfTerms.paddleocr.md",
+      "ocr_json": "2014/PC2014-0014/annex/annex1DefinitionOfTerms.paddleocr.json"
+    },
+    {
+      "label": "• Annex 2: ICD 10 Codes for TB Cases",
+      "url": "https://www.philhealth.gov.ph/circulars/2014/annexes/circ14_2014/annex2ICD10CodesForTbCases.pdf",
+      "path": "2014/PC2014-0014/annex/annex2ICD10CodesForTbCases.pdf",
+      "status": "ok",
+      "bytes": 107085,
+      "ocr_markdown": "2014/PC2014-0014/annex/annex2ICD10CodesForTbCases.paddleocr.md",
+      "ocr_json": "2014/PC2014-0014/annex/annex2ICD10CodesForTbCases.paddleocr.json"
+    },
+    {
+      "label": "• Annex 3: Instructions How To Accomplish Claim Form 2 (CF2) For TB DOTS Package",
+      "url": "https://www.philhealth.gov.ph/circulars/2014/annexes/circ14_2014/annex3InstructionHowtoAccomplishCF2ForTbdots.pdf",
+      "path": "2014/PC2014-0014/annex/annex3InstructionHowtoAccomplishCF2ForTbdots.pdf",
+      "status": "ok",
+      "bytes": 120801,
+      "ocr_markdown": "2014/PC2014-0014/annex/annex3InstructionHowtoAccomplishCF2ForTbdots.paddleocr.md",
+      "ocr_json": "2014/PC2014-0014/annex/annex3InstructionHowtoAccomplishCF2ForTbdots.paddleocr.json"
+    },
+    {
+      "label": "• Annex 4: Sample Claim Form 2",
+      "url": "https://www.philhealth.gov.ph/circulars/2014/annexes/circ14_2014/annex4SampleClaimForm2.pdf",
+      "path": "2014/PC2014-0014/annex/annex4SampleClaimForm2.pdf",
+      "status": "ok",
+      "bytes": 496673,
+      "ocr_markdown": "2014/PC2014-0014/annex/annex4SampleClaimForm2.paddleocr.md",
+      "ocr_json": "2014/PC2014-0014/annex/annex4SampleClaimForm2.paddleocr.json"
+    }
+  ],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2014/TS_circ14_2014.pdf",
+      "path": "2014/PC2014-0014/tamang_sagot/TS_circ14_2014.pdf",
+      "status": "ok",
+      "bytes": 95283,
+      "ocr_markdown": "2014/PC2014-0014/tamang_sagot/TS_circ14_2014.paddleocr.md",
+      "ocr_json": "2014/PC2014-0014/tamang_sagot/TS_circ14_2014.paddleocr.json"
+    }
+  ]
+}

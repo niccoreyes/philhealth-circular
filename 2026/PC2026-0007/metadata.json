@@ -1,0 +1,39 @@
+{
+  "id": "PC2026-0007",
+  "year": 2026,
+  "number": "2026-0007",
+  "title": "Clinical and Pharmaceutical Standards for PhilHealth Yaman Ng Kalusugan Program (YAKAP)",
+  "publication_date": null,
+  "publisher": "Malaya Business Insight",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2026/archives.php",
+  "main": {
+    "label": "Clinical and Pharmaceutical Standards for PhilHealth Yaman Ng Kalusugan Program (YAKAP)",
+    "url": "https://www.philhealth.gov.ph/circulars/2026/PC2026-0007.pdf",
+    "path": "2026/PC2026-0007/PC2026-0007.pdf",
+    "status": "ok",
+    "bytes": 1785005,
+    "ocr_markdown": "2026/PC2026-0007/PC2026-0007.paddleocr.md",
+    "ocr_json": "2026/PC2026-0007/PC2026-0007.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot for Circular No. 2026-0007 (Filipino Version) »",
+      "url": "https://www.philhealth.gov.ph/circulars/2026/TS-PC2026-0007-Fil.pdf",
+      "path": "2026/PC2026-0007/tamang_sagot/TS-PC2026-0007-Fil.pdf",
+      "status": "ok",
+      "bytes": 161145,
+      "ocr_markdown": "2026/PC2026-0007/tamang_sagot/TS-PC2026-0007-Fil.paddleocr.md",
+      "ocr_json": "2026/PC2026-0007/tamang_sagot/TS-PC2026-0007-Fil.paddleocr.json"
+    },
+    {
+      "label": "Tamang Sagot for Circular No. 2026-0007 (English Version) »",
+      "url": "https://www.philhealth.gov.ph/circulars/2026/TS-PC2026-0007-Eng.pdf",
+      "path": "2026/PC2026-0007/tamang_sagot/TS-PC2026-0007-Eng.pdf",
+      "status": "ok",
+      "bytes": 157302,
+      "ocr_markdown": "2026/PC2026-0007/tamang_sagot/TS-PC2026-0007-Eng.paddleocr.md",
+      "ocr_json": "2026/PC2026-0007/tamang_sagot/TS-PC2026-0007-Eng.paddleocr.json"
+    }
+  ]
+}

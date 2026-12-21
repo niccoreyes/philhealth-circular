@@ -1,0 +1,30 @@
+{
+  "id": "PC2016-0019",
+  "year": 2016,
+  "number": "2016-019",
+  "title": "Coverage of Orphans, Abandoned and Abused Minors, Out-of-School Youths and Street Children",
+  "publication_date": "08-04-2016",
+  "publisher": "Tempo",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2016/archives.php",
+  "main": {
+    "label": "Coverage of Orphans, Abandoned and Abused Minors, Out-of-School Youths and Street Children",
+    "url": "https://www.philhealth.gov.ph/circulars/2016/circ2016-019.pdf",
+    "path": "2016/PC2016-0019/PC2016-0019.pdf",
+    "status": "ok",
+    "bytes": 169163,
+    "ocr_markdown": "2016/PC2016-0019/PC2016-0019.paddleocr.md",
+    "ocr_json": "2016/PC2016-0019/PC2016-0019.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2016/TS_circ2016-019.pdf",
+      "path": "2016/PC2016-0019/tamang_sagot/TS_circ2016-019.pdf",
+      "status": "ok",
+      "bytes": 57978,
+      "ocr_markdown": "2016/PC2016-0019/tamang_sagot/TS_circ2016-019.paddleocr.md",
+      "ocr_json": "2016/PC2016-0019/tamang_sagot/TS_circ2016-019.paddleocr.json"
+    }
+  ]
+}

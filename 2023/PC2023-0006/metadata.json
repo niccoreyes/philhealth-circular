@@ -1,0 +1,30 @@
+{
+  "id": "PC2023-0006",
+  "year": 2023,
+  "number": "2023-0006",
+  "title": "Registration of New Business Entities and Reporting of Initial Employees through the Philippine Business Hub (PBH)",
+  "publication_date": "06-28-2023",
+  "publisher": "Manila Times",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2023/archives.php",
+  "main": {
+    "label": "Registration of New Business Entities and Reporting of Initial Employees through the Philippine Business Hub (PBH)",
+    "url": "https://www.philhealth.gov.ph/circulars/2023/PC2023-0006.pdf",
+    "path": "2023/PC2023-0006/PC2023-0006.pdf",
+    "status": "ok",
+    "bytes": 267076,
+    "ocr_markdown": "2023/PC2023-0006/PC2023-0006.paddleocr.md",
+    "ocr_json": "2023/PC2023-0006/PC2023-0006.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot for Circular No. 2023-0006 »",
+      "url": "https://www.philhealth.gov.ph/circulars/2023/TS_PC2023-0006.pdf",
+      "path": "2023/PC2023-0006/tamang_sagot/TS_PC2023-0006.pdf",
+      "status": "ok",
+      "bytes": 513162,
+      "ocr_markdown": "2023/PC2023-0006/tamang_sagot/TS_PC2023-0006.paddleocr.md",
+      "ocr_json": "2023/PC2023-0006/tamang_sagot/TS_PC2023-0006.paddleocr.json"
+    }
+  ]
+}

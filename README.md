@@ -12,12 +12,12 @@ The PDFs are public documents from PhilHealth. This repository only organises th
 ## Layout
 
 ```
-<year>/<circular-id>/
+<year>/PC<year>-<number>/            e.g. 2014/PC2014-0033/
   metadata.json                     title, date, publisher, source URLs, file paths
-  main.pdf                          the circular itself
-  main.paddleocr.md                 its text, one section per page (<!-- page N -->)
-  main.paddleocr.json               text blocks with positions, labels and reading order
-  main.paddleocr-img/               crops of pictures, signatures and charts found on the pages
+  PC2014-0033.pdf                   the circular itself
+  PC2014-0033.paddleocr.md          its text, one section per page (<!-- page N -->)
+  PC2014-0033.paddleocr.json        text blocks with positions, labels and reading order
+  PC2014-0033.paddleocr-img/        crops of pictures, signatures and charts found on the pages
   annex/<name>.pdf  (+ the same .paddleocr.* files)
   tamang_sagot/<name>.pdf  (+ the same .paddleocr.* files)
 index.json, index.csv               catalogue of all circulars (one entry per circular)
@@ -27,6 +27,15 @@ scripts/                            the tools that built this archive
 
 Every file produced by OCR carries `.paddleocr` in its name, so it is easy to find or exclude:
 `**/*.paddleocr.md` for text, `**/*.paddleocr.json` for positions.
+
+## Names
+
+Every circular is named the way PhilHealth names its recent ones, `PC<year>-<number>` with a
+four-digit number (e.g. `PC2014-0033`, `PC2026-0025`), for every year since 2000; two 2011 circulars
+carry a letter (`PC2011-0011-A`, `-B`). The document itself may print the number differently
+(e.g. "No. 33, s. 2014"); that form is kept in `number` in `metadata.json`, and the file's original
+web address in `main.url`. Annexes and FAQ sheets keep PhilHealth's file names. Earlier folder and file
+names are listed in `reports/renamed_paths.csv`.
 
 ## Text files
 

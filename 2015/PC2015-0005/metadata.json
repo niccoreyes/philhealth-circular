@@ -1,0 +1,30 @@
+{
+  "id": "PC2015-0005",
+  "year": 2015,
+  "number": "005-2015",
+  "title": "PhilHealth Coverage for Confirmed Cases of Ebola Virus Disease (EVD)",
+  "publication_date": "03-19-2015",
+  "publisher": "Philippine Star",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2015/archives.php",
+  "main": {
+    "label": "PhilHealth Coverage for Confirmed Cases of Ebola Virus Disease (EVD)",
+    "url": "https://www.philhealth.gov.ph/circulars/2015/circ005-2015.pdf",
+    "path": "2015/PC2015-0005/PC2015-0005.pdf",
+    "status": "ok",
+    "bytes": 146997,
+    "ocr_markdown": "2015/PC2015-0005/PC2015-0005.paddleocr.md",
+    "ocr_json": "2015/PC2015-0005/PC2015-0005.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2015/TS_circ05_2015.pdf",
+      "path": "2015/PC2015-0005/tamang_sagot/TS_circ05_2015.pdf",
+      "status": "ok",
+      "bytes": 171572,
+      "ocr_markdown": "2015/PC2015-0005/tamang_sagot/TS_circ05_2015.paddleocr.md",
+      "ocr_json": "2015/PC2015-0005/tamang_sagot/TS_circ05_2015.paddleocr.json"
+    }
+  ]
+}

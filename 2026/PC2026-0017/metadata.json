@@ -1,0 +1,39 @@
+{
+  "id": "PC2026-0017",
+  "year": 2026,
+  "number": "2026-0017",
+  "title": "Coverage of Persons with Disability in the National Health Insurance Program.",
+  "publication_date": "10-09-2026",
+  "publisher": "Malaya Business Insight",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2026/archives.php",
+  "main": {
+    "label": "Coverage of Persons with Disability in the National Health Insurance Program.",
+    "url": "https://www.philhealth.gov.ph/circulars/2026/PC-2026-0017.pdf",
+    "path": "2026/PC2026-0017/PC2026-0017.pdf",
+    "status": "ok",
+    "bytes": 667715,
+    "ocr_markdown": "2026/PC2026-0017/PC2026-0017.paddleocr.md",
+    "ocr_json": "2026/PC2026-0017/PC2026-0017.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot for Circular No. 2026-0017 (Filipino Version) »",
+      "url": "https://www.philhealth.gov.ph/circulars/2026/TS-PC-2026-0017_Filipino.pdf",
+      "path": "2026/PC2026-0017/tamang_sagot/TS-PC-2026-0017_Filipino.pdf",
+      "status": "ok",
+      "bytes": 209406,
+      "ocr_markdown": "2026/PC2026-0017/tamang_sagot/TS-PC-2026-0017_Filipino.paddleocr.md",
+      "ocr_json": "2026/PC2026-0017/tamang_sagot/TS-PC-2026-0017_Filipino.paddleocr.json"
+    },
+    {
+      "label": "Tamang Sagot for Circular No. 2026-0017 (English Version) »",
+      "url": "https://www.philhealth.gov.ph/circulars/2026/TS-PC-2026-0017_English.pdf",
+      "path": "2026/PC2026-0017/tamang_sagot/TS-PC-2026-0017_English.pdf",
+      "status": "ok",
+      "bytes": 210275,
+      "ocr_markdown": "2026/PC2026-0017/tamang_sagot/TS-PC-2026-0017_English.paddleocr.md",
+      "ocr_json": "2026/PC2026-0017/tamang_sagot/TS-PC-2026-0017_English.paddleocr.json"
+    }
+  ]
+}

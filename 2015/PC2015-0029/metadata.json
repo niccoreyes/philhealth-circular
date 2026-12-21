@@ -1,0 +1,30 @@
+{
+  "id": "PC2015-0029",
+  "year": 2015,
+  "number": "029-2015",
+  "title": "PhilHealth's Commitment to Ensure the Security of Members' and their Dependents' Personal Information",
+  "publication_date": "10-23-2015",
+  "publisher": "Philippine Daily Inquirer",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2015/archives.php",
+  "main": {
+    "label": "PhilHealth's Commitment to Ensure the Security of Members' and their Dependents' Personal Information",
+    "url": "https://www.philhealth.gov.ph/circulars/2015/circ029-2015.pdf",
+    "path": "2015/PC2015-0029/PC2015-0029.pdf",
+    "status": "ok",
+    "bytes": 203783,
+    "ocr_markdown": "2015/PC2015-0029/PC2015-0029.paddleocr.md",
+    "ocr_json": "2015/PC2015-0029/PC2015-0029.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2015/TS_circ029-2015.pdf",
+      "path": "2015/PC2015-0029/tamang_sagot/TS_circ029-2015.pdf",
+      "status": "ok",
+      "bytes": 61668,
+      "ocr_markdown": "2015/PC2015-0029/tamang_sagot/TS_circ029-2015.paddleocr.md",
+      "ocr_json": "2015/PC2015-0029/tamang_sagot/TS_circ029-2015.paddleocr.json"
+    }
+  ]
+}

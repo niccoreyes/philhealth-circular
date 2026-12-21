@@ -1,0 +1,30 @@
+{
+  "id": "PC2015-0023",
+  "year": 2015,
+  "number": "023-2015",
+  "title": "Policy statements on the Diagnosis, Empiric Management, and Prevention of Community-acquired Pneumonia (CAP) in Immunocompetent Adults as reference by the Corporation in ensuring quality of care",
+  "publication_date": "09-02-2015",
+  "publisher": "Manila Bulletin",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2015/archives.php",
+  "main": {
+    "label": "Policy statements on the Diagnosis, Empiric Management, and Prevention of Community-acquired Pneumonia (CAP) in Immunocompetent Adults as reference by the Corporation in ensuring quality of care",
+    "url": "https://www.philhealth.gov.ph/circulars/2015/circ023-2015.pdf",
+    "path": "2015/PC2015-0023/PC2015-0023.pdf",
+    "status": "ok",
+    "bytes": 173374,
+    "ocr_markdown": "2015/PC2015-0023/PC2015-0023.paddleocr.md",
+    "ocr_json": "2015/PC2015-0023/PC2015-0023.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2015/TS_circ023-2015.pdf",
+      "path": "2015/PC2015-0023/tamang_sagot/TS_circ023-2015.pdf",
+      "status": "ok",
+      "bytes": 70616,
+      "ocr_markdown": "2015/PC2015-0023/tamang_sagot/TS_circ023-2015.paddleocr.md",
+      "ocr_json": "2015/PC2015-0023/tamang_sagot/TS_circ023-2015.paddleocr.json"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "PC2015-0025",
+  "year": 2015,
+  "number": "025-2015",
+  "title": "Social Health Insurance Coverage and Benefits for Women About to Give Birth Revision 1",
+  "publication_date": "09-18-2015",
+  "publisher": "Manila Bulletin",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2015/archives.php",
+  "main": {
+    "label": "Social Health Insurance Coverage and Benefits for Women About to Give Birth Revision 1",
+    "url": "https://www.philhealth.gov.ph/circulars/2015/circ025-2015.pdf",
+    "path": "2015/PC2015-0025/PC2015-0025.pdf",
+    "status": "ok",
+    "bytes": 729571,
+    "ocr_markdown": "2015/PC2015-0025/PC2015-0025.paddleocr.md",
+    "ocr_json": "2015/PC2015-0025/PC2015-0025.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2015/TS_circ025-2015.pdf",
+      "path": "2015/PC2015-0025/tamang_sagot/TS_circ025-2015.pdf",
+      "status": "ok",
+      "bytes": 154915,
+      "ocr_markdown": "2015/PC2015-0025/tamang_sagot/TS_circ025-2015.paddleocr.md",
+      "ocr_json": "2015/PC2015-0025/tamang_sagot/TS_circ025-2015.paddleocr.json"
+    }
+  ]
+}

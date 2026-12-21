@@ -1,0 +1,49 @@
+{
+  "id": "PC2021-0015",
+  "year": 2021,
+  "number": "2021-0015",
+  "title": "Electronic Collection Reporting System (ECRS) (Revision 2)",
+  "publication_date": "09-08-2021",
+  "publisher": "Business Mirror",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2021/archives.php",
+  "main": {
+    "label": "Electronic Collection Reporting System (ECRS) (Revision 2)",
+    "url": "https://www.philhealth.gov.ph/circulars/2021/circ2021-0015.pdf",
+    "path": "2021/PC2021-0015/PC2021-0015.pdf",
+    "status": "ok",
+    "bytes": 897699,
+    "ocr_markdown": "2021/PC2021-0015/PC2021-0015.paddleocr.md",
+    "ocr_json": "2021/PC2021-0015/PC2021-0015.paddleocr.json"
+  },
+  "annexes": [
+    {
+      "label": "Annex A - Non Disclosure Agreement",
+      "url": "https://www.philhealth.gov.ph/circulars/2021/015/AnnexA-NDA.pdf",
+      "path": "2021/PC2021-0015/annex/AnnexA-NDA.pdf",
+      "status": "ok",
+      "bytes": 1011864,
+      "ocr_markdown": "2021/PC2021-0015/annex/AnnexA-NDA.paddleocr.md",
+      "ocr_json": "2021/PC2021-0015/annex/AnnexA-NDA.paddleocr.json"
+    },
+    {
+      "label": "Annex B - PhilHealth Online Access Form",
+      "url": "https://www.philhealth.gov.ph/circulars/2021/015/AnnexB-POAF.pdf",
+      "path": "2021/PC2021-0015/annex/AnnexB-POAF.pdf",
+      "status": "ok",
+      "bytes": 325849,
+      "ocr_markdown": "2021/PC2021-0015/annex/AnnexB-POAF.paddleocr.md",
+      "ocr_json": "2021/PC2021-0015/annex/AnnexB-POAF.paddleocr.json"
+    }
+  ],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot for Circular No. 2021-0015 »",
+      "url": "https://www.philhealth.gov.ph/circulars/2021/TS_circ2021-0015.pdf",
+      "path": "2021/PC2021-0015/tamang_sagot/TS_circ2021-0015.pdf",
+      "status": "ok",
+      "bytes": 457659,
+      "ocr_markdown": "2021/PC2021-0015/tamang_sagot/TS_circ2021-0015.paddleocr.md",
+      "ocr_json": "2021/PC2021-0015/tamang_sagot/TS_circ2021-0015.paddleocr.json"
+    }
+  ]
+}

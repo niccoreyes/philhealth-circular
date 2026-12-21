@@ -1,0 +1,39 @@
+{
+  "id": "PC2020-0009",
+  "year": 2020,
+  "number": "2020-0009",
+  "title": "Benefit packages for inpatient care of probable and confirmed COVID-19 developing severe illness/outcomes",
+  "publication_date": "04-14-2020",
+  "publisher": "Manila Bulletin",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2020/archives.php",
+  "main": {
+    "label": "Benefit packages for inpatient care of probable and confirmed COVID-19 developing severe illness/outcomes",
+    "url": "https://www.philhealth.gov.ph/circulars/2020/circ2020-0009.pdf",
+    "path": "2020/PC2020-0009/PC2020-0009.pdf",
+    "status": "ok",
+    "bytes": 178883,
+    "ocr_markdown": "2020/PC2020-0009/PC2020-0009.paddleocr.md",
+    "ocr_json": "2020/PC2020-0009/PC2020-0009.paddleocr.json"
+  },
+  "annexes": [
+    {
+      "label": "1. Guidelines in the submission of itemized billing for discharged patients managed as COVID-19",
+      "url": "https://www.philhealth.gov.ph/circulars/2020/ItemizedBillingNarratives.pdf",
+      "path": "2020/PC2020-0009/annex/ItemizedBillingNarratives.pdf",
+      "status": "ok",
+      "bytes": 141189,
+      "ocr_markdown": "2020/PC2020-0009/annex/ItemizedBillingNarratives.paddleocr.md",
+      "ocr_json": "2020/PC2020-0009/annex/ItemizedBillingNarratives.paddleocr.json"
+    },
+    {
+      "label": "2. Process flow for the submission of itemized billing and expenditure and utilization Report.",
+      "url": "https://www.philhealth.gov.ph/circulars/2020/ProcessFlow-ItemizedBillingAndEUR.pdf",
+      "path": "2020/PC2020-0009/annex/ProcessFlow-ItemizedBillingAndEUR.pdf",
+      "status": "ok",
+      "bytes": 278973,
+      "ocr_markdown": "2020/PC2020-0009/annex/ProcessFlow-ItemizedBillingAndEUR.paddleocr.md",
+      "ocr_json": "2020/PC2020-0009/annex/ProcessFlow-ItemizedBillingAndEUR.paddleocr.json"
+    }
+  ],
+  "tamang_sagot": []
+}

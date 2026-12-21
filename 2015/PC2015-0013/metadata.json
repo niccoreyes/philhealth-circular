@@ -1,0 +1,30 @@
+{
+  "id": "PC2015-0013",
+  "year": 2015,
+  "number": "013-2015",
+  "title": "Revisions in the Performance Commitment for Health Care Institutions and Professionals",
+  "publication_date": "07-02-2015",
+  "publisher": "Philippine Daily Inquirer",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2015/archives.php",
+  "main": {
+    "label": "Revisions in the Performance Commitment for Health Care Institutions and Professionals",
+    "url": "https://www.philhealth.gov.ph/circulars/2015/circ013-2015.pdf",
+    "path": "2015/PC2015-0013/PC2015-0013.pdf",
+    "status": "ok",
+    "bytes": 437548,
+    "ocr_markdown": "2015/PC2015-0013/PC2015-0013.paddleocr.md",
+    "ocr_json": "2015/PC2015-0013/PC2015-0013.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot »",
+      "url": "https://www.philhealth.gov.ph/circulars/2015/TS_circ013-2015.pdf",
+      "path": "2015/PC2015-0013/tamang_sagot/TS_circ013-2015.pdf",
+      "status": "ok",
+      "bytes": 54558,
+      "ocr_markdown": "2015/PC2015-0013/tamang_sagot/TS_circ013-2015.paddleocr.md",
+      "ocr_json": "2015/PC2015-0013/tamang_sagot/TS_circ013-2015.paddleocr.json"
+    }
+  ]
+}

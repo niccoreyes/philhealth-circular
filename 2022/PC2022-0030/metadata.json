@@ -1,0 +1,30 @@
+{
+  "id": "PC2022-0030",
+  "year": 2022,
+  "number": "2022-0030",
+  "title": "The Z Benefits for Premature or Small Newborns (Revision 1)",
+  "publication_date": "12-30-2022",
+  "publisher": "Philippine Star",
+  "source_page": "https://www.philhealth.gov.ph/circulars/2022/archives.php",
+  "main": {
+    "label": "The Z Benefits for Premature or Small Newborns (Revision 1)",
+    "url": "https://www.philhealth.gov.ph/circulars/2022/circ2022-0030.pdf",
+    "path": "2022/PC2022-0030/PC2022-0030.pdf",
+    "status": "ok",
+    "bytes": 3334898,
+    "ocr_markdown": "2022/PC2022-0030/PC2022-0030.paddleocr.md",
+    "ocr_json": "2022/PC2022-0030/PC2022-0030.paddleocr.json"
+  },
+  "annexes": [],
+  "tamang_sagot": [
+    {
+      "label": "Tamang Sagot for Circular No. 2022-0030 »",
+      "url": "https://www.philhealth.gov.ph/circulars/2022/TS_circ2022-0030.pdf",
+      "path": "2022/PC2022-0030/tamang_sagot/TS_circ2022-0030.pdf",
+      "status": "ok",
+      "bytes": 493494,
+      "ocr_markdown": "2022/PC2022-0030/tamang_sagot/TS_circ2022-0030.paddleocr.md",
+      "ocr_json": "2022/PC2022-0030/tamang_sagot/TS_circ2022-0030.paddleocr.json"
+    }
+  ]
+}
