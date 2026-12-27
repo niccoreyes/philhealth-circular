@@ -53,3 +53,15 @@ from the scan; it is gone now.
 The numbers above compare against the text layers as downloaded. Re-running `audit_ocr.py` now compares
 the OCR with itself on these pages.
 
+## Update 2026-12-27: PC2026-0026 (3 PDFs, 42 pages)
+Read with Azure Document Intelligence (`scripts/ocr/azure_ocr.py`); the figures above do not include it.
+
+| Check | Result |
+|---|---|
+| Completeness | 42/42 pages, none empty, no repetition |
+| English FAQ sheet vs its built-in text | 99.6% of words recovered |
+| Circular (scan) vs its old text layer | real-word share 89.1% -> 89.6%; 22 pages replaced, 8 kept |
+| Tables | 37 kept as HTML tables |
+
+On several annex pages the "MASTER COPY" stamp covers the start of table rows. 24 readings, 16 of them ICD-10 or
+procedure codes, were corrected against the scan (`reports/ocr_corrections.csv`).

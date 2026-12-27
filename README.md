@@ -3,7 +3,7 @@
 Every circular published at <https://www.philhealth.gov.ph/circulars/> (2000–2026), with its
 annexes and "Tamang Sagot" FAQ sheets, saved as PDF together with good-quality machine-readable text.
 
-- 831 circulars, 1,347 PDFs, 11,091 pages
+- 832 circulars, 1,350 PDFs, 11,133 pages (last checked against the website: 2026-12-27)
 - Every PDF has a Markdown text version and a JSON file with the position of each text block
 - 6 links on PhilHealth's site were broken (HTTP 404) at download time; they are listed with `"status": "missing (404)"`
 
@@ -98,6 +98,10 @@ keeps born-digital PDFs alone and creates a consistent text record for the rest:
    crops come from the final Kaggle package. Each PDF becomes `<name>.paddleocr.md`,
    `<name>.paddleocr.json` (page size, text blocks, labels, bounding boxes and layout scores) and
    `<name>.paddleocr-img/` (crops referenced from the Markdown).
+   **Small updates** (a new circular) skip the GPU job: `azure_ocr.py` reads the pages with Azure
+   Document Intelligence and writes `<name>.azureocr.md`, `.json` and `-img/` with the same structure.
+   PC2026-0026 was the first one read this way. Readings corrected by hand against the scan are listed
+   in `reports/ocr_corrections.csv`.
 4. **Retry bad pages.** Pages flagged as empty or stuck in repetition were re-read three ways
    (variants A/B/C in `ocr_kernel.py`). `merge_retry.py` keeps the best reading per page: a
    reading that is blank or loops is rejected; a clean PDF text layer is used as a reference when
@@ -144,7 +148,9 @@ scripts/                            the tools that built this archive
 ```
 
 Every file produced by OCR carries `.paddleocr` in its name, so it is easy to find or exclude:
-`**/*.paddleocr.md` for text, `**/*.paddleocr.json` for positions.
+`**/*.paddleocr.md` for text, `**/*.paddleocr.json` for positions. Circulars added since 2026-12-27
+carry `.azureocr` instead; `**/*ocr.md` and `**/*ocr.json` find both, and `ocr_markdown`/`ocr_json` in
+the catalogue always point to the right file.
 
 ## Names
 
@@ -157,7 +163,8 @@ names are listed in `reports/renamed_paths.csv`.
 
 ## Text files
 
-The OCR engine is PaddleOCR-VL 1.8 (layout analysis plus a vision-language reader). It reads tables
+The OCR engine is PaddleOCR-VL 1.8 (layout analysis plus a vision-language reader); for `.azureocr` files
+it is Azure Document Intelligence (`prebuilt-layout`), which has no `layout_det_res`. It reads tables
 as HTML tables inside the Markdown.
 
 `<name>.paddleocr.json` holds `{"pages": [{"page_index", "result": {...}}]}`. Each `result` has:
@@ -167,6 +174,7 @@ as HTML tables inside the Markdown.
 | `width`, `height` | size in pixels of the page image that was read |
 | `parsing_res_list` | text blocks: `block_label` (text, title, table, …), `block_content`, `block_bbox` [x1, y1, x2, y2], `block_order` |
 | `layout_det_res` | the raw layout boxes with scores |
+| `corrected` | only on blocks corrected by hand: the original and the corrected reading |
 | `retry` | only on pages that were read a second time; says which reading was kept and why |
 
 To place a block on the PDF page, multiply its box by `page_width_in_points / width` (and the same
@@ -179,10 +187,10 @@ and the pages look exactly as before.
 
 | Page type | Pages | What was done |
 |---|---|---|
-| Scan with an older text layer | 5,070 | old layer replaced by the OCR text (reads better) |
-| Scan with an older text layer | 777 | kept: the old layer found as many real words |
+| Scan with an older text layer | 5,092 | old layer replaced by the OCR text (reads better) |
+| Scan with an older text layer | 785 | kept: the old layer found as many real words |
 | Page with no text at all | 2,075 | OCR text added |
-| Page with real digital text | 3,156 | left alone |
+| Page with real digital text | 3,168 | left alone |
 | Other | 13 | left alone (no words found, or the text could not be written cleanly) |
 
 Every decision, with its reason, is in `reports/text_layer_decisions.csv`. The added text sits at the
@@ -203,6 +211,7 @@ text; they are listed there.
 |---|---|
 | `scripts/download/scrape_circulars.py` | download all circulars and write `metadata.json`, `index.json`, `index.csv` |
 | `scripts/ocr/count_ocr_pages.py`, `build_ocr_list.py` | count pages and list PDFs to OCR (`reports/ocr_report.csv`, `reports/ocr_list.csv`) |
+| `scripts/ocr/azure_ocr.py` | OCR a few new PDFs without a GPU job, e.g. `azure_ocr.py 2026/PC2026-0026` |
 | `scripts/ocr/launch_ocr.py` | upload the PDFs still missing OCR to a Kaggle GPU notebook and start it |
 | `scripts/ocr/ocr_kernel.py` | the notebook that runs the OCR |
 | `scripts/ocr/collect_ocr.py` | save results locally while the notebook is still running |
@@ -210,6 +219,10 @@ text; they are listed there.
 | `scripts/ocr/audit_ocr.py` | re-check completeness and quality (`reports/ocr_audit.csv`) |
 | `scripts/ocr/apply_text_layer.py` | write the OCR text into the PDFs where it is better (`reports/text_layer_decisions.csv`) |
 
+To add new circulars: run the download script, then `azure_ocr.py <path>`, then `count_ocr_pages.py`,
+`build_ocr_list.py`, `audit_ocr.py` and `apply_text_layer.py`, each with `--only <path>` so the rest of the
+archive is left alone, and the download script again to put the text files in the catalogue.
+
 Requirements: Python 3.10+, `requests`, `beautifulsoup4`, `pymupdf`; for OCR runs, the `kaggle`
-package and your own Kaggle login (`kernel-metadata.json` uses a `KAGGLE_USERNAME` placeholder that
+package and your own Kaggle login, or `azure-ai-documentintelligence` and your own Azure key (`kernel-metadata.json` uses a `KAGGLE_USERNAME` placeholder that
 `launch_ocr.py` fills in).

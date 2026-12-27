@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Data-quality check of the OCR files (<name>.paddleocr.md/.json) against their PDFs. Read-only.
+"""Data-quality check of the OCR files (<name>.paddleocr.md/.json or .azureocr.*) against their PDFs. Read-only.
 
 Per PDF it checks:
   complete      .md and .json exist, page count matches the PDF, pages numbered 1..N
@@ -11,7 +11,7 @@ Per PDF it checks:
   recall        for clean born-digital PDFs only: share of the original text's words
                 (multiset) that the OCR also produced -> accuracy proxy
   tables        number of table blocks found
-Writes reports/ocr_audit.csv.
+Writes reports/ocr_audit.csv. --only <path-prefix> checks just those PDFs and keeps the other rows.
 Note: scanned PDFs now carry the OCR text as their text layer (apply_text_layer.py), so old_wordq
 compares against that unless the PDFs are checked out from the first commit. reports/ocr_audit.csv
 holds the comparison against the text layers as downloaded.
@@ -21,8 +21,11 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from common import merge_rows, ocr_file, only_arg
+
 ROOT = Path(__file__).resolve().parents[2]
 REPORTS = ROOT / "reports"
+ONLY = only_arg()
 WORDS = set(w.strip().lower() for w in open("/usr/share/dict/words"))
 WORDS |= set("""philhealth circular shall hci hcis pcb konsulta nhip annex yakap covid dengue
 ang mga ng sa ay na at ito para kung ano hindi mula kanilang paano tanong sagot miyembro maaari
@@ -52,10 +55,9 @@ def loop_score(page):
 
 def audit(row):
     rel = row["path"]
-    md = ROOT / (rel[:-4] + ".paddleocr.md")
-    js = ROOT / (rel[:-4] + ".paddleocr.json")
+    md, js = ocr_file(ROOT / rel, ".md"), ocr_file(ROOT / rel, ".json")
     r = dict(path=rel, pdf_pages=int(row["pages"]), scan=row["scan"] == "True", orig_reason=row["reason"])
-    if not md.exists() or not js.exists():
+    if not md or not js:
         r.update(complete=False, problem="missing output")
         return r
     text = md.read_text(errors="ignore")
@@ -100,14 +102,15 @@ def audit(row):
 
 
 def main():
-    rows = list(csv.DictReader(open(REPORTS / "ocr_list.csv")))
+    rows = [r for r in csv.DictReader(open(REPORTS / "ocr_list.csv")) if r["path"].startswith(ONLY)]
     with ThreadPoolExecutor(8) as ex:
         res = list(ex.map(audit, rows))
+    res = merge_rows(REPORTS / "ocr_audit.csv", res, ONLY)
     keys = ["path", "pdf_pages", "ocr_pages", "complete", "empty_pages", "empty_list", "max_repeat",
             "loop_pages", "junk", "words", "wordq", "old_wordq", "recall", "precision", "tables",
             "scan", "orig_reason", "problem"]
     with open(REPORTS / "ocr_audit.csv", "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=keys, extrasaction="ignore")
+        w = csv.DictWriter(f, fieldnames=keys, extrasaction="ignore", lineterminator="\n")
         w.writeheader(); w.writerows(res)
     print("written", REPORTS / "ocr_audit.csv")
 

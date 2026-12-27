@@ -7,12 +7,16 @@ A PDF needs OCR when any of these hold:
     is an old low-quality OCR               (reason: scan)
   - its text is garbled (broken font encoding / mostly non-words)  (reason: garbled)
 Clean born-digital PDFs keep their existing text (extract with pdftotext later).
+--only <path-prefix> checks just those PDFs and keeps the other rows.
 """
-import csv, re, subprocess
+import csv, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from common import merge_rows, only_arg
+
 ROOT = Path(__file__).resolve().parents[2]
+ONLY = only_arg()
 WORDS = set(w.strip().lower() for w in open("/usr/share/dict/words"))
 WORDS |= set("""philhealth circular shall hci hcis pcb konsulta nhip annex yakap covid dengue
 ang mga ng sa ay na at ito para kung ano hindi mula kanilang paano tanong sagot miyembro maaari
@@ -54,12 +58,15 @@ def info(pdf: Path):
 
 
 def main():
-    pdfs = sorted(ROOT.glob("[12][0-9][0-9][0-9]/**/*.pdf"))
+    pdfs = sorted(p for p in ROOT.glob("[12][0-9][0-9][0-9]/**/*.pdf")
+                  if str(p.relative_to(ROOT)).startswith(ONLY))
     with ThreadPoolExecutor(8) as ex:
         rows = list(ex.map(info, pdfs))
-    with open(ROOT / "reports" / "ocr_list.csv", "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0]))
-        w.writeheader(); w.writerows(rows)
+    report = ROOT / "reports" / "ocr_list.csv"
+    merged = merge_rows(report, rows, ONLY)
+    with open(report, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
+        w.writeheader(); w.writerows(merged)
     need = [r for r in rows if r["needs_ocr"]]
     print(f"PDFs needing OCR: {len(need)}/{len(rows)}  pages: {sum(r['pages'] for r in need)}"
           f"/{sum(r['pages'] for r in rows)}")

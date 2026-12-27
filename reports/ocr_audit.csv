@@ -1346,3 +1346,6 @@ path,pdf_pages,ocr_pages,complete,empty_pages,empty_list,max_repeat,loop_pages,j
 2026/PC2026-0024/tamang_sagot/PC-2026-0024-TS-English.pdf,9,9,True,0,,2,0,0.0,2574,0.863,0.851,0.97,1.0,2,False,,
 2026/PC2026-0024/tamang_sagot/PC-2026-0024-TS-Filipino.pdf,9,9,True,0,,2,0,0.0,2768,0.619,0.617,,,1,False,,
 2026/PC2026-0025/PC2026-0025.pdf,118,118,True,0,,19,2,0.0,33885,0.879,0.869,,,156,True,scan,
+2026/PC2026-0026/PC2026-0026.pdf,30,30,True,0,,9,0,0.0,8802,0.896,0.891,,,23,True,scan,
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-English.pdf,6,6,True,0,,4,0,0.0,1944,0.922,0.921,0.996,0.984,7,False,,
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-Filipino.pdf,6,6,True,0,,2,0,0.0,1920,0.559,0.554,,,7,False,,

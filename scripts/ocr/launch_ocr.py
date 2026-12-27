@@ -1,4 +1,4 @@
-"""Push the OCR job to Kaggle for every PDF that has no <name>.paddleocr.md next to it yet.
+"""Push the OCR job to Kaggle for every PDF that has no OCR files next to it yet.
 
 Puts the remaining PDF paths into the job's TODO list and pushes it as a new version of the Kaggle
 kernel. Safe to run again after a run dies: it always continues from what is already saved locally.
@@ -9,11 +9,13 @@ Usage: python scripts/ocr/launch_ocr.py [--dry-run]
 import csv, json, subprocess, sys, tempfile
 from pathlib import Path
 
+from common import ocr_file
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 
 pdfs = sorted(str(p.relative_to(ROOT)) for p in ROOT.glob("[12][0-9][0-9][0-9]/**/*.pdf"))
-todo = [p for p in pdfs if not (ROOT / (p[:-4] + ".paddleocr.md")).exists()]
+todo = [p for p in pdfs if not ocr_file(ROOT / p, ".md")]
 pages_of = {r["path"]: int(r["pages"]) for r in csv.DictReader(open(ROOT / "reports" / "ocr_list.csv"))}
 print(f"{len(pdfs) - len(todo)} PDFs already have OCR, {len(todo)} to do "
       f"({sum(pages_of.get(p, 0) for p in todo)} pages)")

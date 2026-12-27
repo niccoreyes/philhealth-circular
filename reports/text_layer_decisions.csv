@@ -11090,3 +11090,45 @@ path,page,page_type,old_quality,old_words,ocr_quality,ocr_words,decision,reason
 2026/PC2026-0025/PC2026-0025.pdf,116,scan_with_old_ocr,0.91,268,0.914,269,replace,OCR text reads better than the old layer
 2026/PC2026-0025/PC2026-0025.pdf,117,scan_with_old_ocr,0.887,248,0.89,254,replace,OCR text reads better than the old layer
 2026/PC2026-0025/PC2026-0025.pdf,118,scan_with_old_ocr,0.817,197,0.887,159,keep,old text layer reads as well or better
+2026/PC2026-0026/PC2026-0026.pdf,1,scan_with_old_ocr,0.858,212,0.87,215,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,2,scan_with_old_ocr,0.884,302,0.889,307,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,3,scan_with_old_ocr,0.926,269,0.927,273,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,4,scan_with_old_ocr,0.945,255,0.946,257,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,5,scan_with_old_ocr,0.94,284,0.937,287,keep,old text layer reads as well or better
+2026/PC2026-0026/PC2026-0026.pdf,6,scan_with_old_ocr,0.89,255,0.889,262,keep,old text layer reads as well or better
+2026/PC2026-0026/PC2026-0026.pdf,7,scan_with_old_ocr,0.912,308,0.913,311,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,8,scan_with_old_ocr,0.94,267,0.937,271,keep,old text layer reads as well or better
+2026/PC2026-0026/PC2026-0026.pdf,9,scan_with_old_ocr,0.95,300,0.948,305,keep,old text layer reads as well or better
+2026/PC2026-0026/PC2026-0026.pdf,10,scan_with_old_ocr,0.921,278,0.922,281,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,11,scan_with_old_ocr,0.91,266,0.907,270,keep,old text layer reads as well or better
+2026/PC2026-0026/PC2026-0026.pdf,12,scan_with_old_ocr,0.88,259,0.878,263,keep,old text layer reads as well or better
+2026/PC2026-0026/PC2026-0026.pdf,13,scan_with_old_ocr,0.92,261,0.92,264,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,14,scan_with_old_ocr,0.919,285,0.917,289,keep,old text layer reads as well or better
+2026/PC2026-0026/PC2026-0026.pdf,15,scan_with_old_ocr,0.896,201,0.897,204,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,16,scan_with_old_ocr,0.757,181,0.828,169,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,17,scan_with_old_ocr,0.588,80,0.694,72,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,18,scan_with_old_ocr,0.886,299,0.9,301,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,19,scan_with_old_ocr,0.919,161,0.915,165,keep,old text layer reads as well or better
+2026/PC2026-0026/PC2026-0026.pdf,20,scan_with_old_ocr,0.881,319,0.894,320,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,21,scan_with_old_ocr,0.874,309,0.886,307,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,22,scan_with_old_ocr,0.865,208,0.871,210,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,23,scan_with_old_ocr,0.856,187,0.866,186,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,24,scan_with_old_ocr,0.977,128,0.977,131,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,25,scan_with_old_ocr,0.838,68,0.845,71,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,26,scan_with_old_ocr,0.918,244,0.927,246,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,27,scan_with_old_ocr,0.888,267,0.892,269,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,28,scan_with_old_ocr,0.849,199,0.86,200,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,29,scan_with_old_ocr,0.658,149,0.664,152,replace,OCR text reads better than the old layer
+2026/PC2026-0026/PC2026-0026.pdf,30,scan_with_old_ocr,0.564,39,0.595,42,replace,OCR text reads better than the old layer
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-English.pdf,1,digital_clean,0.929,239,0.93,243,keep,page has its own digital text
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-English.pdf,2,digital_clean,0.916,261,0.917,265,keep,page has its own digital text
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-English.pdf,3,digital_clean,0.926,270,0.927,274,keep,page has its own digital text
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-English.pdf,4,digital_clean,0.946,260,0.947,264,keep,page has its own digital text
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-English.pdf,5,digital_clean,0.891,201,0.893,205,keep,page has its own digital text
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-English.pdf,6,digital_clean,0.883,282,0.885,286,keep,page has its own digital text
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-Filipino.pdf,1,digital_poor,0.504,242,0.512,246,keep,page has its own digital text
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-Filipino.pdf,2,digital_poor,0.535,243,0.543,247,keep,page has its own digital text
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-Filipino.pdf,3,digital_poor,0.527,222,0.535,226,keep,page has its own digital text
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-Filipino.pdf,4,digital_poor,0.489,233,0.498,237,keep,page has its own digital text
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-Filipino.pdf,5,digital_poor,0.562,192,0.571,196,keep,page has its own digital text
+2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-Filipino.pdf,6,digital_poor,0.494,271,0.502,275,keep,page has its own digital text

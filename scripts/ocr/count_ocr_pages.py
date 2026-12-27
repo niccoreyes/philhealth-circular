@@ -4,13 +4,17 @@
 For every PDF under the year folders, uses poppler's pdftotext per page.
 A page with fewer than MIN_WORDS words is counted as needing OCR.
 Writes reports/ocr_report.csv (one row per PDF) and prints totals.
+--only <path-prefix> checks just those PDFs and keeps the other rows.
 """
 import csv, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from common import merge_rows, only_arg
+
 ROOT = Path(__file__).resolve().parents[2]
 MIN_WORDS = 20
+ONLY = only_arg()
 
 
 def check(pdf: Path):
@@ -27,13 +31,16 @@ def check(pdf: Path):
 
 
 def main():
-    pdfs = sorted(p for p in ROOT.glob("[12][0-9][0-9][0-9]/**/*.pdf"))
+    pdfs = sorted(p for p in ROOT.glob("[12][0-9][0-9][0-9]/**/*.pdf")
+                  if str(p.relative_to(ROOT)).startswith(ONLY))
     with ThreadPoolExecutor(8) as ex:
         rows = list(ex.map(check, pdfs))
-    with open(ROOT / "reports" / "ocr_report.csv", "w", newline="") as f:
-        w = csv.writer(f)
+    report = ROOT / "reports" / "ocr_report.csv"
+    merged = merge_rows(report, rows, ONLY, dicts=False)
+    with open(report, "w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["path", "pages", "pages_needing_ocr", "note"])
-        w.writerows(rows)
+        w.writerows(merged)
     total = sum(r[1] for r in rows)
     need = sum(r[2] for r in rows)
     full = sum(1 for r in rows if r[1] and r[2] == r[1])

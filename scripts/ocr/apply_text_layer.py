@@ -1,7 +1,7 @@
 """Write the OCR text into the PDFs themselves as an invisible, searchable text layer.
 
 For each page of each PDF the script compares the text already in the PDF with the OCR text
-(<name>.paddleocr.json) and decides:
+(<name>.paddleocr.json or .azureocr.json) and decides:
 
   digital page (the PDF has real, visible text)        -> left alone
   page with no text at all                              -> OCR text added
@@ -16,7 +16,7 @@ per block, not per word. Each changed page is rendered before and after and must
 and its extracted text must read at least as well as before; otherwise the page is left as it was.
 
 Usage: python scripts/ocr/apply_text_layer.py [--dry-run] [--only <path-prefix>] [--workers N]
-Writes every page decision to reports/text_layer_decisions.csv. The PDFs are changed in place:
+Writes every page decision to reports/text_layer_decisions.csv (--only keeps the other PDFs' rows). The PDFs are changed in place:
 use git to see or undo the changes.
 """
 import csv, json, math, os, re, sys
@@ -25,10 +25,12 @@ from pathlib import Path
 
 import fitz
 
+from common import merge_rows, ocr_file, only_arg
+
 ROOT = Path(__file__).resolve().parents[2]
 REPORTS = ROOT / "reports"
 DRY = "--dry-run" in sys.argv
-ONLY = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else ""
+ONLY = only_arg()
 WORKERS = int(sys.argv[sys.argv.index("--workers") + 1]) if "--workers" in sys.argv else 8
 
 FILIPINO = "philhealth circular shall hci konsulta nhip annex ang mga ng sa ay na at ito para kung ano hindi"
@@ -180,9 +182,9 @@ def process(rel):
     global FONT
     FONT = FONT or fitz.Font("helv")
     path = ROOT / rel
-    js = ROOT / (rel[:-4] + ".paddleocr.json")
+    js = ocr_file(path, ".json")
     rows = []
-    if not js.exists():
+    if not js:
         return [[rel, "", "", "", "", "", "", "keep", "no OCR file"]]
     pages = {p["page"]: p["result"] for p in json.loads(js.read_text())["pages"]}
     orig = fitz.open(path)
@@ -259,10 +261,11 @@ def main():
             if k % 100 == 0:
                 print(f"{k}/{len(rels)} PDFs", flush=True)
     name = "text_layer_decisions.dry.csv" if DRY else "text_layer_decisions.csv"
+    merged = merge_rows(REPORTS / name, out, ONLY, dicts=False)
     with open(REPORTS / name, "w", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["path", "page", "page_type", "old_quality", "old_words", "ocr_quality", "ocr_words", "decision", "reason"])
-        w.writerows(out)
+        w.writerows(merged)
     from collections import Counter
     print(Counter((r[2], r[7]) for r in out))
     print("written", REPORTS / name)
