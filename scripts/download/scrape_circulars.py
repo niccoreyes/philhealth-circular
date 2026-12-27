@@ -10,7 +10,7 @@ Layout produced at the repository root:
       annex/<name>.pdf       annexes
       tamang_sagot/<name>.pdf  FAQ documents (Tamang Sagot)
 
-Each file entry also lists its OCR files (<name>.paddleocr.md / .json) when they exist;
+Each file entry also lists its OCR files (<name>.paddleocr.md / .json, or .azureocr.*) when they exist;
 OCR itself is done by scripts/ocr/.
 
 Re-running is safe: existing files are skipped. Use --years 2024 2025 to limit.
@@ -126,10 +126,13 @@ def parse_year(year, url):
     return items
 
 
-def download(entry, dest: Path):
+def download(entry, dest: Path, known_bytes=None):
+    """known_bytes: size recorded at first download; kept, because the PDF's text layer may be edited later."""
     entry["path"] = str(dest.relative_to(OUT))
+    size = None
     if dest.exists() and dest.stat().st_size > 0:
         entry["status"] = "ok"
+        size = known_bytes
     else:
         try:
             r = get(entry["url"])
@@ -144,17 +147,18 @@ def download(entry, dest: Path):
         except Exception as e:
             entry["status"] = f"error: {e}"
             return entry
-    entry["bytes"] = dest.stat().st_size
+    entry["bytes"] = size or dest.stat().st_size
     add_ocr_paths(entry, dest)
     return entry
 
 
 def add_ocr_paths(entry, pdf: Path):
     """Point the entry at its OCR files, if they have been made (see scripts/ocr)."""
-    for key, ext in (("ocr_markdown", ".paddleocr.md"), ("ocr_json", ".paddleocr.json")):
-        f = pdf.with_name(pdf.stem + ext)
-        if f.exists():
-            entry[key] = str(f.relative_to(OUT))
+    for engine in (".paddleocr", ".azureocr"):
+        for key, ext in (("ocr_markdown", ".md"), ("ocr_json", ".json")):
+            f = pdf.with_name(pdf.stem + engine + ext)
+            if f.exists() and key not in entry:
+                entry[key] = str(f.relative_to(OUT))
 
 
 def process(item):
@@ -168,8 +172,13 @@ def process(item):
     for t in item["tamang_sagot"]:
         name = slug(Path(unquote(urlparse(t["url"]).path)).stem)
         jobs.append((t, d / "tamang_sagot" / f"{name}.pdf"))
+    known, meta = {}, d / "metadata.json"
+    if meta.exists():
+        old = json.loads(meta.read_text())
+        known = {e["path"]: e.get("bytes") for e in [old["main"], *old["annexes"], *old["tamang_sagot"]]
+                 if e and e.get("path")}
     for entry, dest in jobs:
-        download(entry, dest)
+        download(entry, dest, known.get(str(dest.relative_to(OUT))))
     d.mkdir(parents=True, exist_ok=True)
     (d / "metadata.json").write_text(json.dumps(item, indent=2, ensure_ascii=False))
     print(f"  {item['id']}: {sum(e.get('status')=='ok' for e,_ in jobs)}/{len(jobs)} files", flush=True)

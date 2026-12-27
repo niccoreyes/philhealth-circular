@@ -1,5 +1,38 @@
 [
   {
+    "id": "PC2026-0026",
+    "year": 2026,
+    "number": "2026-0026",
+    "title": "Implementing Guidelines for Global Budget Payments",
+    "publication_date": "12-23-2026",
+    "publisher": "Manila Times",
+    "source_page": "https://www.philhealth.gov.ph/circulars/2026/archives.php",
+    "main": {
+      "label": "Implementing Guidelines for Global Budget Payments",
+      "url": "https://www.philhealth.gov.ph/circulars/2026/PC2026-0026.pdf",
+      "path": "2026/PC2026-0026/PC2026-0026.pdf",
+      "status": "ok",
+      "bytes": 1789998
+    },
+    "annexes": [],
+    "tamang_sagot": [
+      {
+        "label": "Tamang Sagot for Circular No. 2026-0026 (Filipino Version) »",
+        "url": "https://www.philhealth.gov.ph/circulars/2026/PC-2026-0026-TS-Filipino.pdf",
+        "path": "2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-Filipino.pdf",
+        "status": "ok",
+        "bytes": 238763
+      },
+      {
+        "label": "Tamang Sagot for Circular No. 2026-0026 (English Version) »",
+        "url": "https://www.philhealth.gov.ph/circulars/2026/PC-2026-0026-TS-English.pdf",
+        "path": "2026/PC2026-0026/tamang_sagot/PC-2026-0026-TS-English.pdf",
+        "status": "ok",
+        "bytes": 247486
+      }
+    ]
+  },
+  {
     "id": "PC2026-0025",
     "year": 2026,
     "number": "2026-0025",
